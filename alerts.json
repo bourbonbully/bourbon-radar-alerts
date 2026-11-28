@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-28T21:28:00.184Z",
+  "generatedAt": "2026-11-28T23:24:41.780Z",
   "alertCount": 98,
   "verifiedCount": 71,
   "sourcesChecked": 195,
@@ -577,6 +577,7 @@
       "bottleName": "Ben Holladay 6 Year Ancient Cave Collection Cask Strength Bourbon 750ML",
       "price": "$89.99",
       "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Ben_Holladay_6_Year_Ancient_Cave_Collection_Cask_Strength_Bourbon_750ML_-_lb_d4a86e1d-c0ea-4605-8009-63d811f7bae4.webp?v=1795905565",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/ben-holladay-6-year-ancient-cave-collection-cask-strength-bourbon-750ml",
       "publishedAt": "2026-11-27T23:36:09.015Z",
