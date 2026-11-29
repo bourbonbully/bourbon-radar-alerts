@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-29T15:26:45.414Z",
-  "alertCount": 103,
+  "generatedAt": "2026-11-29T17:28:40.315Z",
+  "alertCount": 102,
   "verifiedCount": 77,
   "sourcesChecked": 216,
   "states": [
@@ -28,24 +28,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "f679f5edfdb1",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-11-29T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 10 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-11-29/",
-      "firstSeenAt": "2026-11-29T11:57:09.337Z"
-    },
     {
       "id": "6d6fd5d4f582",
       "status": "verified",
@@ -456,7 +438,7 @@
       "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • 750 ML | 86.00 Proof Product Code: 7090 Price: $124 99 Rare Character Limited Release Bourbon • Barrel Releases • Lottery Terms and Conditions • 2025 Lottery Recap",
       "sourceName": "Idaho State Liquor rare product lottery",
       "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-11-29T11:57:09.337Z",
+      "publishedAt": "2026-11-29T17:28:40.315Z",
       "firstSeenAt": "2026-11-26T23:38:23.491Z"
     },
     {
