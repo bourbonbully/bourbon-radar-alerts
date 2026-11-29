@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T09:37:22.227Z",
-  "count": 680,
+  "generatedAt": "2026-11-29T11:35:32.826Z",
+  "count": 773,
   "places": [
     {
       "name": "Amalga Distillery (Juneau, AK)",
@@ -170,6 +170,30 @@
       "instagram": "https://www.instagram.com/aletalesalbany/"
     },
     {
+      "name": "Ancient Peaks Winery (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://ancientpeaks.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/ancientpeaks",
+      "instagram": "https://www.instagram.com/ancientpeaks/"
+    },
+    {
+      "name": "Autry Cellars (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://autrycellars.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/autrycellars",
+      "instagram": "https://www.instagram.com/autrycellarsslo/"
+    },
+    {
       "name": "Benovia Winery (Santa Rosa, CA)",
       "category": "store",
       "states": [
@@ -259,6 +283,29 @@
       "instagram": "https://www.instagram.com/dandmwineandliquors/"
     },
     {
+      "name": "El Cerrito Liquor online shop (Corona, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Corona",
+      "website": "https://elcerritoliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Fair Valley Liquor online shop (El Cajon, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "El Cajon",
+      "website": "https://buymyliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/bmlfulfillment/"
+    },
+    {
       "name": "Flatiron Wines & Spirits online shop (CA)",
       "category": "store",
       "states": [
@@ -305,6 +352,18 @@
       "instagram": "https://www.instagram.com/geminibottle/"
     },
     {
+      "name": "Jada Vineyard & Winery (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://jadavineyard.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/jadavineyard",
+      "instagram": "https://www.instagram.com/jadawinery/"
+    },
+    {
       "name": "Keg N Bottle (San Diego, CA)",
       "category": "store",
       "states": [
@@ -318,6 +377,29 @@
       "facebook": "https://www.facebook.com/kegnbottle"
     },
     {
+      "name": "Levo Winery (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://levowine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/17841401728270226/"
+    },
+    {
+      "name": "Locatelli Vineyards & Winery (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://locatelliwinery.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/locatelliwinery",
+      "instagram": "https://www.instagram.com/locatelliwinery/"
+    },
+    {
       "name": "Ludwig's online shop (San Anselmo, CA)",
       "category": "store",
       "states": [
@@ -329,6 +411,16 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/ludwigsfinewine",
       "instagram": "https://www.instagram.com/ludwigsfinewine/"
+    },
+    {
+      "name": "McPrice Myers Wines (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://mcpricemyers.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Mercury Wine Bar (CA)",
@@ -352,6 +444,44 @@
       "website": "https://migrationwines.com/",
       "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Miramar Wine & Liquor online shop (San Diego, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "San Diego",
+      "website": "https://mmwineliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/miramarwineandliquor",
+      "instagram": "https://www.instagram.com/miramarwineandliquor/"
+    },
+    {
+      "name": "Opolo Vineyards (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://opolo.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/opolowines",
+      "instagram": "https://www.instagram.com/opolowines/"
+    },
+    {
+      "name": "Pali Wine Co (Santa Barbara, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Santa Barbara",
+      "website": "https://paliwineco.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/paliwineco",
+      "instagram": "https://www.instagram.com/paliwineco/"
     },
     {
       "name": "Peloton Cellars (Avila Beach, CA)",
@@ -378,6 +508,18 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/plumpjackwineandspirits",
       "instagram": "https://www.instagram.com/plumpjackwineandspirits/"
+    },
+    {
+      "name": "Port de Chene online shop (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://pointdechene.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/pointdechene",
+      "instagram": "https://www.instagram.com/pointdechene/"
     },
     {
       "name": "Riverbench Winery (Santa Barbara, CA)",
@@ -418,6 +560,17 @@
       "instagram": "https://www.instagram.com/silverlakewine/"
     },
     {
+      "name": "Sojourn Cellars (Sonoma, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Sonoma",
+      "website": "https://sojourncellars.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
       "name": "Sports Arena Liquor online shop (San Diego, CA)",
       "category": "store",
       "states": [
@@ -429,6 +582,19 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/sportsarenaliquorsd/",
       "facebook": "https://www.facebook.com/61583212412850"
+    },
+    {
+      "name": "Taste Morgan (Carmel, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Carmel",
+      "website": "https://morganwinery.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/morganwinery",
+      "instagram": "https://www.instagram.com/morganwinery/"
     },
     {
       "name": "The Village Store online shop (San Diego, CA)",
@@ -455,6 +621,43 @@
       "instagram": "https://www.instagram.com/thumbprintcellars/"
     },
     {
+      "name": "Tobin James Cellars (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://tobinjames.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/tobinjamescellars",
+      "instagram": "https://www.instagram.com/tobinjamescellars/"
+    },
+    {
+      "name": "Tolosa Winery (San Luis Obispo, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "San Luis Obispo",
+      "website": "https://tolosawinery.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/tolosawinery",
+      "instagram": "https://www.instagram.com/tolosawinery/"
+    },
+    {
+      "name": "Treana & Hope Family Wines (Austin Hope) (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://hopefamilywines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/hopefamilywines",
+      "instagram": "https://www.instagram.com/hopefamilywines/"
+    },
+    {
       "name": "True Sake online shop (CA)",
       "category": "store",
       "states": [
@@ -464,6 +667,18 @@
       "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/truesake/"
+    },
+    {
+      "name": "Turley Wine Cellars online shop (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://turleywinecellars.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/turleywinecellars",
+      "instagram": "https://www.instagram.com/turleywine/"
     },
     {
       "name": "Valentine's Liquor online shop (Arcadia, CA)",
@@ -487,6 +702,18 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/vervewine",
       "instagram": "https://www.instagram.com/vervewine/"
+    },
+    {
+      "name": "Villa San Juliette Vineyard and Winery (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://villasanjuliette.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/villasanjuliette",
+      "instagram": "https://www.instagram.com/villasanjuliette/"
     },
     {
       "name": "Vintage Wine Merchants (San Jose, CA)",
@@ -526,6 +753,30 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/vomfasscoronado",
       "instagram": "https://www.instagram.com/vomfasscoronado/"
+    },
+    {
+      "name": "Wilibees Wines & Spirits online shop (Petaluma, CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Petaluma",
+      "website": "https://wilibees.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/wilibeessantarosa",
+      "instagram": "https://www.instagram.com/wilibeessantarosa/"
+    },
+    {
+      "name": "Wine and Eggs online shop (CA)",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://wineandeggs.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/olivewineburbank/"
     },
     {
       "name": "Wine on Piedmont online shop (CA)",
@@ -5579,7 +5830,7 @@
         "CA"
       ],
       "city": "Oakland",
-      "website": "https://www.facebook.com/wbdistilling",
+      "website": "https://wbdistilling.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/wbdistilling",
@@ -8184,7 +8435,7 @@
       "website": "https://san-jose.enotecalastoria.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/_ancoravino_/"
+      "instagram": "https://www.instagram.com/ancoravino_losgatos/"
     },
     {
       "name": "Mile Limit",
@@ -8248,6 +8499,887 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/regusciwinery",
       "instagram": "https://www.instagram.com/regusciwinery/"
+    },
+    {
+      "name": "New Hampshire Liquor & Wine Outlet",
+      "category": "store",
+      "states": [
+        "NH"
+      ],
+      "city": "Lee",
+      "website": "https://www.liquorandwineoutlets.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/127993380579812"
+    },
+    {
+      "name": "Wine Not?",
+      "category": "store",
+      "states": [
+        "NH"
+      ],
+      "city": "Nashua",
+      "website": "http://www.winenotboutique.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/winenotboutique"
+    },
+    {
+      "name": "The City",
+      "category": "store",
+      "states": [
+        "NH"
+      ],
+      "city": "Plaistow",
+      "website": "https://citytobaccobeverage.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thecityplaistownh"
+    },
+    {
+      "name": "The Thirsty Quaker",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "website": "https://thirstyquaker.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thirstyquaker",
+      "instagram": "https://www.instagram.com/thirstyquaker/"
+    },
+    {
+      "name": "Marketboy Liquors",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Old Bridge",
+      "website": "https://www.facebook.com/marketboyliquors",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/marketboyliquors"
+    },
+    {
+      "name": "Lavallette Liquors",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Lavallette",
+      "website": "https://lavalletteliquors.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/lavalletteliquors",
+      "instagram": "https://www.instagram.com/lavalletteliquors/"
+    },
+    {
+      "name": "Dog & Ram Spirits",
+      "category": "distillery",
+      "states": [
+        "NJ"
+      ],
+      "city": "Mannington Township",
+      "website": "https://dogandram.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/dogandramspirits/"
+    },
+    {
+      "name": "Montclair Wine Cellar",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Montclair",
+      "website": "https://www.facebook.com/montclair-wine-cellar-875728362480607",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/montclair-wine-cellar-875728362480607",
+      "instagram": "https://www.instagram.com/montclairwinecellar/"
+    },
+    {
+      "name": "H&H Discount Liquors",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Jersey City",
+      "website": "https://www.hnhdiscountliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/hhliquors/"
+    },
+    {
+      "name": "Circle Liquor",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Somers Point",
+      "website": "https://www.circleliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/circleliquorstore"
+    },
+    {
+      "name": "LJ Crafted Wines",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "La Jolla",
+      "website": "https://ljcraftedwines.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/ljcraftedwines",
+      "instagram": "https://www.instagram.com/ljcraftedwines/"
+    },
+    {
+      "name": "Bob Cabral Wines",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://bobcabralwines.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/bobcabralwines/"
+    },
+    {
+      "name": "Acheson Wine Company",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Sacramento",
+      "website": "https://achesonwinecompany.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/achesonwine",
+      "instagram": "https://www.instagram.com/achesonwinecompany/"
+    },
+    {
+      "name": "San Diego Wine & Beer Co",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "San Diego",
+      "website": "https://sandiegowine.net/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/san.diego.wine.co",
+      "instagram": "https://www.instagram.com/sandiegowineandbeerco/"
+    },
+    {
+      "name": "Hi-Time Wine Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Costa Mesa",
+      "website": "https://hitimewine.net/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/hi-time-wine-cellars-113101598768106",
+      "instagram": "https://www.instagram.com/mrhitime/"
+    },
+    {
+      "name": "North Berkeley Imports",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Berkeley",
+      "website": "https://northberkeleyimports.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/northberkeleyimports",
+      "instagram": "https://www.instagram.com/northberkeleyimports/"
+    },
+    {
+      "name": "Park Place Liquor & Deli",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Coronado",
+      "website": "https://coronadohistory.org/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/coronadohistory"
+    },
+    {
+      "name": "Artesa Vineyards & Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Napa",
+      "website": "https://artesawinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/artesa",
+      "instagram": "https://www.instagram.com/artesawinery/"
+    },
+    {
+      "name": "Holiday Wine Cellar",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Escondido",
+      "website": "https://holidaywinecellar.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/holidaywinecellar",
+      "instagram": "https://www.instagram.com/holidaywinecellar/"
+    },
+    {
+      "name": "Baileyana Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://baileyana.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/baileyanawines",
+      "instagram": "https://www.instagram.com/baileyanawines/"
+    },
+    {
+      "name": "Claiborne & Churchill Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://claibornechurchill.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/claiborneandchurchillwinery",
+      "instagram": "https://www.instagram.com/claiborneandchurchillwinery/"
+    },
+    {
+      "name": "Center of Effort",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://centerofeffortwine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/coewine",
+      "instagram": "https://www.instagram.com/coewine/"
+    },
+    {
+      "name": "Edna Valley Vineyard",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://ednavalleyvineyard.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/ednavalleyvineyard",
+      "instagram": "https://www.instagram.com/ednavalleyvineyard/"
+    },
+    {
+      "name": "Chronic Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Paso Robles",
+      "website": "https://chroniccellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/chroniccellarswine",
+      "instagram": "https://www.instagram.com/chroniccellars/"
+    },
+    {
+      "name": "Biddle Ranch Vineyard",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://biddleranch.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/biddleranchvineyard",
+      "instagram": "https://www.instagram.com/biddleranchvineyard/"
+    },
+    {
+      "name": "Hawks Hill Winery/Boutz Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://lonemadrone.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/lonemadrone",
+      "instagram": "https://www.instagram.com/lonemadronewines/"
+    },
+    {
+      "name": "Minassian-Young Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://m-yv.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/minassianyoung",
+      "instagram": "https://www.instagram.com/minassianyoung/"
+    },
+    {
+      "name": "Fratelli Perata",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://fratelliperata.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/fratelliperata"
+    },
+    {
+      "name": "Castoro Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Templeton",
+      "website": "https://castorocellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/castorocellars",
+      "instagram": "https://www.instagram.com/castorocellars/"
+    },
+    {
+      "name": "PasoPort / Per Cazo Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://pasoportwine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/325502397056",
+      "instagram": "https://www.instagram.com/pasoportwineco/"
+    },
+    {
+      "name": "Pear Valley Vineyard & Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://pearvalley.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/pearvalleyestatewines",
+      "instagram": "https://www.instagram.com/pearvalleyestatewines/"
+    },
+    {
+      "name": "Gelfand Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://gelfandvineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/dresserwinery",
+      "instagram": "https://www.instagram.com/dresser_winery/"
+    },
+    {
+      "name": "Le Vigne Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://levignewinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/levignewine",
+      "instagram": "https://www.instagram.com/levignewinery/"
+    },
+    {
+      "name": "Laetitia Vineyard And Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://laetitiawine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/laetitiawine",
+      "instagram": "https://www.instagram.com/laetitiawine/"
+    },
+    {
+      "name": "Oso Libre Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://osolibre.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/osovino",
+      "instagram": "https://www.instagram.com/osolibrewinery/"
+    },
+    {
+      "name": "Kaleidos",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://kaleidoswine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/kaleidoswine",
+      "instagram": "https://www.instagram.com/kaleidoswine/"
+    },
+    {
+      "name": "Penman Springs Vineyard",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://penmansprings.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/penmansprings"
+    },
+    {
+      "name": "Chamisal Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://chamisalvineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/chamisal.vineyards",
+      "instagram": "https://www.instagram.com/chamisalvyd/"
+    },
+    {
+      "name": "Thacher Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://thacherwinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thacher.winery",
+      "instagram": "https://www.instagram.com/thacherwinery/"
+    },
+    {
+      "name": "Victor Hugo Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://victorhugowinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/215669228483149"
+    },
+    {
+      "name": "Ecluse Wines",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://eclusewines.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/eclusewines",
+      "instagram": "https://www.instagram.com/eclusewines/"
+    },
+    {
+      "name": "Tackitt Family Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://tackittfamilyvineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/tackittfamilyvineyards",
+      "instagram": "https://www.instagram.com/tackittfamilyvineyards/"
+    },
+    {
+      "name": "Michael Gill Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Paso Robles",
+      "website": "https://gillcellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/michaelgillcellars"
+    },
+    {
+      "name": "Peachy Canyon Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Templeton",
+      "website": "https://peachycanyon.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/peachycanyonwinery",
+      "instagram": "https://www.instagram.com/peachycanyonwinery/"
+    },
+    {
+      "name": "Walt Wines",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Sonoma",
+      "website": "https://waltwines.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/waltwines",
+      "instagram": "https://www.instagram.com/waltwines/"
+    },
+    {
+      "name": "Roche Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Sonoma",
+      "website": "https://rochewinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/rochewinery",
+      "instagram": "https://www.instagram.com/rochewinery/"
+    },
+    {
+      "name": "Wolff Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "San Luis Obispo",
+      "website": "https://wolffvineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/wolffvineyards",
+      "instagram": "https://www.instagram.com/wolffvineyards/"
+    },
+    {
+      "name": "Kelsey See Canyon Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "San Luis Obispo",
+      "website": "https://kelseywine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/kelseywine",
+      "instagram": "https://www.instagram.com/kelseywine/"
+    },
+    {
+      "name": "Mitchella Vineyard & Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://mitchella.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/115736705241",
+      "instagram": "https://www.instagram.com/mitchellawinery/"
+    },
+    {
+      "name": "Greenwood Ridge Vineyards Tasting Room",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://greenwoodridge.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/134391986611197",
+      "instagram": "https://www.instagram.com/greenwood_ridge/"
+    },
+    {
+      "name": "Harmony Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://harmonycellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/harmonycellars",
+      "instagram": "https://www.instagram.com/harmonycellars/"
+    },
+    {
+      "name": "Cline Cellars",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://clinecellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/clinefamilycellars",
+      "instagram": "https://www.instagram.com/clinecellars/"
+    },
+    {
+      "name": "Desparada Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://desparada.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/desparadawine/"
+    },
+    {
+      "name": "Nicora Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://nicorawine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/nicorawinery",
+      "instagram": "https://www.instagram.com/nicorawinery/"
+    },
+    {
+      "name": "Moonstone Crossing Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://moonstonecrossing.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/moonstonecrossing/"
+    },
+    {
+      "name": "M & B Discount Wine & Liquor",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Sacramento",
+      "website": "https://mbdiscountwinesliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/mbdiscountwinesliquors",
+      "instagram": "https://www.instagram.com/mbdiscountwinesliquors/"
+    },
+    {
+      "name": "Corked",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Buena Park",
+      "website": "https://shopcorked.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/corked_buenapark/"
+    },
+    {
+      "name": "Vendome Wine & Spirits",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Fullerton",
+      "website": "https://vendomes.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/vendomewinespirits",
+      "instagram": "https://www.instagram.com/vendomefullerton/"
+    },
+    {
+      "name": "LaRocca Tasting Room",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Chico",
+      "website": "https://laroccavineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/laroccavineyards",
+      "instagram": "https://www.instagram.com/larocca_vineyards/"
+    },
+    {
+      "name": "Asuncion Ridge Vineyards",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://asuncionridge.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/asuncionwine",
+      "instagram": "https://www.instagram.com/asuncionwine/"
+    },
+    {
+      "name": "Gary's Wine and Marketplace",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://garyswine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/garyswine",
+      "instagram": "https://www.instagram.com/garys_wine/"
+    },
+    {
+      "name": "Hi-Lo Liquor Market",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Culver City",
+      "website": "https://hiloliquor.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/hiloliquor",
+      "instagram": "https://www.instagram.com/hiloliquor/"
+    },
+    {
+      "name": "JAX Tasting Room",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://jaxvineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/jaxvineyards",
+      "instagram": "https://www.instagram.com/jaxvineyards/"
+    },
+    {
+      "name": "Weatherborne Wine",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://weatherborne.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/100004180544440",
+      "instagram": "https://www.instagram.com/weatherborne/"
+    },
+    {
+      "name": "Ferry Plaza Wine Merchant",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "website": "https://fpwm.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/ferryplazawinemerchant",
+      "instagram": "https://www.instagram.com/ferryplazawine/"
+    },
+    {
+      "name": "Gold River Distillery",
+      "category": "distillery",
+      "states": [
+        "CA"
+      ],
+      "website": "https://goldriverdistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/goldriverdistillery",
+      "instagram": "https://www.instagram.com/goldriverdistillery/"
+    },
+    {
+      "name": "Hanson of Sonoma Distillery",
+      "category": "distillery",
+      "states": [
+        "CA"
+      ],
+      "city": "Sonoma",
+      "website": "https://hansonofsonoma.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/hansonofsonoma",
+      "instagram": "https://www.instagram.com/hansondistillery/"
+    },
+    {
+      "name": "San Diego Distillery",
+      "category": "distillery",
+      "states": [
+        "CA"
+      ],
+      "city": "Spring Valley",
+      "website": "https://sddistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/sddistillery/"
+    },
+    {
+      "name": "Storyhouse Spirits",
+      "category": "distillery",
+      "states": [
+        "CA"
+      ],
+      "city": "San Diego",
+      "website": "https://storyhousespirits.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/storyhousespiritsca",
+      "instagram": "https://www.instagram.com/storyhousespiritsca/"
+    },
+    {
+      "name": "Devils Creek Distillery",
+      "category": "distillery",
+      "states": [
+        "CA"
+      ],
+      "website": "https://devilscreekdistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/dcdistillery",
+      "instagram": "https://www.instagram.com/devilscreekdistillery/"
+    },
+    {
+      "name": "Bonnie Brae Liquor",
+      "category": "store",
+      "states": [
+        "CO"
+      ],
+      "website": "https://bonniebraeliquor.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/bonniebraeliquor",
+      "instagram": "https://www.instagram.com/bonniebraeliquor/"
+    },
+    {
+      "name": "Whole Foods Wine & Spirits",
+      "category": "store",
+      "states": [
+        "CO"
+      ],
+      "city": "Boulder",
+      "website": "https://wholefoodsmarket.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/wholefoodsmarket",
+      "instagram": "https://www.instagram.com/wholefoods/"
     }
   ]
 }

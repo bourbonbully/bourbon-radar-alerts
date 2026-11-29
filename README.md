@@ -4,8 +4,8 @@ This repository holds the public alert data used by the **Bourbon Bully – Bour
 plus the published web version of the app in `app/` (open it at https://bourbonbully.github.io/bourbon-radar-alerts/app/).
 It is updated automatically. The app's source code is kept private.
 
-- Last updated: 2026-11-29T09:37:22.227Z
-- Alerts: 96 (71 verified)
+- Last updated: 2026-11-29T11:35:32.826Z
+- Alerts: 95 (70 verified)
 
 **Verified** = listed on the venue or organizer’s own official calendar with a date and place.
 **Unconfirmed** = an announcement or third-party listing; always check the original source link.

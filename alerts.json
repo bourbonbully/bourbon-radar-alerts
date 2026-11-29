@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-29T09:37:22.227Z",
-  "alertCount": 96,
-  "verifiedCount": 71,
-  "sourcesChecked": 195,
+  "generatedAt": "2026-11-29T11:35:32.826Z",
+  "alertCount": 95,
+  "verifiedCount": 70,
+  "sourcesChecked": 216,
   "states": [
     "AZ",
     "CA",
@@ -28,22 +28,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "411b70911788",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event – Tampa",
-      "startsAt": "2026-11-28T23:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us at ABC Fine Wine & Spirits in Tampa, FL for a free tasting of our award-winning whiskey. ABC Fine Wine & Spirits 14729 North Dale Mabry Hwy Tampa, FL 33618",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-86/",
-      "firstSeenAt": "2026-11-25T17:52:17.307Z"
-    },
     {
       "id": "78bdb283bf5c",
       "status": "verified",
