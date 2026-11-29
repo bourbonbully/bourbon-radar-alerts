@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:28:40.315Z",
+  "generatedAt": "2026-11-29T19:38:18.938Z",
   "count": 773,
   "places": [
     {
@@ -851,7 +851,7 @@
         "ID"
       ],
       "website": "https://idaholiquor.com/special-releases",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {

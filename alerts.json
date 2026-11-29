@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-29T17:28:40.315Z",
-  "alertCount": 102,
+  "generatedAt": "2026-11-29T19:38:18.938Z",
+  "alertCount": 101,
   "verifiedCount": 77,
-  "sourcesChecked": 216,
+  "sourcesChecked": 215,
   "states": [
     "AZ",
     "CA",
@@ -706,21 +706,21 @@
       "firstSeenAt": "2026-11-28T05:40:09.754Z"
     },
     {
-      "id": "7d4e27403536",
+      "id": "3047bea4e67d",
       "status": "verified",
       "type": "Bottle Arrival",
-      "title": "Ben Holladay 6 Year Ancient Cave Collection Cask Strength Bourbon 750ML – new arrival at Liquor Barn",
+      "title": "Three Floyds Dark Lord Whiskey 750ML – new arrival at Liquor Barn",
       "venue": "Liquor Barn",
       "state": "IL",
-      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Ben Holladay 6 Year Ancient Cave Collection Cask Strength Bourbon 750ML",
-      "price": "$89.99",
+      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $74.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Three Floyds Dark Lord Whiskey 750ML",
+      "price": "$74.99",
       "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Ben_Holladay_6_Year_Ancient_Cave_Collection_Cask_Strength_Bourbon_750ML_-_lb_d4a86e1d-c0ea-4605-8009-63d811f7bae4.webp?v=1795905565",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/ThreeFloydsDarkLordWhiskey750ML.webp?v=1795812257",
       "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/ben-holladay-6-year-ancient-cave-collection-cask-strength-bourbon-750ml",
-      "publishedAt": "2026-11-27T23:36:09.015Z",
-      "firstSeenAt": "2026-11-27T23:36:09.015Z"
+      "sourceUrl": "https://theliquorbarn.com/products/three-floyds-dark-lord-whiskey-750ml",
+      "publishedAt": "2026-11-27T21:38:42.682Z",
+      "firstSeenAt": "2026-11-27T21:38:42.682Z"
     },
     {
       "id": "19bcdb7494ce",
@@ -1002,20 +1002,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c13381ac0453387d3f12b4acf9d7b&url=https%3a%2f%2fwww.yahoo.com%2flifestyle%2farticles%2fditch-eagle-rare-10-bold-120000387.html&c=5078010287300798311&mkt=en-us",
       "publishedAt": "2026-11-27T04:01:00.000Z",
       "firstSeenAt": "2026-11-28T11:56:30.024Z"
-    },
-    {
-      "id": "91c94ca4a82a",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Pappy Van Winkle, Blanton's – reported (KY)",
-      "state": "KY",
-      "details": "Kentucky bourbon. They also make Blanton's and Pappy Van Winkle.",
-      "bottleName": "Pappy Van Winkle",
-      "availability": "Posted on Bluesky Nov 26, 11:48 AM – not confirmed in stock",
-      "sourceName": "@vagabonding.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/vagabonding.bsky.social/post/3n3aaaifvvs2t",
-      "publishedAt": "2026-11-26T17:48:25.434Z",
-      "firstSeenAt": "2026-11-26T19:49:03.612Z"
     },
     {
       "id": "a7bb2e0bb1c9",
