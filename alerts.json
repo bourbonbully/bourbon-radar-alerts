@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-29T05:39:18.895Z",
-  "alertCount": 98,
+  "generatedAt": "2026-11-29T07:57:34.817Z",
+  "alertCount": 96,
   "verifiedCount": 71,
-  "sourcesChecked": 195,
+  "sourcesChecked": 194,
   "states": [
     "AZ",
     "CA",
@@ -28,18 +28,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "df52daf3a249",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "SHOP SMALL Sips & Specials",
-      "startsAt": "2026-11-28T19:00:00.000Z",
-      "state": "WI",
-      "details": "Drop by and step into our production room on Shop Small Saturday from 1-4pm. Free samples of our locally produced spirits, made with our pristine waters, regional grains and botanicals, and featuring: Flavored Vodkas, Gins, Moonshines, Rums and Whiskeys High Quality Base Spirits: Premium Vodka, Northwoods Gin, White Rum and Original Moonshine Barrel-Aged Spirits: Bourbon, Brandy, Gin, Whiskey and Moonshine 10% off…",
-      "sourceName": "Northern Waters Distillery (Minocqua, WI)",
-      "sourceUrl": "https://northernwatersdistillery.com/event/shop-small-samples-specials/",
-      "firstSeenAt": "2026-11-25T12:13:14.515Z"
-    },
     {
       "id": "411b70911788",
       "status": "verified",
@@ -1005,20 +993,6 @@
       "sourceUrl": "https://dandm.com/products/glendronach-28-year-oloroso-single-cask-4195-single-malt-scotch-whisky",
       "publishedAt": "2026-11-26T12:10:53.766Z",
       "firstSeenAt": "2026-11-26T12:10:53.766Z"
-    },
-    {
-      "id": "db4287f685be",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller – reported (CA)",
-      "state": "CA",
-      "details": "My oldest book is a leather-bound copy of Bancroft’s “California Pastorale,” that I read while writing The Master of Monterey. Sam Weller in Salt Lake City found it for me and was so pleased he called me himself.",
-      "bottleName": "Weller",
-      "availability": "Posted on Bluesky Nov 26, 12:34 AM – not confirmed in stock",
-      "sourceName": "@lwcoates.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/lwcoates.bsky.social/post/3n372lkoips2v",
-      "publishedAt": "2026-11-26T06:34:34.711Z",
-      "firstSeenAt": "2026-11-26T08:10:51.029Z"
     },
     {
       "id": "3ccf21c29ce5",
