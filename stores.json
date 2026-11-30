@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:45:52.082Z",
-  "count": 902,
+  "generatedAt": "2026-11-30T17:44:49.074Z",
+  "count": 1028,
   "places": [
     {
       "name": "Amalga Distillery (Juneau, AK)",
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -963,6 +963,42 @@
       "instagram": "https://www.instagram.com/tristateliquors4319/"
     },
     {
+      "name": "Grove Liquors (Miami, FL)",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Miami",
+      "website": "https://milamsmarkets.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/milamsmarkets",
+      "instagram": "https://www.instagram.com/milamsmarkets/"
+    },
+    {
+      "name": "Lueken's Wine & Spirits online shop (FL)",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "website": "https://luekensliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/luekensliquors",
+      "instagram": "https://www.instagram.com/luekensliquors/"
+    },
+    {
+      "name": "Ocean 9 Liquor (FL)",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "website": "https://ocean9liquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/ocean9liquor/"
+    },
+    {
       "name": "Riverside Liquors (FL)",
       "category": "store",
       "states": [
@@ -973,6 +1009,55 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/rsljax",
       "instagram": "https://www.instagram.com/riversideliquors/"
+    },
+    {
+      "name": "3 Parks Wine (Atlanta, GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Atlanta",
+      "website": "https://3parkswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/3parkswine",
+      "instagram": "https://www.instagram.com/3parkswine/"
+    },
+    {
+      "name": "Perrine's Wine Shop (GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://perrineswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/perrineswineshop",
+      "instagram": "https://www.instagram.com/perrineswine/"
+    },
+    {
+      "name": "Princeville Wine Market online shop (Princeville, HI)",
+      "category": "store",
+      "states": [
+        "HI"
+      ],
+      "city": "Princeville",
+      "website": "https://princevillewinemarket.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "The Wine Shop (Koloa, HI)",
+      "category": "store",
+      "states": [
+        "HI"
+      ],
+      "city": "Koloa",
+      "website": "https://thewineshopkauai.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/thewineshopkauai",
+      "instagram": "https://www.instagram.com/thewineshopkauai/"
     },
     {
       "name": "Cedar Ridge Distillery (Swisher, IA)",
@@ -1343,6 +1428,30 @@
       "watches": "Releases, tastings and distillery events"
     },
     {
+      "name": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Lenexa",
+      "website": "https://gomersofkansas.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/gomers-of-kansas-141681939192071",
+      "instagram": "https://www.instagram.com/gomersofks/"
+    },
+    {
+      "name": "On the Rocks (Lawrence, KS)",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Lawrence",
+      "website": "https://lawrenceontherocks.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
       "name": "Heaven Hill Distilleries (KY)",
       "category": "distillery",
       "states": [
@@ -1368,6 +1477,18 @@
       "instagram": "https://www.instagram.com/jepthacreed/"
     },
     {
+      "name": "Acquistapace's Wine & Cheese (Mandeville, LA)",
+      "category": "store",
+      "states": [
+        "LA"
+      ],
+      "city": "Mandeville",
+      "website": "https://acquistapace.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/acquistapaces.supermarket"
+    },
+    {
       "name": "Montgomery County MD (ABS) highly allocated bourbon releases",
       "category": "authority",
       "states": [
@@ -1376,6 +1497,43 @@
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
       "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
+    },
+    {
+      "name": "Bier Cellar online shop (Portland, ME)",
+      "category": "store",
+      "states": [
+        "ME"
+      ],
+      "city": "Portland",
+      "website": "https://biercellar.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/biercellar",
+      "instagram": "https://www.instagram.com/biercellar/"
+    },
+    {
+      "name": "Bow Street Beverage (ME)",
+      "category": "store",
+      "states": [
+        "ME"
+      ],
+      "website": "https://bowstreetbeverage.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/bowbeverage",
+      "instagram": "https://www.instagram.com/bowstreetbeverage/"
+    },
+    {
+      "name": "Vessel & Vine (Brunswick, ME)",
+      "category": "store",
+      "states": [
+        "ME"
+      ],
+      "city": "Brunswick",
+      "website": "https://vesselandvine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/vesselandvine/"
     },
     {
       "name": "Black Star Farms Old Mission (MI)",
@@ -1571,7 +1729,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -7066,17 +7224,6 @@
       "facebook": "https://www.facebook.com/jaysliquorandcigar"
     },
     {
-      "name": "Ocean 9 Liquor",
-      "category": "store",
-      "states": [
-        "FL"
-      ],
-      "website": "http://ocean9liquor.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/ocean9liquor/"
-    },
-    {
       "name": "Maw's Mountain Moonshine",
       "category": "distillery",
       "states": [
@@ -7134,7 +7281,8 @@
       "website": "https://www.shopvinoteca.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/shopvinoteca"
+      "facebook": "https://www.facebook.com/shopvinoteca",
+      "instagram": "https://www.instagram.com/shopvinoteca/"
     },
     {
       "name": "Spirits on Washington",
@@ -7158,6 +7306,7 @@
       "website": "https://www.tappedathens.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/tapped-athens-wine-tasting-market-110767781278604",
       "instagram": "https://www.instagram.com/tappedathens/"
     },
     {
@@ -7229,7 +7378,8 @@
       "website": "https://jackieswineandspirits.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/jackies.wine.spirits.brews"
+      "facebook": "https://www.facebook.com/jackies.wine.spirits.brews",
+      "instagram": "https://www.instagram.com/jackiesfws/"
     },
     {
       "name": "Good Spirits Package",
@@ -7407,7 +7557,8 @@
       "website": "https://cenitawinery.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/cenitawinery"
+      "facebook": "https://www.facebook.com/cenitavineyard",
+      "instagram": "https://www.instagram.com/cenitavineyards/"
     },
     {
       "name": "Cane Creek Vineyards Tasting Room",
@@ -7418,7 +7569,8 @@
       "website": "https://www.cranecreekvineyards.com",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/cranecreekvineyards"
+      "facebook": "https://www.facebook.com/cranecreekvineyards",
+      "instagram": "https://www.instagram.com/cranecreekvineyards/"
     },
     {
       "name": "Sharp Mountain Vineyards Tasting Room",
@@ -7430,7 +7582,8 @@
       "website": "https://sharpmountainvineyards.com/",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/sharp.mountain"
+      "facebook": "https://www.facebook.com/sharp.mountain",
+      "instagram": "https://www.instagram.com/sharpmountainvineyardwinery/"
     },
     {
       "name": "City Liquor",
@@ -8059,7 +8212,8 @@
       "website": "https://www.facebook.com/100066454247567",
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/100066454247567"
+      "facebook": "https://www.facebook.com/corkandbarrel",
+      "instagram": "https://www.instagram.com/corkbarrel/"
     },
     {
       "name": "Chrome Liquors",
@@ -10966,6 +11120,1400 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "instagram": "https://www.instagram.com/caraluzziswineandspirits/"
+    },
+    {
+      "name": "Thirsty Portland Liqour Store",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://www.instagram.com/thirstyportlandor/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/thirstyportlandor/"
+    },
+    {
+      "name": "New Deal Bottle Shop",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://newdealbottleshop.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/newdealdistillery",
+      "instagram": "https://www.instagram.com/newdealpdx/"
+    },
+    {
+      "name": "Living Room Wines",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://www.livingroomwinespdx.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/livingroomwinespdx/"
+    },
+    {
+      "name": "North Medford Liquor and Tobacco",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Medford",
+      "website": "https://northmedfordliquorstore.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/nmliquorandtobacco"
+    },
+    {
+      "name": "Milton Freewater Liquor Store 63",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Milton-Freewater",
+      "website": "https://www.facebook.com/272269079815611",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/272269079815611"
+    },
+    {
+      "name": "Powell Liquor Store",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://www.facebook.com/powellliquor",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/powellliquor"
+    },
+    {
+      "name": "Tigard Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Tigard",
+      "website": "https://tigardspirits.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/tigardliquor"
+    },
+    {
+      "name": "Cottage Grove Cigar and Drink",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Cottage Grove",
+      "website": "https://www.facebook.com/cottagegrovecigaranddrink",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/cottagegrovecigaranddrink"
+    },
+    {
+      "name": "Woodstock Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://www.facebook.com/woodstock-liquor-104693053018161",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/woodstock-liquor-104693053018161"
+    },
+    {
+      "name": "Sherwood Liquor Store",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Sherwood",
+      "website": "https://www.facebook.com/sherwood-liquor-store-653806147980776",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/sherwood-liquor-store-653806147980776"
+    },
+    {
+      "name": "Bend North Liquor Store",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Bend",
+      "website": "https://www.facebook.com/bendnorthliquorstore",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/bendnorthliquorstore"
+    },
+    {
+      "name": "Bend South Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Bend",
+      "website": "https://www.facebook.com/bendsouthliquor",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/bendsouthliquor"
+    },
+    {
+      "name": "West Bend Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Bend",
+      "website": "https://www.facebook.com/westbendliquor",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/westbendliquor"
+    },
+    {
+      "name": "Tualatin Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Tualatin",
+      "website": "http://tualatinliquor.net/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/tualatinliquor"
+    },
+    {
+      "name": "Baseline Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Hillsboro",
+      "website": "http://baselineliquor.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/baselineliquor1"
+    },
+    {
+      "name": "Barnes Specialty Liquor",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://www.barnesliquor.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/barnesliquor"
+    },
+    {
+      "name": "Margo's Wine Shop",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "website": "https://www.margoswineshop.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/margoswineshop",
+      "instagram": "https://www.instagram.com/margos.wine.shop/"
+    },
+    {
+      "name": "Brewers Outlet",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Lancaster",
+      "website": "https://www.facebook.com/brewersoe",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/brewersoe"
+    },
+    {
+      "name": "Bluebird Distilling",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "city": "Phoenixville",
+      "website": "https://www.bluebirddistilling.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/bluebirddistilling"
+    },
+    {
+      "name": "Beer Peddler",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Philadelphia",
+      "website": "https://www.facebook.com/beerpeddlers",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/beerpeddlers"
+    },
+    {
+      "name": "HEWN spirits",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Lahaska",
+      "website": "https://www.hewnspirits.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/hewnspirits"
+    },
+    {
+      "name": "Five Saints Distilling",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "city": "Norristown",
+      "website": "https://fivesaintsdistilling.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/fivesaintsdistilling/"
+    },
+    {
+      "name": "Tall Pines Distillery",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "city": "Salisbury",
+      "website": "https://tallpinesdistillery.com/location/salisbury-pa/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/tallpinesdistillery"
+    },
+    {
+      "name": "Manatawny Still Works",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "website": "https://www.manatawnystillworks.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/manatawnystillworks",
+      "instagram": "https://www.instagram.com/manatawnystillworks/"
+    },
+    {
+      "name": "Pennside Distributors",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Reading",
+      "website": "https://www.facebook.com/pennsidebeer",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/pennsidebeer"
+    },
+    {
+      "name": "4th Street Beer",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Ambridge",
+      "website": "https://www.facebook.com/4thstreetbeer",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/4thstreetbeer"
+    },
+    {
+      "name": "Penn Brew Station",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "West Grove",
+      "website": "https://pennbrewstation.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/pennbrewstation"
+    },
+    {
+      "name": "W. R. Hickey Beer Distributor",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "State College",
+      "website": "https://wrhickey.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/wrhickey",
+      "instagram": "https://www.instagram.com/wrhickeybeerdistributor/"
+    },
+    {
+      "name": "Beer Guys",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Havertown",
+      "website": "https://www.facebook.com/beerguysofhavertown",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/beerguysofhavertown"
+    },
+    {
+      "name": "HACC's Beer Store",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Downingtown",
+      "website": "https://www.facebook.com/haccsbeer",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/haccsbeer"
+    },
+    {
+      "name": "Below Deck Bottle Shop",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Conshohocken",
+      "website": "https://boathousepa.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/belowdeckbottleshop",
+      "instagram": "https://www.instagram.com/belowdeckbottleshop/"
+    },
+    {
+      "name": "Cullari Vineyards and Winery",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Lititz",
+      "website": "https://cullariwineshershey.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/cullarivineyards/"
+    },
+    {
+      "name": "Stone & Key Cellars",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Ambler",
+      "website": "https://stoneandkeycellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/stoneandkeycellars/"
+    },
+    {
+      "name": "Chicken Hill Distillery",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Lancaster",
+      "website": "https://www.chickenhilldistillery.com/lancaster",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/chdinlancaster"
+    },
+    {
+      "name": "Solera Wine Co",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "website": "https://solerapgh.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/solerawinecopgh/"
+    },
+    {
+      "name": "Buy Rite Beer",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Morgantown",
+      "website": "https://www.facebook.com/61553115592141",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/61553115592141"
+    },
+    {
+      "name": "Hook & Flask Still Works",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "city": "Carlisle",
+      "website": "https://www.hookandflaskstillworks.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/hookandflaskstillworks"
+    },
+    {
+      "name": "Roots Beer Distributor",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Mount Joy",
+      "website": "https://www.facebook.com/100089997971606",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/100089997971606"
+    },
+    {
+      "name": "Oak Spring Winery",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Altoona",
+      "website": "https://www.instagram.com/oakspringwineryaltoona/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/oakspringwineryaltoona/"
+    },
+    {
+      "name": "Beer Mart",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Reading",
+      "website": "https://www.beermart.net/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thebeermart"
+    },
+    {
+      "name": "Barrel 21 Distillery & Dining",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "city": "State College",
+      "website": "https://www.barrel21distillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/barrel21distillery",
+      "instagram": "https://www.instagram.com/barrel21distillery/"
+    },
+    {
+      "name": "Waltz Vineyards",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Intercourse",
+      "website": "https://www.kitchenkettle.com/members/waltz-vineyards.asp",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/100063787075408"
+    },
+    {
+      "name": "Lou Beverage",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Downingtown",
+      "website": "https://loubeverage.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/loubeverage",
+      "instagram": "https://www.instagram.com/loubeverageinc/"
+    },
+    {
+      "name": "Social Still",
+      "category": "distillery",
+      "states": [
+        "PA"
+      ],
+      "city": "Bethlehem",
+      "website": "https://www.socialstill.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/socialstill",
+      "instagram": "https://www.instagram.com/socialstilldistillery/"
+    },
+    {
+      "name": "Railside Beverage",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Danville",
+      "website": "https://www.facebook.com/railsidebeverage",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/railsidebeverage"
+    },
+    {
+      "name": "Northbound Beverage",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Brookville",
+      "website": "https://www.moreybeverage.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/61575023278459"
+    },
+    {
+      "name": "The Bar Cart",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "West Reading",
+      "website": "https://www.thebarcartpa.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thebarcartpa"
+    },
+    {
+      "name": "Waywood Beverage",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Kennett Square",
+      "website": "https://www.waywoodbeverage.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/waywoodbeverage"
+    },
+    {
+      "name": "Seven Cuz Beer Store",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Lebanon",
+      "website": "https://www.facebook.com/7cuzbeer",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/7cuzbeer"
+    },
+    {
+      "name": "Chester County Beverage",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Parkesburg",
+      "website": "https://www.chestercountybeverage.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/ccbeerguys/"
+    },
+    {
+      "name": "Kog Hill Winery",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Morgantown",
+      "website": "https://koghillwinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/koghillwinery"
+    },
+    {
+      "name": "Benton Beer Barn",
+      "category": "store",
+      "states": [
+        "PA"
+      ],
+      "city": "Benton",
+      "website": "https://www.facebook.com/451687675011346",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/451687675011346"
+    },
+    {
+      "name": "Thorpe's Wine & Spirits",
+      "category": "store",
+      "states": [
+        "RI"
+      ],
+      "city": "East Greenwich",
+      "website": "https://www.facebook.com/thorpes-wine-spirits-163570090364922",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thorpes-wine-spirits-163570090364922"
+    },
+    {
+      "name": "Angels Liquor",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Daytona Beach",
+      "website": "https://angelsliquor.org/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/angelsliquorstore/"
+    },
+    {
+      "name": "Market Square Liquors",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Tallahassee",
+      "website": "https://marketsquareliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/msliquors",
+      "instagram": "https://www.instagram.com/marketsquareliquors/"
+    },
+    {
+      "name": "Nat Nat",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Naples",
+      "website": "https://naturalwinesnaples.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/lazadaindonesia",
+      "instagram": "https://www.instagram.com/lazada_id/"
+    },
+    {
+      "name": "New South Spirits",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Greenville",
+      "website": "https://newsouthspirits.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/newsouthspiritsgvl"
+    },
+    {
+      "name": "Harvards Wine & Beverage",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Aiken",
+      "website": "https://www.facebook.com/harvardswineandbeverage",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/harvardswineandbeverage"
+    },
+    {
+      "name": "The Wine Shop of Travelers Rest",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Travelers Rest",
+      "website": "https://www.thewineshopoftravelersrest.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/61550873266904"
+    },
+    {
+      "name": "Rudy's House of Spirits",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Greenville",
+      "website": "https://rudyshouseofspirits.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/rudyshouseofspirits"
+    },
+    {
+      "name": "Burris Liquor",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Charleston",
+      "website": "http://www.burrisliquors.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/burrisliquors"
+    },
+    {
+      "name": "Tavern at Rainbow Row",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Charleston",
+      "website": "https://www.charlestonspirits.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thetaverncharleston"
+    },
+    {
+      "name": "Uncork Charleston",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Charleston",
+      "website": "https://www.uncorkchs.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/uncorkcharleston"
+    },
+    {
+      "name": "Wine & Company",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Charleston",
+      "website": "https://www.chswine.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/chswine"
+    },
+    {
+      "name": "Golden Oak Liquors",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Greenville",
+      "website": "https://www.facebook.com/goldenoakliquors",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/goldenoakliquors"
+    },
+    {
+      "name": "Graft Wine Shop",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Charleston",
+      "website": "https://www.graftchs.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/graftchs",
+      "instagram": "https://www.instagram.com/graftchs/"
+    },
+    {
+      "name": "Wine Therapy Tasting Room & Shoppe",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "North Myrtle Beach",
+      "website": "https://winetherapynmb.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/winetherapynmb/"
+    },
+    {
+      "name": "Discount Liquor",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Fort Mill",
+      "website": "https://discountliquorfm.square.site/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/discountliquorsfortmill/"
+    },
+    {
+      "name": "Bourbon & Wine Barn",
+      "category": "store",
+      "states": [
+        "SC"
+      ],
+      "city": "Greenville",
+      "website": "https://www.winebarnsc.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/winebarnsc"
+    },
+    {
+      "name": "Valley Liquor",
+      "category": "store",
+      "states": [
+        "SD"
+      ],
+      "website": "https://www.facebook.com/valleyliquormilbank",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/valleyliquormilbank"
+    },
+    {
+      "name": "101 Liquors and Wine",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "website": "https://101liquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/101liquors",
+      "instagram": "https://www.instagram.com/101liquors/"
+    },
+    {
+      "name": "Basser's Fine Wine & Craft Beer",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "website": "https://bassersfinewine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/bassersfinewineandcraftbeer",
+      "instagram": "https://www.instagram.com/bassersfinewineandcraftbeer/"
+    },
+    {
+      "name": "Norman's Liquors & Fine Wine",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "website": "https://normansliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/normansliquors"
+    },
+    {
+      "name": "Ms. Newby's",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Panama City Beach",
+      "website": "https://msnewbys.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/msnewbys",
+      "instagram": "https://www.instagram.com/msnewbys/"
+    },
+    {
+      "name": "Saint Augustine Distiliery",
+      "category": "distillery",
+      "states": [
+        "FL"
+      ],
+      "city": "Saint Augustine",
+      "website": "https://staugustinedistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/staugustinedistillerycompany",
+      "instagram": "https://www.instagram.com/staugustinedistillery/"
+    },
+    {
+      "name": "Ellen's Wine Room",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Sanford",
+      "website": "https://ellenswineroom.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/ellenswineroom",
+      "instagram": "https://www.instagram.com/ellenswineroom/"
+    },
+    {
+      "name": "Loggerhead Distillery",
+      "category": "distillery",
+      "states": [
+        "FL"
+      ],
+      "city": "Sanford",
+      "website": "https://loggerheaddistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/loggerhead-distillery-1520282824661408",
+      "instagram": "https://www.instagram.com/loggerheaddistillery/"
+    },
+    {
+      "name": "NJoy Spirits",
+      "category": "distillery",
+      "states": [
+        "FL"
+      ],
+      "website": "https://njoyspirits.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/njoyspiritsdistillery",
+      "instagram": "https://www.instagram.com/njoyspirits/"
+    },
+    {
+      "name": "Dark Door Spirits",
+      "category": "distillery",
+      "states": [
+        "FL"
+      ],
+      "city": "Tampa",
+      "website": "https://darkdoorspirits.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/darkdoorspirits",
+      "instagram": "https://www.instagram.com/darkdoorspirits/"
+    },
+    {
+      "name": "Distillery 98",
+      "category": "distillery",
+      "states": [
+        "FL"
+      ],
+      "city": "Santa Rosa Beach",
+      "website": "https://distillery98.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/distillery98",
+      "instagram": "https://www.instagram.com/distillery98/"
+    },
+    {
+      "name": "Green's Package Store",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://greensbeverages.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/greensatl/"
+    },
+    {
+      "name": "Sherlock’s Wine Merchant",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://sherlocks.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/sherlocks-wine-merchant-buckhead-162698610165",
+      "instagram": "https://www.instagram.com/sherlocksatl/"
+    },
+    {
+      "name": "Mac's Beer and Wine",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://macsbeerandwine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/macsbeerandwine",
+      "instagram": "https://www.instagram.com/macsbeerandwine/"
+    },
+    {
+      "name": "Dawson Fine Wine & Spirits",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Dawsonville",
+      "website": "https://dawsonfinewines.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/dawsonfws"
+    },
+    {
+      "name": "Naturally Georgia",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Dahlonega",
+      "website": "https://naturallygeorgia.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/naturallygeorgia",
+      "instagram": "https://www.instagram.com/naturally_georgia_wine/"
+    },
+    {
+      "name": "Broken Anchor Winery",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Acworth",
+      "website": "https://brokenanchorwine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thebrokenanchor1",
+      "instagram": "https://www.instagram.com/brokenanchorwinery/"
+    },
+    {
+      "name": "Cumming Liquors",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Cumming",
+      "website": "https://cummingliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/cumming.liquors/"
+    },
+    {
+      "name": "Village Wine & Spirits",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Athens",
+      "website": "https://villagewineathens.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/villagewinenspirits",
+      "instagram": "https://www.instagram.com/villagewine/"
+    },
+    {
+      "name": "B-21 Fine Wine & Spirits",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Tarpon Springs",
+      "website": "https://b-21.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/b21wine",
+      "instagram": "https://www.instagram.com/b21wine/"
+    },
+    {
+      "name": "Kenny 18 Bottleshop",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Atlanta",
+      "website": "https://kenny18.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/kenny18bts/"
+    },
+    {
+      "name": "Grapes & Grains Wine & Spirits",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://grapesandgrains.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/grapesandgrainsstore",
+      "instagram": "https://www.instagram.com/grapesandgrainsstore/"
+    },
+    {
+      "name": "Vin ATL",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Atlanta",
+      "website": "https://vinatl.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/vinatl-109728878231001",
+      "instagram": "https://www.instagram.com/vin.atl/"
+    },
+    {
+      "name": "Paradise Liquor",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://paradiseliquor.store/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/paradiseliquorstore.marietta",
+      "instagram": "https://www.instagram.com/paradiseliquor.store/"
+    },
+    {
+      "name": "Hightower Creek Vineyards Tasting Room",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://hightowercreekvineyards.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/hightowercreek",
+      "instagram": "https://www.instagram.com/hightowercreekvineyards/"
+    },
+    {
+      "name": "Uncorked by Georgia Bob's",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Byron",
+      "website": "https://gbuncorked.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/165568020191482",
+      "instagram": "https://www.instagram.com/gbuncorked/"
+    },
+    {
+      "name": "ASW Distillery",
+      "category": "distillery",
+      "states": [
+        "GA"
+      ],
+      "city": "Atlanta",
+      "website": "https://aswdistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/aswdistillery",
+      "instagram": "https://www.instagram.com/aswdistillery/"
+    },
+    {
+      "name": "Atlanta Hard Cider Company",
+      "category": "distillery",
+      "states": [
+        "GA"
+      ],
+      "website": "https://atlantahardcider.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/1173950092718098",
+      "instagram": "https://www.instagram.com/atlantahardcider/"
+    },
+    {
+      "name": "Shortbarrel Bourbon",
+      "category": "distillery",
+      "states": [
+        "GA"
+      ],
+      "website": "https://shortbarrelbourbon.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/shortbarrelbourbon",
+      "instagram": "https://www.instagram.com/shortbarrelwhiskey/"
+    },
+    {
+      "name": "Tamura's Fine Wine & Liquors Lahaina",
+      "category": "store",
+      "states": [
+        "HI"
+      ],
+      "website": "https://tamurasfinewine.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/tamurasfinewine/"
+    },
+    {
+      "name": "Koloa Rum Tasting Room",
+      "category": "store",
+      "states": [
+        "HI"
+      ],
+      "website": "https://koloarum.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/koloarum",
+      "instagram": "https://www.instagram.com/koloarum/"
+    },
+    {
+      "name": "Haleiwa Distilling",
+      "category": "distillery",
+      "states": [
+        "HI"
+      ],
+      "city": "Waialua",
+      "website": "https://haleiwadistillingco.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/100088847041576",
+      "instagram": "https://www.instagram.com/haleiwa_distilling_co/"
+    },
+    {
+      "name": "Haliimaile Distillery",
+      "category": "distillery",
+      "states": [
+        "HI"
+      ],
+      "website": "https://haliimailedistilling.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/haliimailedistillingcompany",
+      "instagram": "https://www.instagram.com/haliimailedistilling/"
+    },
+    {
+      "name": "Coiled Wines",
+      "category": "store",
+      "states": [
+        "ID"
+      ],
+      "city": "Garden City",
+      "website": "https://coiledwines.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/coiledwines"
+    },
+    {
+      "name": "City Wine Market",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Lawrence",
+      "website": "https://citywinemarket.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/130532303632157",
+      "instagram": "https://www.instagram.com/citywinemarket/"
+    },
+    {
+      "name": "Rimann Liquors",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "website": "https://rimannliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/rimannliquors",
+      "instagram": "https://www.instagram.com/rimannkc/"
+    },
+    {
+      "name": "Doghouse Liquor",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Hays",
+      "website": "https://boothilldistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/boothilldistillery",
+      "instagram": "https://www.instagram.com/bhdistillery/"
+    },
+    {
+      "name": "R&J Discount Liquor",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Wichita",
+      "website": "https://rjdiscountliquor.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/rjdiscountliquor",
+      "instagram": "https://www.instagram.com/rjdiscountliquor/"
+    },
+    {
+      "name": "Justin's Of Lenexa",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Lenexa",
+      "website": "https://justinsoflenexa.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/2008824399417427",
+      "instagram": "https://www.instagram.com/justinslenexa/"
+    },
+    {
+      "name": "Brown Bag Liquor",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Olathe",
+      "website": "https://brownbagliquor.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/brownbagliquor"
+    },
+    {
+      "name": "Prairie Liquors",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Olathe",
+      "website": "https://prairieliquors.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/prairieliquors",
+      "instagram": "https://www.instagram.com/prairieliquors/"
+    },
+    {
+      "name": "Union Horse Distilling Co.",
+      "category": "distillery",
+      "states": [
+        "KS"
+      ],
+      "city": "Lenexa",
+      "website": "https://unionhorse.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/unionhorse",
+      "instagram": "https://www.instagram.com/unionhorsedistillingco/"
+    },
+    {
+      "name": "W.I.N.O. Wine Institute New Orleans",
+      "category": "store",
+      "states": [
+        "LA"
+      ],
+      "city": "New Orleans",
+      "website": "https://winoschool.org/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/winoschool"
+    },
+    {
+      "name": "Thrifty Liqour",
+      "category": "store",
+      "states": [
+        "LA"
+      ],
+      "city": "Bossier City",
+      "website": "https://saveatthrifty.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/mrthriftydiscountwineandspirits",
+      "instagram": "https://www.instagram.com/mr.thrifty/"
+    },
+    {
+      "name": "Bayou Rum Louisiana Spirits Distillery",
+      "category": "distillery",
+      "states": [
+        "LA"
+      ],
+      "city": "Lacassine",
+      "website": "https://bayourum.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/bayourumdistillery",
+      "instagram": "https://www.instagram.com/bayourumdistillery/"
     }
   ]
 }
