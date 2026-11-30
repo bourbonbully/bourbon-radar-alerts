@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-30T20:48:13.363Z",
+  "generatedAt": "2026-11-30T21:39:55.655Z",
   "alertCount": 182,
   "verifiedCount": 155,
   "sourcesChecked": 439,
@@ -508,23 +508,6 @@
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
-      "id": "924f997ea184",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Maker’s Mark Bourbon Tasting + Take Home a Wax – Dipped Glass!",
-      "startsAt": "2026-12-19T21:00:00.000Z",
-      "venue": "Dirt Cheap Cape Girardeau",
-      "address": "420 S Kingshighway",
-      "city": "Cape Girardeau",
-      "state": "MO",
-      "zip": "63701",
-      "lat": 37.3314,
-      "lng": -89.5841,
-      "sourceName": "Dirt Cheap (Spanish Lake, MO)",
-      "sourceUrl": "https://www.dirtcheapfunfun.com/event/makers-mark-bourbon-tasting-take-home-a-wax-dipped-glass-2/",
-      "firstSeenAt": "2026-11-30T20:48:13.363Z"
-    },
-    {
       "id": "f46c3c87416b",
       "status": "verified",
       "type": "Tasting",
@@ -541,6 +524,23 @@
       "sourceName": "Barrels on Bridge",
       "sourceUrl": "https://www.barrelsonbridge.com/events",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "924f997ea184",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Maker’s Mark Bourbon Tasting + Take Home a Wax – Dipped Glass!",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "venue": "Dirt Cheap Cape Girardeau",
+      "address": "420 S Kingshighway",
+      "city": "Cape Girardeau",
+      "state": "MO",
+      "zip": "63701",
+      "lat": 37.3314,
+      "lng": -89.5841,
+      "sourceName": "Dirt Cheap (Spanish Lake, MO)",
+      "sourceUrl": "https://www.dirtcheapfunfun.com/event/makers-mark-bourbon-tasting-take-home-a-wax-dipped-glass-2/",
+      "firstSeenAt": "2026-11-30T20:48:13.363Z"
     },
     {
       "id": "6f76a29b82af",
