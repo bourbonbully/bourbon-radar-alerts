@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-11-30T21:39:55.655Z",
-  "alertCount": 182,
-  "verifiedCount": 155,
+  "generatedAt": "2026-11-30T23:43:15.674Z",
+  "alertCount": 183,
+  "verifiedCount": 156,
   "sourcesChecked": 439,
   "states": [
     "AZ",
@@ -332,6 +332,25 @@
       "sourceName": "Kentucky Bourbon Trail",
       "sourceUrl": "https://kybourbontrail.com/event/bourbon-sessions-with-jeremy-buchanan-of-hartfield-co/",
       "firstSeenAt": "2026-11-24T16:19:51.825Z"
+    },
+    {
+      "id": "fe7a32e549d7",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Bulleit Bourbon Tasting",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "venue": "Zipps Liquors",
+      "address": "2618 E Franklin Ave",
+      "city": "Minneapolis",
+      "state": "MN",
+      "zip": "55406",
+      "lat": 44.9387,
+      "lng": -93.221,
+      "priceNote": "Free",
+      "details": "Come in the store for samples of Bulleit Bourbon.",
+      "sourceName": "Zipps Liquors (Minneapolis)",
+      "sourceUrl": "https://zippsliquors.com/event/bulleit-bourbon-tasting-2/",
+      "firstSeenAt": "2026-11-30T23:43:15.674Z"
     },
     {
       "id": "a889e99e02bc",
