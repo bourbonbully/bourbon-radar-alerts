@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-01T13:17:20.883Z",
-  "alertCount": 197,
+  "generatedAt": "2026-12-01T14:53:22.731Z",
+  "alertCount": 199,
   "verifiedCount": 169,
   "sourcesChecked": 488,
   "states": [
@@ -671,22 +671,6 @@
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
     },
     {
-      "id": "b0d16ab1e49f",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
-      "startsAt": "2026-12-18T22:00:00.000Z",
-      "venue": "Gomer's of Kansas Fine Wine and Spirits",
-      "city": "Lenexa",
-      "state": "KS",
-      "lat": 38.9653,
-      "lng": -94.8039,
-      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
-      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
-      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
       "id": "ac83bbcd8f65",
       "status": "verified",
       "type": "Tasting",
@@ -705,6 +689,22 @@
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
+      "id": "b0d16ab1e49f",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
+      "startsAt": "2026-12-18T22:00:00.000Z",
+      "venue": "Gomer's of Kansas Fine Wine and Spirits",
+      "city": "Lenexa",
+      "state": "KS",
+      "lat": 38.9653,
+      "lng": -94.8039,
+      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
+      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
+      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
+      "firstSeenAt": "2026-12-01T13:17:20.883Z"
+    },
+    {
       "id": "0763cdb815c7",
       "status": "verified",
       "type": "Distillery Event",
@@ -719,6 +719,24 @@
       "details": "Sat–Sun Dec 19–20 from 11 AM at the distillery.",
       "sourceName": "Ledgerock Distillery",
       "sourceUrl": "https://www.ledgerockdistillery.com/",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "f46c3c87416b",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "13th Century Whiskey – first Wisconsin tasting",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -755,24 +773,6 @@
       "sourceName": "ABC (NC)",
       "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-72af9617c09a10006cd96359/",
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "f46c3c87416b",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "13th Century Whiskey – first Wisconsin tasting",
-      "startsAt": "2026-12-19T21:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "6f76a29b82af",
@@ -852,6 +852,44 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "deb3ff5f7deb",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Idaho State Liquor rare product lottery: new update posted",
+      "state": "ID",
+      "details": "Pappy Van Winkle & Buffalo Trace Antique Collection Lottery",
+      "sourceName": "Idaho State Liquor rare product lottery",
+      "sourceUrl": "https://idaholiquor.com/special-releases",
+      "publishedAt": "2026-12-01T14:53:22.731Z",
+      "firstSeenAt": "2026-11-26T23:38:23.491Z"
+    },
+    {
+      "id": "f89366cd3c07",
+      "status": "unconfirmed",
+      "type": "Barrel Pick",
+      "title": "EXCLUSIVE BARREL PICK ALERT!!",
+      "state": "WI",
+      "details": "EXCLUSIVE BARREL PICK ALERT!! Our friends at Horse Creek Store have something very special (and never before released): Border Bourbon finished in Walnut Syrup! 🥃 Available now, exclusively at Horse Creek Store in Star Prairie, Wisconsin.",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xbugarvt3d37u664ki4njke5/bafkreih4jpvscwzlakueupcdp3vl6n2hlyazcarpn7bmizfaahdwuljno4",
+      "sourceName": "@45thparallelspirit.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/45thparallelspirit.bsky.social/post/3n3miq46vc22u",
+      "publishedAt": "2026-12-01T14:52:16.267Z",
+      "firstSeenAt": "2026-12-01T14:53:22.731Z"
+    },
+    {
+      "id": "b9e70053ad54",
+      "status": "unconfirmed",
+      "type": "Barrel Pick",
+      "title": "The Best Single Barrel Bourbon, Including Our Own Store Picks",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Our favorite single barrel bourbons, from everyday Four Roses and Evan Williams to one-of-a-kind barrels we picked ourselves. More",
+      "sourceName": "Liquor Barn (Chicago suburbs, IL)",
+      "sourceUrl": "https://theliquorbarn.com/blogs/articles/best-single-barrel-bourbon",
+      "publishedAt": "2026-12-01T14:00:02.000Z",
+      "firstSeenAt": "2026-12-01T14:53:22.731Z"
     },
     {
       "id": "472ff56cd5f0",
@@ -2350,18 +2388,6 @@
       "sourceUrl": "https://beachliquors.com/product/eagle-rare-bourbon-750ml/",
       "publishedAt": "2026-11-30T12:16:10.616Z",
       "firstSeenAt": "2026-11-30T12:16:10.616Z"
-    },
-    {
-      "id": "deb3ff5f7deb",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Idaho State Liquor rare product lottery: new update posted",
-      "state": "ID",
-      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • 750 ML | 86.00 Proof Product Code: 7090 Price: $124 99 Rare Character Limited Release Bourbon • Barrel Releases • Lottery Terms and Conditions • 2025 Lottery Recap",
-      "sourceName": "Idaho State Liquor rare product lottery",
-      "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-11-29T17:28:40.315Z",
-      "firstSeenAt": "2026-11-26T23:38:23.491Z"
     },
     {
       "id": "679ea006a601",
