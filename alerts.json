@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-02T13:17:57.376Z",
-  "alertCount": 227,
-  "verifiedCount": 195,
-  "sourcesChecked": 526,
+  "generatedAt": "2026-12-02T15:02:38.931Z",
+  "alertCount": 228,
+  "verifiedCount": 196,
+  "sourcesChecked": 527,
   "states": [
     "AZ",
     "CA",
@@ -690,22 +690,6 @@
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
     },
     {
-      "id": "b0d16ab1e49f",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
-      "startsAt": "2026-12-18T22:00:00.000Z",
-      "venue": "Gomer's of Kansas Fine Wine and Spirits",
-      "city": "Lenexa",
-      "state": "KS",
-      "lat": 38.9653,
-      "lng": -94.8039,
-      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
-      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
-      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
       "id": "ac83bbcd8f65",
       "status": "verified",
       "type": "Tasting",
@@ -724,6 +708,22 @@
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
+      "id": "b0d16ab1e49f",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
+      "startsAt": "2026-12-18T22:00:00.000Z",
+      "venue": "Gomer's of Kansas Fine Wine and Spirits",
+      "city": "Lenexa",
+      "state": "KS",
+      "lat": 38.9653,
+      "lng": -94.8039,
+      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
+      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
+      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
+      "firstSeenAt": "2026-12-01T13:17:20.883Z"
+    },
+    {
       "id": "0763cdb815c7",
       "status": "verified",
       "type": "Distillery Event",
@@ -738,6 +738,24 @@
       "details": "Sat–Sun Dec 19–20 from 11 AM at the distillery.",
       "sourceName": "Ledgerock Distillery",
       "sourceUrl": "https://www.ledgerockdistillery.com/",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "f46c3c87416b",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "13th Century Whiskey – first Wisconsin tasting",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -774,24 +792,6 @@
       "sourceName": "ABC (NC)",
       "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-72af9617c09a10006cd96359/",
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "f46c3c87416b",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "13th Century Whiskey – first Wisconsin tasting",
-      "startsAt": "2026-12-19T21:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "6f76a29b82af",
@@ -889,6 +889,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "afcf6a778e44",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Fireball Blazin Apple Cinnamon Whisky – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $6.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Fireball Blazin Apple Cinnamon Whisky",
+      "price": "$6.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/fireball-blazin-apple-cinnamon-whisky/6b0e1369210b0d542dc3386d?option-id=d713abda25a7180305d77f7733a3350d79a088cb01cfc98fad5002c3e092f9a5",
+      "publishedAt": "2026-12-02T15:02:38.931Z",
+      "firstSeenAt": "2026-12-02T15:02:38.931Z"
     },
     {
       "id": "d66d6a6d0516",
