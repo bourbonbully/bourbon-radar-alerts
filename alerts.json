@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-01T20:53:29.600Z",
-  "alertCount": 198,
+  "generatedAt": "2026-12-02T00:21:36.024Z",
+  "alertCount": 199,
   "verifiedCount": 169,
-  "sourcesChecked": 488,
+  "sourcesChecked": 487,
   "states": [
     "AZ",
     "CA",
@@ -413,6 +413,24 @@
       "firstSeenAt": "2026-11-24T16:19:51.825Z"
     },
     {
+      "id": "a889e99e02bc",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
       "id": "fe7a32e549d7",
       "status": "verified",
       "type": "Tasting",
@@ -430,24 +448,6 @@
       "sourceName": "Zipps Liquors (Minneapolis)",
       "sourceUrl": "https://zippsliquors.com/event/bulleit-bourbon-tasting-2/",
       "firstSeenAt": "2026-11-30T23:43:15.674Z"
-    },
-    {
-      "id": "a889e99e02bc",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
-      "startsAt": "2026-12-10T23:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "e6d1fbf36259",
@@ -834,6 +834,22 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "a998af186675",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Randall's Wines & Spirits allocated whiskey raffles (Fairview Heights, IL): new update posted",
+      "venue": "Randall's Wines & Spirits",
+      "city": "Fairview Heights",
+      "state": "IL",
+      "lat": 38.5954,
+      "lng": -90.0051,
+      "details": "December 2026 Allocated Whiskey Raffle",
+      "sourceName": "Randall's Wines & Spirits allocated whiskey raffles (Fairview Heights, IL)",
+      "sourceUrl": "https://shoprandalls.com/blog",
+      "publishedAt": "2026-12-02T00:21:36.024Z",
+      "firstSeenAt": "2026-12-02T00:21:36.024Z"
     },
     {
       "id": "9840a2fea2be",
