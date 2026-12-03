@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-03T03:19:51.530Z",
+  "generatedAt": "2026-12-03T07:09:58.875Z",
   "alertCount": 227,
   "verifiedCount": 195,
   "sourcesChecked": 528,
@@ -37,20 +37,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "6d6fd5d4f582",
-      "status": "verified",
-      "type": "Distillery Event",
-      "title": "Whiskey Wednesday",
-      "startsAt": "2026-12-02T18:00:00.000Z",
-      "venue": "Mississippi River Distilling",
-      "city": "LeClaire",
-      "state": "IA",
-      "details": "Repeats: 75 upcoming dates. Showing the next one. Join us every Wednesday at both locations for our Whiskey Wednesday ! Specials for Everyone : Save $2 on all whiskey cocktails! Whiskey Club Members : Enjoy Buy One Get One Free whiskey cocktails! If you’re not a Whiskey Club member yet, now’s the time to join! Don’t miss out—grab a friend and let’s make Wednesdays your favorite night of the week!",
-      "sourceName": "Mississippi River Distilling (LeClaire, IA)",
-      "sourceUrl": "https://www.mrdistilling.com/event/whiskey-wednesday/2026-12-02/",
-      "firstSeenAt": "2026-11-26T12:10:53.766Z"
-    },
     {
       "id": "5fb54710b15b",
       "status": "unconfirmed",
@@ -871,6 +857,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "00b36e427582",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Allocated: Jack Daniel's 10-Years-Old Tennessee Whiskey Batch 1 – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $179.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Jack Daniel's 10-Years-Old Tennessee Whiskey Batch 1",
+      "price": "$179.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b10bed2f02341b462e81f4f/large.png",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/jack-daniels-10-years-old-tennessee-whiskey-batch-1/61097f8a24cdc04ad9b6f186?option-id=0015a5281d2a4a78d311b928ed44c699e6e4e1d10971d703b6a863bac65e0830",
+      "publishedAt": "2026-12-03T07:09:58.875Z",
+      "firstSeenAt": "2026-12-03T07:09:58.875Z"
     },
     {
       "id": "f361caf48a14",
