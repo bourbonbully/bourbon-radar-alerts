@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T11:11:27.081Z",
-  "count": 1727,
+  "generatedAt": "2026-12-03T13:26:08.385Z",
+  "count": 1755,
   "places": [
     {
       "name": "Amalga Distillery (Juneau, AK)",
@@ -214,7 +214,7 @@
         "CA"
       ],
       "website": "https://ancientpeaks.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/ancientpeaks",
       "instagram": "https://www.instagram.com/ancientpeaks/"
@@ -857,7 +857,7 @@
         "CA"
       ],
       "website": "https://villasanjuliette.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/villasanjuliette",
       "instagram": "https://www.instagram.com/villasanjuliette/"
@@ -1036,6 +1036,31 @@
       "instagram": "https://www.instagram.com/centennialwineandspirits/"
     },
     {
+      "name": "Coaltrain Liquor online shop (Colorado Springs, CO)",
+      "category": "store",
+      "states": [
+        "CO"
+      ],
+      "city": "Colorado Springs",
+      "website": "https://coaltrainwine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/coaltrainwine/"
+    },
+    {
+      "name": "Hazel's Beverage World online shop (Boulder, CO)",
+      "category": "store",
+      "states": [
+        "CO"
+      ],
+      "city": "Boulder",
+      "website": "https://hazelsboulder.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/hazelsbeverageworld",
+      "instagram": "https://www.instagram.com/hazelsbeverageworld/"
+    },
+    {
       "name": "Highlands Wine & Liquor online shop (Denver, CO)",
       "category": "store",
       "states": [
@@ -1188,6 +1213,43 @@
       "instagram": "https://www.instagram.com/arkdistillery/"
     },
     {
+      "name": "East Coast Wine And Spirits online shop (CT)",
+      "category": "store",
+      "states": [
+        "CT"
+      ],
+      "website": "https://shopateastcoast.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/100087314067676",
+      "instagram": "https://www.instagram.com/east_coast_wine_and_spirits/"
+    },
+    {
+      "name": "Stew Leonard's Wine online shop (Norwalk, CT)",
+      "category": "store",
+      "states": [
+        "CT"
+      ],
+      "city": "Norwalk",
+      "website": "https://stewswines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/stewleonardswinesandspirits",
+      "instagram": "https://www.instagram.com/stewleonardswines/"
+    },
+    {
+      "name": "Worldwide Wine & Spirits online shop (Southington, CT)",
+      "category": "store",
+      "states": [
+        "CT"
+      ],
+      "city": "Southington",
+      "website": "https://worldwidebev.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/ctwineandspirits"
+    },
+    {
       "name": "Beach Liquors online shop (DE)",
       "category": "store",
       "states": [
@@ -1225,6 +1287,19 @@
       "instagram": "https://www.instagram.com/tristateliquors4319/"
     },
     {
+      "name": "Big Daddy's Liquor Store online shop (Surfside, FL)",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Surfside",
+      "website": "https://bigdaddysliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/bigdaddysfl",
+      "instagram": "https://www.instagram.com/bigdaddysfl/"
+    },
+    {
       "name": "Grove Liquors (Miami, FL)",
       "category": "store",
       "states": [
@@ -1250,6 +1325,19 @@
       "instagram": "https://www.instagram.com/luekensliquors/"
     },
     {
+      "name": "M. B. Liquors online shop (Miami Beach, FL)",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Miami Beach",
+      "website": "https://mbliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/miamibeachliquors",
+      "instagram": "https://www.instagram.com/miamibeachliquors/"
+    },
+    {
       "name": "Ocean 9 Liquor (FL)",
       "category": "store",
       "states": [
@@ -1259,6 +1347,17 @@
       "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/ocean9liquor/"
+    },
+    {
+      "name": "Ocean Wine & Spirits online shop (Fort Lauderdale, FL)",
+      "category": "store",
+      "states": [
+        "FL"
+      ],
+      "city": "Fort Lauderdale",
+      "website": "https://oceansliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Riverside Liquors (FL)",
@@ -1286,6 +1385,75 @@
       "instagram": "https://www.instagram.com/3parkswine/"
     },
     {
+      "name": "Cumming Liquors online shop (Cumming, GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "city": "Cumming",
+      "website": "https://cummingliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/cumming.liquors/"
+    },
+    {
+      "name": "Grapes & Grains Wine & Spirits online shop (GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://grapesandgrains.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/grapesandgrainsstore",
+      "instagram": "https://www.instagram.com/grapesandgrainsstore/"
+    },
+    {
+      "name": "Green's Package Store online shop (GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://greensbeverages.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/greensatl/"
+    },
+    {
+      "name": "Island Spirit online shop (GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://islandspiritsav.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Jackie's Fine Wine & Spirits online shop (GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://jackieswineandspirits.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/jackies.wine.spirits.brews",
+      "instagram": "https://www.instagram.com/jackiesfws/"
+    },
+    {
+      "name": "Mac's Beer and Wine online shop (GA)",
+      "category": "store",
+      "states": [
+        "GA"
+      ],
+      "website": "https://macsbeerandwine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/macsbeerandwine",
+      "instagram": "https://www.instagram.com/macsbeerandwine/"
+    },
+    {
       "name": "Perrine's Wine Shop (GA)",
       "category": "store",
       "states": [
@@ -1296,6 +1464,16 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/perrineswineshop",
       "instagram": "https://www.instagram.com/perrineswine/"
+    },
+    {
+      "name": "Koloa Rum Tasting Room online shop (HI)",
+      "category": "store",
+      "states": [
+        "HI"
+      ],
+      "website": "https://shop.koloarum.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Princeville Wine Market online shop (Princeville, HI)",
@@ -1592,7 +1770,7 @@
       ],
       "city": "Oak Lawn",
       "website": "https://kenwoodliquors.biz/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/kenwoodliquors",
       "instagram": "https://www.instagram.com/kenwoodliquors/"
@@ -1876,6 +2054,32 @@
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
+      "name": "Prairie Liquors online shop (Olathe, KS)",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Olathe",
+      "website": "https://prairieliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/prairieliquors",
+      "instagram": "https://www.instagram.com/prairieliquors/"
+    },
+    {
+      "name": "R&J Discount Liquor online shop (Wichita, KS)",
+      "category": "store",
+      "states": [
+        "KS"
+      ],
+      "city": "Wichita",
+      "website": "https://rjdiscountliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/rjdiscountliquor",
+      "instagram": "https://www.instagram.com/rjdiscountliquor/"
+    },
+    {
       "name": "Cox's Spirit Shoppe and Smoker's Outlet Shelbyville online shop (Shelbyville, KY)",
       "category": "store",
       "states": [
@@ -1972,6 +2176,17 @@
       "facebook": "https://www.facebook.com/acquistapaces.supermarket"
     },
     {
+      "name": "Acquistapace's Wine & Cheese online shop (Mandeville, LA)",
+      "category": "store",
+      "states": [
+        "LA"
+      ],
+      "city": "Mandeville",
+      "website": "https://shop.acquistapace.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
       "name": "Barrel & Vine online shop (MA)",
       "category": "store",
       "states": [
@@ -1984,6 +2199,17 @@
       "instagram": "https://www.instagram.com/barrelandvinema/"
     },
     {
+      "name": "Bauer Wine & Spirits online shop (Boston, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Boston",
+      "website": "https://bauerwines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
       "name": "Bob's Famous Discount Liquors online shop (MA)",
       "category": "store",
       "states": [
@@ -1992,6 +2218,205 @@
       "website": "https://jmpetresort.shop/",
       "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Dion's Wine online shop (Woburn, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Woburn",
+      "website": "https://dionswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Fernandez Brothers Liquors online shop (Somerville, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Somerville",
+      "website": "https://fblsomerville.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Four Seasons online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://fourseasonswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/fourseasonswineliquor",
+      "instagram": "https://www.instagram.com/fourseasonshadley/"
+    },
+    {
+      "name": "Gary's Liquors online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://garysliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Liquor World online shop (Somerville, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Somerville",
+      "website": "https://liquorworldsomerville.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/liquorhubsharon",
+      "instagram": "https://www.instagram.com/liquor_hub_sharon/"
+    },
+    {
+      "name": "Lower Falls Wine Co. online shop (Newton, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Newton",
+      "website": "https://lowerfallswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/lowerfallswine/"
+    },
+    {
+      "name": "Malden Center Fine Wines online shop (Malden, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Malden",
+      "website": "https://maldencenterfinewines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/mcfwma/"
+    },
+    {
+      "name": "Marty's online shop (Dudley, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Dudley",
+      "website": "https://martysliquorsdudley.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Needham Center Fine Wines online shop (Needham, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Needham",
+      "website": "https://needhamcenterfinewines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Rapid Liquors online shop (Stoneham, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Stoneham",
+      "website": "https://rapidliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/rapidliquors",
+      "instagram": "https://www.instagram.com/rapidliquors/"
+    },
+    {
+      "name": "Redstone Liquors online shop (Stoneham, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Stoneham",
+      "website": "https://redstoneliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/182094326593",
+      "instagram": "https://www.instagram.com/redstoneliquors/"
+    },
+    {
+      "name": "Reservoir Wine & Spirits online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://reservoirwines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/reservoirwine",
+      "instagram": "https://www.instagram.com/reservoirwines/"
+    },
+    {
+      "name": "Reveler Beverage Co. online shop (Needham, MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "city": "Needham",
+      "website": "https://revelerbeverage.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/revelerbeverage",
+      "instagram": "https://www.instagram.com/revelerbeverage/"
+    },
+    {
+      "name": "Shop 'N Save online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://shopnsaveliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/shopnsaveliqours",
+      "instagram": "https://www.instagram.com/shopnsaveliquors/"
+    },
+    {
+      "name": "Table and Vine online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://tableandvine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/tableandvine",
+      "instagram": "https://www.instagram.com/tableandvine/"
+    },
+    {
+      "name": "Ted's online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://tedspackies.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "The Spirit Shoppe online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://thespiritshoppe.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/thespiritshoppema"
     },
     {
       "name": "vinodivino online shop (Boston, MA)",
@@ -2007,6 +2432,41 @@
       "instagram": "https://www.instagram.com/vinodivino_ma/"
     },
     {
+      "name": "Wollaston Wine & Spirits online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://wollastonwines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/wollastonwine",
+      "instagram": "https://www.instagram.com/wollastonwine/"
+    },
+    {
+      "name": "Yarmouth Wine & Spirits online shop (MA)",
+      "category": "store",
+      "states": [
+        "MA"
+      ],
+      "website": "https://yarmouthwine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/yarmouthwinespirits",
+      "instagram": "https://www.instagram.com/yarmouthwine/"
+    },
+    {
+      "name": "3rd Base Wine & Spirits online shop (Bel Air, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Bel Air",
+      "website": "https://3rdbaseliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
       "name": "Bin 604 Wine + Spirits (Baltimore, MD)",
       "category": "store",
       "states": [
@@ -2018,6 +2478,16 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/bin604",
       "instagram": "https://www.instagram.com/bin604baltimore/"
+    },
+    {
+      "name": "Capital Beer & Wine online shop (MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "website": "https://capitalbeerwine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Dual Highway Liquors (Hagerstown, MD)",
@@ -2044,14 +2514,162 @@
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
+      "name": "Frederick Wine House online shop (Frederick, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Frederick",
+      "website": "https://frederickwinehouse.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/frederickwinehousebeerwine",
+      "instagram": "https://www.instagram.com/frederickwinehouse/"
+    },
+    {
+      "name": "Howard Wine & Spirits online shop (Elkridge, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Elkridge",
+      "website": "https://howardspirits.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Jason's Wine & Spirits online shop (Ellicott City, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Ellicott City",
+      "website": "https://jasonswineandspirits.net/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/jasonswine",
+      "instagram": "https://www.instagram.com/jasonswine/"
+    },
+    {
+      "name": "Lisbon Liquors online shop (Woodbine, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Woodbine",
+      "website": "https://lisbonliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/lisbonwliquors",
+      "instagram": "https://www.instagram.com/lisbonwinesliquors/"
+    },
+    {
       "name": "Montgomery County MD (ABS) highly allocated bourbon releases",
       "category": "authority",
       "states": [
         "MD"
       ],
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
+    },
+    {
+      "name": "Montpelier Liquors online shop (Laurel, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Laurel",
+      "website": "https://montpelierliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/montpelierliquors",
+      "instagram": "https://www.instagram.com/montpelierliquors/"
+    },
+    {
+      "name": "Quarry Wine & Spirits online shop (Mount Washington, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Mount Washington",
+      "website": "https://quarryws.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/quarryws",
+      "instagram": "https://www.instagram.com/quarryws/"
+    },
+    {
+      "name": "Ronnie's Beverage Warehouse online shop (Forest Hill, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Forest Hill",
+      "website": "https://ronniesbeverage.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/ronniesbeverage/"
+    },
+    {
+      "name": "Sandy's Spirits online shop (Elkridge, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Elkridge",
+      "website": "https://sandysspirits.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Speedy Liquors online shop (Parkville, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Parkville",
+      "website": "https://speedyliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/speedyliquors",
+      "instagram": "https://www.instagram.com/speedy_liquors/"
+    },
+    {
+      "name": "The Remington Bottle online shop (Baltimore, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Baltimore",
+      "website": "https://theremingtonbottle.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/theremingtonbottle/"
+    },
+    {
+      "name": "Wells Discount Liquors online shop (Baltimore, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Baltimore",
+      "website": "https://wellswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/wellsliquors",
+      "instagram": "https://www.instagram.com/wells_discount_liquors_/"
+    },
+    {
+      "name": "Woodmore Wine and Spirits online shop (Glenarden, MD)",
+      "category": "store",
+      "states": [
+        "MD"
+      ],
+      "city": "Glenarden",
+      "website": "https://woodmorewinespirits.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Bier Cellar online shop (Portland, ME)",
@@ -2073,7 +2691,7 @@
         "ME"
       ],
       "website": "https://bowstreetbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/bowbeverage",
       "instagram": "https://www.instagram.com/bowstreetbeverage/"
@@ -2587,6 +3205,19 @@
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
+      "name": "Wall To Wall Wine and Spirits online shop (Lincoln, NE)",
+      "category": "store",
+      "states": [
+        "NE"
+      ],
+      "city": "Lincoln",
+      "website": "https://walltowallwine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/walltowallwestdesmoines",
+      "instagram": "https://www.instagram.com/walltowallwestdesmoines/"
+    },
+    {
       "name": "Deciduous Brewing Company (Newmarket, NH)",
       "category": "store",
       "states": [
@@ -2621,6 +3252,108 @@
       "instagram": "https://www.instagram.com/wineonmainnh/"
     },
     {
+      "name": "Bottle King online shop (Glen Rock, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Glen Rock",
+      "website": "https://glenrock.bottleking.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Bottle King online shop (Mansfield, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Mansfield",
+      "website": "https://mansfield.bottleking.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Bottle King online shop (NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "website": "https://chatham.bottleking.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Bottle King online shop (Ramsey, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Ramsey",
+      "website": "https://ramsey.bottleking.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/bottlekingnj",
+      "instagram": "https://www.instagram.com/njbottleking/"
+    },
+    {
+      "name": "Brookdale Wine Country online shop (Bloomfield, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Bloomfield",
+      "website": "https://brookdalewineandliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/117842204579159",
+      "instagram": "https://www.instagram.com/wcbrookdale/"
+    },
+    {
+      "name": "Buy Rite online shop (Toms River, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Toms River",
+      "website": "https://buyriteliquor.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Central Avenue Liquors online shop (NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "website": "https://centralavewines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/centralaveliquors/"
+    },
+    {
+      "name": "Circus Wines Beer & Spirits online shop (Red Bank, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Red Bank",
+      "website": "https://redbank.circuswines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Circus Wines, Beer & Spirits online shop (Middletown, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Middletown",
+      "website": "https://middletown.circuswines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
       "name": "CoolVines online shop (NJ)",
       "category": "store",
       "states": [
@@ -2631,6 +3364,17 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/coolvinesjerseycity",
       "instagram": "https://www.instagram.com/coolvinesjerseycity/"
+    },
+    {
+      "name": "Cork Wine & Spirits online shop (Harrison, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Harrison",
+      "website": "https://corkwines.net/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Dismal Harmony Distilling (Morristown, NJ)",
@@ -2667,6 +3411,83 @@
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
+      "name": "Joe Canal's Discount Liquor online shop (Evesham, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Evesham",
+      "website": "https://marltonjoecanals.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/joecanalsmarlton",
+      "instagram": "https://www.instagram.com/joecanalsmarlton/"
+    },
+    {
+      "name": "Joe Canal's Discount Liquor Outlet online shop (Delran, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Delran",
+      "website": "https://joecanalssjdelivery.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/joecanalsdiscountliquoroutletdelran"
+    },
+    {
+      "name": "Joe Canal's online shop (Belmawr, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Belmawr",
+      "website": "https://joecanalsbellmawr.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/100084390362035",
+      "instagram": "https://www.instagram.com/joecanalsbellmawr1/"
+    },
+    {
+      "name": "Joe Canal's online shop (Millville, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Millville",
+      "website": "https://joecanalsmillville.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/joecanalsmillville",
+      "instagram": "https://www.instagram.com/joe.canals.millville/"
+    },
+    {
+      "name": "Libby's Liquors online shop (Lawrence Township, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Lawrence Township",
+      "website": "https://libbysliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/libbysliquors",
+      "instagram": "https://www.instagram.com/libbysliquors111/"
+    },
+    {
+      "name": "Lush Wines online shop (Asbury Park, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Asbury Park",
+      "website": "https://lushwineandspirit.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/lushwineap",
+      "instagram": "https://www.instagram.com/lushap/"
+    },
+    {
       "name": "Natali Vineyards (NJ)",
       "category": "store",
       "states": [
@@ -2679,6 +3500,78 @@
       "instagram": "https://www.instagram.com/natalivineyards/"
     },
     {
+      "name": "Sandy's Wine & Spirits online shop (Budd Lake, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Budd Lake",
+      "website": "https://sandyswine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "Shay's Liquors online shop (Flanders, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Flanders",
+      "website": "https://shaysliquors.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
+    },
+    {
+      "name": "ShopRite Wines & Spirits of Hackettstown online shop (Hackettstown, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Hackettstown",
+      "website": "https://shopritewines.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/chesterfinewine",
+      "instagram": "https://www.instagram.com/chesterfinewine/"
+    },
+    {
+      "name": "Sparrow Wine & Liquor Co online shop (NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "website": "https://sparrowine.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/sparrowinehoboken",
+      "instagram": "https://www.instagram.com/sparrowinehoboken/"
+    },
+    {
+      "name": "Spirits Unlimited online shop (NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "website": "https://spiritsunlimited.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/spiritsunlimitednj",
+      "instagram": "https://www.instagram.com/spiritsunlimitednj/"
+    },
+    {
+      "name": "Super Buy Rite online shop (Mercerville, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Mercerville",
+      "website": "https://hamiltonbuyrite.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/buyrite.wine",
+      "instagram": "https://www.instagram.com/buyrite.wine/"
+    },
+    {
       "name": "The Thirsty Quaker (NJ)",
       "category": "store",
       "states": [
@@ -2689,6 +3582,18 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/thirstyquaker",
       "instagram": "https://www.instagram.com/thirstyquaker/"
+    },
+    {
+      "name": "The Wine Guys online shop (Montclair, NJ)",
+      "category": "store",
+      "states": [
+        "NJ"
+      ],
+      "city": "Montclair",
+      "website": "https://wineguysnj.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "instagram": "https://www.instagram.com/wineguysnj/"
     },
     {
       "name": "Wine County online shop (Saddle Brook, NJ)",
@@ -2714,6 +3619,19 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/arroyovino",
       "instagram": "https://www.instagram.com/arroyovino/"
+    },
+    {
+      "name": "Liquor World online shop (Las Vegas, NV)",
+      "category": "store",
+      "states": [
+        "NV"
+      ],
+      "city": "Las Vegas",
+      "website": "https://liquorworldlv.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles",
+      "facebook": "https://www.facebook.com/liquorworldvegas",
+      "instagram": "https://www.instagram.com/liquorworld_vegas/"
     },
     {
       "name": "111 Lex Wine & Liquors online shop (New York, NY)",
@@ -3293,7 +4211,7 @@
       ],
       "city": "Fairport",
       "website": "https://ironsmokedistillery.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -10305,18 +11223,6 @@
       "instagram": "https://www.instagram.com/oakhousedistillery/"
     },
     {
-      "name": "Jackie's Fine Wine & Spirits",
-      "category": "store",
-      "states": [
-        "GA"
-      ],
-      "website": "https://jackieswineandspirits.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/jackies.wine.spirits.brews",
-      "instagram": "https://www.instagram.com/jackiesfws/"
-    },
-    {
       "name": "Good Spirits Package",
       "category": "store",
       "states": [
@@ -11030,18 +11936,6 @@
       "facebook": "https://www.facebook.com/abdliquors"
     },
     {
-      "name": "The Remington Bottle",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Baltimore",
-      "website": "https://theremingtonbottle.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/theremingtonbottle/"
-    },
-    {
       "name": "Friendship Wine & Liquor",
       "category": "store",
       "states": [
@@ -11233,18 +12127,6 @@
       "facebook": "https://www.facebook.com/1491973354448878"
     },
     {
-      "name": "Ronnie's Beverage Warehouse",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Forest Hill",
-      "website": "https://www.ronniesbeverage.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/ronniesbeverage/"
-    },
-    {
       "name": "Ice House Liquors",
       "category": "store",
       "states": [
@@ -11316,18 +12198,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/squareliquors"
-    },
-    {
-      "name": "Lower Falls Wine Co.",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "city": "Newton",
-      "website": "https://lowerfallswine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/lowerfallswine/"
     },
     {
       "name": "North Station Liquors",
@@ -13236,31 +14106,6 @@
       "instagram": "https://www.instagram.com/cheersliquormart/"
     },
     {
-      "name": "Hazel's Beverage World",
-      "category": "store",
-      "states": [
-        "CO"
-      ],
-      "city": "Boulder",
-      "website": "https://hazelsboulder.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/hazelsbeverageworld",
-      "instagram": "https://www.instagram.com/hazelsbeverageworld/"
-    },
-    {
-      "name": "Coaltrain Liquor",
-      "category": "store",
-      "states": [
-        "CO"
-      ],
-      "city": "Colorado Springs",
-      "website": "https://coaltrainwine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/coaltrainwine/"
-    },
-    {
       "name": "Gin & Bear It Liquor",
       "category": "store",
       "states": [
@@ -13387,18 +14232,6 @@
       "instagram": "https://www.instagram.com/norwichwine/"
     },
     {
-      "name": "East Coast Wine And Spirits",
-      "category": "store",
-      "states": [
-        "CT"
-      ],
-      "website": "https://shopateastcoast.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/100087314067676",
-      "instagram": "https://www.instagram.com/east_coast_wine_and_spirits/"
-    },
-    {
       "name": "Hogan's Cider Mill",
       "category": "store",
       "states": [
@@ -13409,19 +14242,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/hoganscidermill"
-    },
-    {
-      "name": "Stew Leonard's Wine",
-      "category": "store",
-      "states": [
-        "CT"
-      ],
-      "city": "Norwalk",
-      "website": "https://stewswines.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/stewleonardswinesandspirits",
-      "instagram": "https://www.instagram.com/stewleonardswines/"
     },
     {
       "name": "World of Beverages",
@@ -13446,18 +14266,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/thewinecellargroup",
       "instagram": "https://www.instagram.com/thewinecellargroup/"
-    },
-    {
-      "name": "Worldwide Wine & Spirits",
-      "category": "store",
-      "states": [
-        "CT"
-      ],
-      "city": "Southington",
-      "website": "https://worldwidebev.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/ctwineandspirits"
     },
     {
       "name": "Towne Liquor Store",
@@ -13598,32 +14406,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/paradiseliquors",
       "instagram": "https://www.instagram.com/paradiseliquorsfl/"
-    },
-    {
-      "name": "Big Daddy's Liquor Store",
-      "category": "store",
-      "states": [
-        "FL"
-      ],
-      "city": "Surfside",
-      "website": "https://bigdaddysliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/bigdaddysfl",
-      "instagram": "https://www.instagram.com/bigdaddysfl/"
-    },
-    {
-      "name": "M. B. Liquors",
-      "category": "store",
-      "states": [
-        "FL"
-      ],
-      "city": "Miami Beach",
-      "website": "https://mbliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/miamibeachliquors",
-      "instagram": "https://www.instagram.com/miamibeachliquors/"
     },
     {
       "name": "Caraluzzi's Wine & Spirits",
@@ -14583,17 +15365,6 @@
       "instagram": "https://www.instagram.com/distillery98/"
     },
     {
-      "name": "Green's Package Store",
-      "category": "store",
-      "states": [
-        "GA"
-      ],
-      "website": "https://greensbeverages.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/greensatl/"
-    },
-    {
       "name": "Sherlock’s Wine Merchant",
       "category": "store",
       "states": [
@@ -14604,18 +15375,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/sherlocks-wine-merchant-buckhead-162698610165",
       "instagram": "https://www.instagram.com/sherlocksatl/"
-    },
-    {
-      "name": "Mac's Beer and Wine",
-      "category": "store",
-      "states": [
-        "GA"
-      ],
-      "website": "https://macsbeerandwine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/macsbeerandwine",
-      "instagram": "https://www.instagram.com/macsbeerandwine/"
     },
     {
       "name": "Dawson Fine Wine & Spirits",
@@ -14656,18 +15415,6 @@
       "instagram": "https://www.instagram.com/brokenanchorwinery/"
     },
     {
-      "name": "Cumming Liquors",
-      "category": "store",
-      "states": [
-        "GA"
-      ],
-      "city": "Cumming",
-      "website": "https://cummingliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/cumming.liquors/"
-    },
-    {
       "name": "Village Wine & Spirits",
       "category": "store",
       "states": [
@@ -14704,18 +15451,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "instagram": "https://www.instagram.com/kenny18bts/"
-    },
-    {
-      "name": "Grapes & Grains Wine & Spirits",
-      "category": "store",
-      "states": [
-        "GA"
-      ],
-      "website": "https://grapesandgrains.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/grapesandgrainsstore",
-      "instagram": "https://www.instagram.com/grapesandgrainsstore/"
     },
     {
       "name": "Vin ATL",
@@ -14903,19 +15638,6 @@
       "instagram": "https://www.instagram.com/bhdistillery/"
     },
     {
-      "name": "R&J Discount Liquor",
-      "category": "store",
-      "states": [
-        "KS"
-      ],
-      "city": "Wichita",
-      "website": "https://rjdiscountliquor.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/rjdiscountliquor",
-      "instagram": "https://www.instagram.com/rjdiscountliquor/"
-    },
-    {
       "name": "Justin's Of Lenexa",
       "category": "store",
       "states": [
@@ -14939,19 +15661,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/brownbagliquor"
-    },
-    {
-      "name": "Prairie Liquors",
-      "category": "store",
-      "states": [
-        "KS"
-      ],
-      "city": "Olathe",
-      "website": "https://prairieliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/prairieliquors",
-      "instagram": "https://www.instagram.com/prairieliquors/"
     },
     {
       "name": "Union Horse Distilling Co.",
@@ -15465,32 +16174,6 @@
       "instagram": "https://www.instagram.com/mainecraftdistilling/"
     },
     {
-      "name": "Montpelier Liquors",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Laurel",
-      "website": "https://montpelierliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/montpelierliquors",
-      "instagram": "https://www.instagram.com/montpelierliquors/"
-    },
-    {
-      "name": "Jason's Wine & Spirits",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Ellicott City",
-      "website": "https://jasonswineandspirits.net/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/jasonswine",
-      "instagram": "https://www.instagram.com/jasonswine/"
-    },
-    {
       "name": "Midway Liquors",
       "category": "store",
       "states": [
@@ -15513,19 +16196,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/hopsnvinesmd"
-    },
-    {
-      "name": "Quarry Wine & Spirits",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Mount Washington",
-      "website": "https://quarryws.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/quarryws",
-      "instagram": "https://www.instagram.com/quarryws/"
     },
     {
       "name": "Cranbrook Liquors",
@@ -15602,19 +16272,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/spiritsofmtvernon",
       "instagram": "https://www.instagram.com/spiritsofmountvernon/"
-    },
-    {
-      "name": "Speedy Liquors",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Parkville",
-      "website": "https://speedyliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/speedyliquors",
-      "instagram": "https://www.instagram.com/speedy_liquors/"
     },
     {
       "name": "Fairgrounds Discount Beverages",
@@ -15767,19 +16424,6 @@
       "instagram": "https://www.instagram.com/cork57beerwine/"
     },
     {
-      "name": "Frederick Wine House",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Frederick",
-      "website": "https://frederickwinehouse.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/frederickwinehousebeerwine",
-      "instagram": "https://www.instagram.com/frederickwinehouse/"
-    },
-    {
       "name": "Gateway Liquors",
       "category": "store",
       "states": [
@@ -15828,32 +16472,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/taneytownliquors"
-    },
-    {
-      "name": "Wells Discount Liquors",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Baltimore",
-      "website": "https://wellswine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/wellsliquors",
-      "instagram": "https://www.instagram.com/wells_discount_liquors_/"
-    },
-    {
-      "name": "Lisbon Liquors",
-      "category": "store",
-      "states": [
-        "MD"
-      ],
-      "city": "Woodbine",
-      "website": "https://lisbonliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/lisbonwliquors",
-      "instagram": "https://www.instagram.com/lisbonwinesliquors/"
     },
     {
       "name": "Hair o' the Dog",
@@ -16006,19 +16624,6 @@
       "instagram": "https://www.instagram.com/covalentspirits/"
     },
     {
-      "name": "Liquor World",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "city": "Somerville",
-      "website": "https://liquorworldsomerville.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/160554774001722",
-      "instagram": "https://www.instagram.com/liquorworld_vegas/"
-    },
-    {
       "name": "Supreme Liquors",
       "category": "store",
       "states": [
@@ -16042,18 +16647,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/provisionswine",
       "instagram": "https://www.instagram.com/provisionswine/"
-    },
-    {
-      "name": "Table and Vine",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://tableandvine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/tableandvine",
-      "instagram": "https://www.instagram.com/tableandvine/"
     },
     {
       "name": "Cirace's & Son",
@@ -16155,42 +16748,6 @@
       "facebook": "https://www.facebook.com/thecaskandbottle"
     },
     {
-      "name": "Malden Center Fine Wines",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "city": "Malden",
-      "website": "https://maldencenterfinewines.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/mcfwma/"
-    },
-    {
-      "name": "Wollaston Wine & Spirits",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://wollastonwines.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/wollastonwine",
-      "instagram": "https://www.instagram.com/wollastonwine/"
-    },
-    {
-      "name": "Reservoir Wine & Spirits",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://reservoirwines.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/reservoirwine",
-      "instagram": "https://www.instagram.com/reservoirwines/"
-    },
-    {
       "name": "Shop Ahoy Liquors",
       "category": "store",
       "states": [
@@ -16225,31 +16782,6 @@
       "instagram": "https://www.instagram.com/thewineandcheesecask/"
     },
     {
-      "name": "Reveler Beverage Co.",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "city": "Needham",
-      "website": "https://revelerbeverage.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/revelerbeverage",
-      "instagram": "https://www.instagram.com/revelerbeverage/"
-    },
-    {
-      "name": "Yarmouth Wine & Spirits",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://yarmouthwine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/yarmouthwinespirits",
-      "instagram": "https://www.instagram.com/yarmouthwine/"
-    },
-    {
       "name": "Craft and Cru",
       "category": "store",
       "states": [
@@ -16261,18 +16793,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/craftandcru",
       "instagram": "https://www.instagram.com/craftandcru/"
-    },
-    {
-      "name": "Shop 'N Save",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://shopnsaveliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/shopnsaveliqours",
-      "instagram": "https://www.instagram.com/shopnsaveliquors/"
     },
     {
       "name": "Portside Liquors",
@@ -16312,32 +16832,6 @@
       "instagram": "https://www.instagram.com/cbc_westford/"
     },
     {
-      "name": "Rapid Liquors",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "city": "Stoneham",
-      "website": "https://rapidliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/rapidliquors",
-      "instagram": "https://www.instagram.com/rapidliquors/"
-    },
-    {
-      "name": "Redstone Liquors",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "city": "Stoneham",
-      "website": "https://redstoneliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/182094326593",
-      "instagram": "https://www.instagram.com/redstoneliquors/"
-    },
-    {
       "name": "Kelly's Package Store",
       "category": "store",
       "states": [
@@ -16348,29 +16842,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/kellyspackagestore"
-    },
-    {
-      "name": "The Spirit Shoppe",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://thespiritshoppe.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/thespiritshoppema"
-    },
-    {
-      "name": "Four Seasons",
-      "category": "store",
-      "states": [
-        "MA"
-      ],
-      "website": "https://fourseasonswine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/fourseasonswineliquor",
-      "instagram": "https://www.instagram.com/fourseasonshadley/"
     },
     {
       "name": "Dirty Water Distillery",
@@ -16749,19 +17220,6 @@
       "instagram": "https://www.instagram.com/khourysfinewine/"
     },
     {
-      "name": "Wall To Wall Wine and Spirits",
-      "category": "store",
-      "states": [
-        "NE"
-      ],
-      "city": "Lincoln",
-      "website": "https://walltowallwine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/walltowallwestdesmoines",
-      "instagram": "https://www.instagram.com/walltowallwestdesmoines/"
-    },
-    {
       "name": "High Mark Distillery /High Mark Barrel House",
       "category": "distillery",
       "states": [
@@ -16838,19 +17296,6 @@
       "instagram": "https://www.instagram.com/thebeerstorenh/"
     },
     {
-      "name": "Joe Canal's",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Belmawr",
-      "website": "https://joecanalsbellmawr.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/joecanalsmillville",
-      "instagram": "https://www.instagram.com/joe.canals.millville/"
-    },
-    {
       "name": "Cornerstone Liquor",
       "category": "store",
       "states": [
@@ -16861,19 +17306,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/stone1401"
-    },
-    {
-      "name": "ShopRite Wines & Spirits of Hackettstown",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Hackettstown",
-      "website": "https://shopritewines.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/chesterfinewine",
-      "instagram": "https://www.instagram.com/chesterfinewine/"
     },
     {
       "name": "The Wine List of Summit",
@@ -16889,54 +17321,6 @@
       "instagram": "https://www.instagram.com/wine.geek/"
     },
     {
-      "name": "Sparrow Wine & Liquor Co",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "website": "https://sparrowine.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/sparrowinehoboken",
-      "instagram": "https://www.instagram.com/sparrowinehoboken/"
-    },
-    {
-      "name": "Lush Wines",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Asbury Park",
-      "website": "https://lushwineandspirit.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/lushwineap",
-      "instagram": "https://www.instagram.com/lushap/"
-    },
-    {
-      "name": "Central Avenue Liquors",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "website": "https://centralavewines.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/centralaveliquors/"
-    },
-    {
-      "name": "Spirits Unlimited",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "website": "https://spiritsunlimited.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/spiritsunlimitednj",
-      "instagram": "https://www.instagram.com/spiritsunlimitednj/"
-    },
-    {
       "name": "Tomasello Winery (Freehold)",
       "category": "store",
       "states": [
@@ -16950,56 +17334,6 @@
       "instagram": "https://www.instagram.com/tomasellowinery/"
     },
     {
-      "name": "Brookdale Wine Country",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Bloomfield",
-      "website": "https://brookdalewineandliquor.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/117842204579159",
-      "instagram": "https://www.instagram.com/wcbrookdale/"
-    },
-    {
-      "name": "Joe Canal's Discount Liquor Outlet",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Delran",
-      "website": "https://joecanalssjdelivery.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/joecanalsdiscountliquoroutletdelran"
-    },
-    {
-      "name": "Libby's Liquors",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Lawrence Township",
-      "website": "https://libbysliquors.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/libbysliquors",
-      "instagram": "https://www.instagram.com/libbysliquors111/"
-    },
-    {
-      "name": "The Wine Guys",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Montclair",
-      "website": "https://wineguysnj.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "instagram": "https://www.instagram.com/wineguysnj/"
-    },
-    {
       "name": "Balic Winery",
       "category": "store",
       "states": [
@@ -17009,19 +17343,6 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/balic-winery-inc-470038269715403"
-    },
-    {
-      "name": "Bottle King",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Ramsey",
-      "website": "https://ramsey.bottleking.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/bottlekingnj",
-      "instagram": "https://www.instagram.com/njbottleking/"
     },
     {
       "name": "BobKat Liquors",
@@ -17037,19 +17358,6 @@
       "instagram": "https://www.instagram.com/bobkatliquors/"
     },
     {
-      "name": "Joe Canal's Discount Liquor",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Evesham",
-      "website": "https://marltonjoecanals.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/joecanalsmarlton",
-      "instagram": "https://www.instagram.com/joecanalsmarlton/"
-    },
-    {
       "name": "The Wine Barrel",
       "category": "store",
       "states": [
@@ -17061,19 +17369,6 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/winebarrelmaplewood",
       "instagram": "https://www.instagram.com/winebarrelmaplewood/"
-    },
-    {
-      "name": "Super Buy Rite",
-      "category": "store",
-      "states": [
-        "NJ"
-      ],
-      "city": "Mercerville",
-      "website": "https://hamiltonbuyrite.com/",
-      "monitoring": "off",
-      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
-      "facebook": "https://www.facebook.com/buyrite.wine",
-      "instagram": "https://www.instagram.com/buyrite.wine/"
     },
     {
       "name": "All points West",
@@ -21058,6 +21353,18 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/thegreatunamed",
       "instagram": "https://www.instagram.com/thegreatuntamed/"
+    },
+    {
+      "name": "Liquor World",
+      "category": "store",
+      "states": [
+        "AR"
+      ],
+      "city": "Fayetteville",
+      "website": "https://liquor-world.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/160554774001722"
     },
     {
       "name": "Dickson Street Liquor",
