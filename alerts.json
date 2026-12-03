@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-03T00:40:57.648Z",
+  "generatedAt": "2026-12-03T03:19:51.530Z",
   "alertCount": 227,
   "verifiedCount": 195,
   "sourcesChecked": 528,
@@ -1581,23 +1581,6 @@
       "sourceUrl": "https://a1liquors.net/shop/product/penelope-estate-21-years-old-rye/69fe232b10207000019f2217?option-id=b0a237f0fbf8def7484cb1c5501c04b58259edc50537c3a2ecee160d88ff2549",
       "publishedAt": "2026-12-02T06:54:42.759Z",
       "firstSeenAt": "2026-12-02T06:54:42.759Z"
-    },
-    {
-      "id": "00de7b7e64ce",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Ben Holladay 6 Year Ancient Cave Collection Cask Strength Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Ben Holladay 6 Year Ancient Cave Collection Cask Strength Bourbon 750ML",
-      "price": "$89.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Ben_Holladay_6_Year_Ancient_Cave_Collection_Cask_Strength_Bourbon_750ML_-_lb_d4a86e1d-c0ea-4605-8009-63d811f7bae4.webp?v=1795905565",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/ben-holladay-6-year-ancient-cave-collection-cask-strength-bourbon-750ml",
-      "publishedAt": "2026-12-02T03:06:06.030Z",
-      "firstSeenAt": "2026-12-02T03:06:06.030Z"
     },
     {
       "id": "a998af186675",
@@ -3344,6 +3327,22 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0579/2805/7022/files/Website-photo_template_20241202_125043_0000.png?v=1733173201",
       "sourceName": "Waterford Wine and Spirits online shop",
       "sourceUrl": "https://waterfordwine.com/products/dancing-goat-11-year-chocolate-bitters-finished-limousin-rye-waterford-pick",
+      "publishedAt": "2026-11-27T17:38:45.419Z",
+      "firstSeenAt": "2026-11-27T17:38:45.419Z"
+    },
+    {
+      "id": "8ab0463aff1b",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Goose Island Bourbon County Brand Proprietor's Upside Down Cake 16.9OZ – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $29.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Goose Island Bourbon County Brand Proprietor's Upside Down Cake 16.9OZ",
+      "price": "$29.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/goose-island-bourbon-county-brand-proprietors-upside-down-cake-16-9oz",
       "publishedAt": "2026-11-27T17:38:45.419Z",
       "firstSeenAt": "2026-11-27T17:38:45.419Z"
     },
