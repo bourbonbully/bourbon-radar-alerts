@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-03T13:26:08.385Z",
-  "alertCount": 240,
-  "verifiedCount": 208,
-  "sourcesChecked": 608,
+  "generatedAt": "2026-12-03T15:07:58.137Z",
+  "alertCount": 242,
+  "verifiedCount": 209,
+  "sourcesChecked": 607,
   "states": [
     "AZ",
     "CA",
@@ -690,22 +690,6 @@
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
     },
     {
-      "id": "b0d16ab1e49f",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
-      "startsAt": "2026-12-18T22:00:00.000Z",
-      "venue": "Gomer's of Kansas Fine Wine and Spirits",
-      "city": "Lenexa",
-      "state": "KS",
-      "lat": 38.9653,
-      "lng": -94.8039,
-      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
-      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
-      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
       "id": "ac83bbcd8f65",
       "status": "verified",
       "type": "Tasting",
@@ -724,6 +708,22 @@
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
+      "id": "b0d16ab1e49f",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
+      "startsAt": "2026-12-18T22:00:00.000Z",
+      "venue": "Gomer's of Kansas Fine Wine and Spirits",
+      "city": "Lenexa",
+      "state": "KS",
+      "lat": 38.9653,
+      "lng": -94.8039,
+      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
+      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
+      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
+      "firstSeenAt": "2026-12-01T13:17:20.883Z"
+    },
+    {
       "id": "0763cdb815c7",
       "status": "verified",
       "type": "Distillery Event",
@@ -738,6 +738,24 @@
       "details": "Sat–Sun Dec 19–20 from 11 AM at the distillery.",
       "sourceName": "Ledgerock Distillery",
       "sourceUrl": "https://www.ledgerockdistillery.com/",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "f46c3c87416b",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "13th Century Whiskey – first Wisconsin tasting",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -774,24 +792,6 @@
       "sourceName": "ABC (NC)",
       "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-72af9617c09a10006cd96359/",
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "f46c3c87416b",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "13th Century Whiskey – first Wisconsin tasting",
-      "startsAt": "2026-12-19T21:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "6f76a29b82af",
@@ -889,6 +889,41 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "a5ad7b97650f",
+      "status": "verified",
+      "type": "Barrel Pick",
+      "title": "Store pick: Jack Daniel's Single Barrel Select Tennessee Whiskey – new arrival at Garfield's Beverage Express",
+      "venue": "Garfield's Beverage Express",
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.837,
+      "lng": -87.6849,
+      "details": "New arrival – confirmed in stock on the store's website on Garfield's Beverage Express's online shop for $54.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Jack Daniel's Single Barrel Select Tennessee Whiskey",
+      "price": "$54.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b10bd2775a67c8dc063f1ab/large.png",
+      "sourceName": "Garfield's Beverage Express online shop",
+      "sourceUrl": "https://garfieldsbeverage.com/shop/product/jack-daniels-single-barrel-select-tennessee-whiskey/56cab54a7562752ed5261700?option-id=1ba3704ec7882fd8b54ebd98f520f5f9805a36b55952a386721ff0dcaa42ca62",
+      "publishedAt": "2026-12-03T15:07:58.137Z",
+      "firstSeenAt": "2026-12-03T15:07:58.137Z"
+    },
+    {
+      "id": "91ac935a4d6d",
+      "status": "unconfirmed",
+      "type": "Tasting",
+      "title": "The Great Christmas Tasting Calendar 2026 continues!",
+      "state": "KY",
+      "details": "The Great Christmas Tasting Calendar 2026 continues! Day #3 Beer: Woody Pils—$10.75 btl Bohemian-Style Pilsner aged in American oak Chardonnay barrels for 8 months, 6.8% ABV, 16.9oz. Whiskey: Old Fitzgerald 11yrs. Kentucky Straight Bourbon Whiskey Bottled-in-Bond, 2021—$21 pour, 50%.",
+      "bottleName": "Old Fitzgerald",
+      "price": "$10.75",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreidga6i66eehgyhrqph4qinsx67m2ms6kyfxxuz7mgfbwvyr3dlahi",
+      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n3rkiphnlk2j",
+      "publishedAt": "2026-12-03T15:07:14.233Z",
+      "firstSeenAt": "2026-12-03T15:07:58.137Z"
     },
     {
       "id": "3ead62117628",
