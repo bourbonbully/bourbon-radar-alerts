@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-04T21:37:46.604Z",
+  "generatedAt": "2026-12-04T23:41:35.816Z",
   "alertCount": 268,
   "verifiedCount": 232,
   "sourcesChecked": 607,
@@ -2415,6 +2415,23 @@
       "firstSeenAt": "2026-12-03T00:40:57.648Z"
     },
     {
+      "id": "d7f3c2db363c",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "M&H Terroir Jerusalem Mountains 700ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $119.99. Stock changes fast – check the store before you go.",
+      "bottleName": "M&H Terroir Jerusalem Mountains 700ML",
+      "price": "$119.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/M_HTerroirJerusalemMountains700ML-Ex1_cc01bf93-2a64-4a17-a1a1-5f5727ae1239.webp?v=1792280261",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/m-h-terroir-jerusalem-mountains-700ml",
+      "publishedAt": "2026-12-02T20:49:42.472Z",
+      "firstSeenAt": "2026-12-02T20:49:42.472Z"
+    },
+    {
       "id": "b30002c9e023",
       "status": "unconfirmed",
       "type": "Distillery Release",
@@ -4575,23 +4592,6 @@
       "sourceUrl": "https://bsky.app/profile/pahoehoe.bsky.social/post/3n3dxcdoees2a",
       "publishedAt": "2026-11-28T05:19:02.772Z",
       "firstSeenAt": "2026-11-28T05:40:09.754Z"
-    },
-    {
-      "id": "3047bea4e67d",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Three Floyds Dark Lord Whiskey 750ML – new arrival at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $74.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Three Floyds Dark Lord Whiskey 750ML",
-      "price": "$74.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/ThreeFloydsDarkLordWhiskey750ML.webp?v=1795812257",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/three-floyds-dark-lord-whiskey-750ml",
-      "publishedAt": "2026-11-27T21:38:42.682Z",
-      "firstSeenAt": "2026-11-27T21:38:42.682Z"
     },
     {
       "id": "b5691b020eee",
