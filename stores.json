@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:14:31.998Z",
+  "generatedAt": "2026-12-04T13:58:05.090Z",
   "count": 1755,
   "places": [
     {
@@ -44,7 +44,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/18023061",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -2570,7 +2570,7 @@
         "MD"
       ],
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -2977,7 +2977,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {

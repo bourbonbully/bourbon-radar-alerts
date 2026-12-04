@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-04T12:14:31.998Z",
+  "generatedAt": "2026-12-04T13:58:05.090Z",
   "alertCount": 266,
   "verifiedCount": 230,
-  "sourcesChecked": 608,
+  "sourcesChecked": 605,
   "states": [
     "AZ",
     "CA",
@@ -341,6 +341,24 @@
       "firstSeenAt": "2026-11-24T16:19:51.825Z"
     },
     {
+      "id": "a889e99e02bc",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
       "id": "fe7a32e549d7",
       "status": "verified",
       "type": "Tasting",
@@ -358,24 +376,6 @@
       "sourceName": "Zipps Liquors (Minneapolis)",
       "sourceUrl": "https://zippsliquors.com/event/bulleit-bourbon-tasting-2/",
       "firstSeenAt": "2026-11-30T23:43:15.674Z"
-    },
-    {
-      "id": "a889e99e02bc",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
-      "startsAt": "2026-12-10T23:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "20e274a6c5f0",
@@ -615,22 +615,6 @@
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
     },
     {
-      "id": "b0d16ab1e49f",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
-      "startsAt": "2026-12-18T22:00:00.000Z",
-      "venue": "Gomer's of Kansas Fine Wine and Spirits",
-      "city": "Lenexa",
-      "state": "KS",
-      "lat": 38.9653,
-      "lng": -94.8039,
-      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
-      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
-      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
       "id": "ac83bbcd8f65",
       "status": "verified",
       "type": "Tasting",
@@ -649,6 +633,22 @@
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
+      "id": "b0d16ab1e49f",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Tasting at The Well Feat. West Bottoms Whiskey",
+      "startsAt": "2026-12-18T22:00:00.000Z",
+      "venue": "Gomer's of Kansas Fine Wine and Spirits",
+      "city": "Lenexa",
+      "state": "KS",
+      "lat": 38.9653,
+      "lng": -94.8039,
+      "details": "Join us in store at The Well for free samples of West Bottoms Whiskey. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
+      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
+      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-west-bottoms-whiskey-2/",
+      "firstSeenAt": "2026-12-01T13:17:20.883Z"
+    },
+    {
       "id": "0763cdb815c7",
       "status": "verified",
       "type": "Distillery Event",
@@ -663,6 +663,24 @@
       "details": "Sat–Sun Dec 19–20 from 11 AM at the distillery.",
       "sourceName": "Ledgerock Distillery",
       "sourceUrl": "https://www.ledgerockdistillery.com/",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "f46c3c87416b",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "13th Century Whiskey – first Wisconsin tasting",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -699,24 +717,6 @@
       "sourceName": "ABC (NC)",
       "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-72af9617c09a10006cd96359/",
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "f46c3c87416b",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "13th Century Whiskey – first Wisconsin tasting",
-      "startsAt": "2026-12-19T21:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "6f76a29b82af",
