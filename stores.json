@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:54:05.675Z",
+  "generatedAt": "2026-12-04T21:37:46.604Z",
   "count": 1755,
   "places": [
     {
@@ -2570,7 +2570,7 @@
         "MD"
       ],
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
