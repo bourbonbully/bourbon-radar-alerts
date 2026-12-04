@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:45:02.351Z",
+  "generatedAt": "2026-12-04T12:14:31.998Z",
   "count": 1755,
   "places": [
     {
@@ -574,7 +574,7 @@
       ],
       "city": "San Diego",
       "website": "https://mmwineliquor.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/miramarwineandliquor",
       "instagram": "https://www.instagram.com/miramarwineandliquor/"
@@ -4211,7 +4211,7 @@
       ],
       "city": "Fairport",
       "website": "https://ironsmokedistillery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
