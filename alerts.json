@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-04T17:44:14.121Z",
-  "alertCount": 267,
-  "verifiedCount": 231,
-  "sourcesChecked": 607,
+  "generatedAt": "2026-12-04T19:54:05.675Z",
+  "alertCount": 268,
+  "verifiedCount": 232,
+  "sourcesChecked": 606,
   "states": [
     "AZ",
     "CA",
@@ -796,6 +796,38 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "deb3ff5f7deb",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Idaho State Liquor rare product lottery: new update posted",
+      "state": "ID",
+      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • Pappy Van Winkle & Buffalo Trace Antique Collection Lottery • 750 ML | 86.00 Proof Product Code: 7090 Price: $124 99 Rare Character Limited Release Bourbon • Barrel Releases • Lottery Terms and Conditions",
+      "sourceName": "Idaho State Liquor rare product lottery",
+      "sourceUrl": "https://idaholiquor.com/special-releases",
+      "publishedAt": "2026-12-04T19:54:05.675Z",
+      "firstSeenAt": "2026-11-26T23:38:23.491Z"
+    },
+    {
+      "id": "3a47302cc32c",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Jack Daniel's Gentleman Jack Tennessee Whiskey – new arrival at Aman's Liquor",
+      "venue": "Aman's Liquor",
+      "city": "Delavan",
+      "state": "WI",
+      "lat": 42.6302,
+      "lng": -88.6306,
+      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $21.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Jack Daniel's Gentleman Jack Tennessee Whiskey",
+      "price": "$21.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b12dfcbfcc82aac9f5e8743/large.png",
+      "sourceName": "Aman's Liquor online shop",
+      "sourceUrl": "https://amansbeer.com/shop/product/jack-daniels-gentleman-jack-tennessee-whiskey/567031367562755050070200?option-id=c712dbb748bd3b4ca7c06cc4eb7d4ddd20d1815d85c7c2390a4ec8f1ed59cc91",
+      "publishedAt": "2026-12-04T19:54:05.675Z",
+      "firstSeenAt": "2026-12-04T19:54:05.675Z"
     },
     {
       "id": "107d9d740177",
@@ -2933,18 +2965,6 @@
       "sourceUrl": "https://shoprandalls.com/blog",
       "publishedAt": "2026-12-02T00:21:36.024Z",
       "firstSeenAt": "2026-12-02T00:21:36.024Z"
-    },
-    {
-      "id": "deb3ff5f7deb",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Idaho State Liquor rare product lottery: new update posted",
-      "state": "ID",
-      "details": "Pappy Van Winkle & Buffalo Trace Antique Collection Lottery",
-      "sourceName": "Idaho State Liquor rare product lottery",
-      "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-12-01T14:53:22.731Z",
-      "firstSeenAt": "2026-11-26T23:38:23.491Z"
     },
     {
       "id": "f89366cd3c07",
