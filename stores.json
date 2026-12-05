@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:39:36.940Z",
+  "generatedAt": "2026-12-05T11:39:40.905Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
