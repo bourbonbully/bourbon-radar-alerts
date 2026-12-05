@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-05T11:59:16.614Z",
+  "generatedAt": "2026-12-05T13:54:38.155Z",
   "alertCount": 273,
   "verifiedCount": 239,
-  "sourcesChecked": 604,
+  "sourcesChecked": 603,
   "states": [
     "AZ",
     "CA",
@@ -461,6 +461,24 @@
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
     },
     {
+      "id": "ac83bbcd8f65",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Castle & Key Distillery takeover – 7-year wheated bourbon tasting",
+      "startsAt": "2026-12-18T22:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Fri Dec 18, 4–7 PM. Castle & Key (Frankfort, KY) team pours its 7-year wheated bourbon finished in Spanish brandy barrels. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
       "id": "b0d16ab1e49f",
       "status": "verified",
       "type": "Tasting",
@@ -494,24 +512,6 @@
       "firstSeenAt": "2026-12-05T11:59:16.614Z"
     },
     {
-      "id": "ac83bbcd8f65",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Castle & Key Distillery takeover – 7-year wheated bourbon tasting",
-      "startsAt": "2026-12-18T22:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Fri Dec 18, 4–7 PM. Castle & Key (Frankfort, KY) team pours its 7-year wheated bourbon finished in Spanish brandy barrels. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
       "id": "0763cdb815c7",
       "status": "verified",
       "type": "Distillery Event",
@@ -526,6 +526,24 @@
       "details": "Sat–Sun Dec 19–20 from 11 AM at the distillery.",
       "sourceName": "Ledgerock Distillery",
       "sourceUrl": "https://www.ledgerockdistillery.com/",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "f46c3c87416b",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "13th Century Whiskey – first Wisconsin tasting",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -562,24 +580,6 @@
       "sourceName": "ABC (NC)",
       "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-72af9617c09a10006cd96359/",
       "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "f46c3c87416b",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "13th Century Whiskey – first Wisconsin tasting",
-      "startsAt": "2026-12-19T21:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Sat Dec 19, 3–6 PM. First Wisconsin visit from 13th Century Whiskey (Colorado Springs) with tastings. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "6f76a29b82af",
@@ -1753,23 +1753,6 @@
       "firstSeenAt": "2026-12-05T11:59:16.614Z"
     },
     {
-      "id": "9840a2fea2be",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "George Remus Repeal Reserve Bourbon Series X 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $99.99. Stock changes fast – check the store before you go.",
-      "bottleName": "George Remus Repeal Reserve Bourbon Series X 750ML",
-      "price": "$99.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/GeorgeRemusRepealReserveBourbonSeriesX750ML.png?v=1795904169",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/george-remus-repeal-reserve-bourbon-series-x-750ml",
-      "publishedAt": "2026-12-04T05:46:33.724Z",
-      "firstSeenAt": "2026-12-04T05:46:33.724Z"
-    },
-    {
       "id": "5f004b4b9b44",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -2679,6 +2662,23 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/M_HTerroirJerusalemMountains700ML-Ex1_cc01bf93-2a64-4a17-a1a1-5f5727ae1239.webp?v=1792280261",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/m-h-terroir-jerusalem-mountains-700ml",
+      "publishedAt": "2026-12-02T20:49:42.472Z",
+      "firstSeenAt": "2026-12-02T20:49:42.472Z"
+    },
+    {
+      "id": "5972546a7b4e",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Headframe Neversweat Distiller's Select Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $49.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Headframe Neversweat Distiller's Select Bourbon 750ML",
+      "price": "$49.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/HeadframeNeversweatDistiller_sSelectBourbon750ML.webp?v=1769908178",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/headframe-neversweat-distillers-select-bourbon-750ml",
       "publishedAt": "2026-12-02T20:49:42.472Z",
       "firstSeenAt": "2026-12-02T20:49:42.472Z"
     },
