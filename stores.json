@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:29:09.117Z",
+  "generatedAt": "2026-12-05T17:32:27.371Z",
   "count": 1755,
   "places": [
     {
@@ -2977,7 +2977,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
