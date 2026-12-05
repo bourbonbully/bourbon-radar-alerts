@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-04T23:41:35.816Z",
+  "generatedAt": "2026-12-05T02:17:51.776Z",
   "alertCount": 268,
-  "verifiedCount": 232,
-  "sourcesChecked": 607,
+  "verifiedCount": 233,
+  "sourcesChecked": 608,
   "states": [
     "AZ",
     "CA",
@@ -37,24 +37,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "bbff4aacfae8",
-      "status": "unconfirmed",
-      "type": "Distillery Event",
-      "title": "Stave & Thief Society Executive Bourbon Steward Workshop",
-      "startsAt": "2026-12-04T13:00:00.000Z",
-      "venue": "Moonshine University",
-      "address": "809 S. 8th Street",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40203",
-      "lat": 38.2522,
-      "lng": -85.7652,
-      "details": "@ Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
-      "sourceName": "WhiskyCast Events Calendar",
-      "sourceUrl": "https://whiskycast.com/calendar-of-events/stave-thief-society-executive-bourbon-steward-workshop/",
-      "firstSeenAt": "2026-11-24T16:19:51.825Z"
-    },
     {
       "id": "fd4ffd2af3f2",
       "status": "verified",
@@ -776,6 +758,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "082e5f3f34a6",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Fireball Cinnamon Whisky 50 Ml – new arrival at Hintz Liquor & Wine",
+      "venue": "Hintz Liquor & Wine",
+      "city": "Arlington Heights",
+      "state": "IL",
+      "lat": 42.0974,
+      "lng": -87.9817,
+      "details": "New arrival – confirmed in stock on the store's website on Hintz Liquor & Wine's online shop for $10.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Fireball Cinnamon Whisky 50 Ml",
+      "price": "$10.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "Hintz Liquor & Wine online shop",
+      "sourceUrl": "https://hintzliquor.com/shop/product/fireball-cinnamon-whisky-50-ml/6b1353b4248baf5351d76fc5?option-id=ef554f6e5fca3a502144506ee33cb17f73abc597ac7209e828b1e2789b50d044",
+      "publishedAt": "2026-12-05T02:17:51.776Z",
+      "firstSeenAt": "2026-12-05T02:17:51.776Z"
     },
     {
       "id": "756edce8d8a4",
