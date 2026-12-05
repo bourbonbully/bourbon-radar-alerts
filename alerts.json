@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-05T03:44:39.949Z",
-  "alertCount": 268,
-  "verifiedCount": 233,
-  "sourcesChecked": 606,
+  "generatedAt": "2026-12-05T05:43:01.307Z",
+  "alertCount": 265,
+  "verifiedCount": 231,
+  "sourcesChecked": 608,
   "states": [
     "AZ",
     "CA",
@@ -27,7 +27,6 @@
     "NJ",
     "NY",
     "OH",
-    "OR",
     "RI",
     "TN",
     "TX",
@@ -37,38 +36,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "fd4ffd2af3f2",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event - Vero Beach",
-      "startsAt": "2026-12-04T16:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us at ABC Fine Wine & Spirits in Vero Beach, FL for a free tasting of our award-winning whiskey. ABC Fine Wine & Spirits 602 21st Street Vero Beach, FL",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-43/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "50fca3b82c2e",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event",
-      "startsAt": "2026-12-04T16:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us in Alcoa, TN at City Farms Wine & Spirits from 4-7pm for and let Jeff Arnett sign your bottle of Company whiskey. City Farms Wine & Spirits 157 Calderwood St Alcoa, TN",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-alcoa-tn/",
-      "firstSeenAt": "2026-11-28T11:56:30.024Z"
-    },
     {
       "id": "6a38b3217698",
       "status": "verified",
@@ -4581,19 +4548,6 @@
       "sourceUrl": "https://cwspirits.com/products/maker-s-mark-90-proof-bourbon-375ml",
       "publishedAt": "2026-11-28T11:56:30.024Z",
       "firstSeenAt": "2026-11-28T11:56:30.024Z"
-    },
-    {
-      "id": "1cef475666a3",
-      "status": "unconfirmed",
-      "type": "Festival",
-      "title": "Mulled cider with a splash of the namesake whiskey served in an Oregon Writing Festival mug.",
-      "state": "OR",
-      "details": "Mulled cider with a splash of the namesake whiskey served in an Oregon Writing Festival mug.",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zhesfjgszyqk7xhelbccddbl/bafkreib4tq2eyegvyottoezwxz7ynfi5zmy3cbn77jkee6wcn4t4lnnq7u",
-      "sourceName": "@pahoehoe.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/pahoehoe.bsky.social/post/3n3dxcdoees2a",
-      "publishedAt": "2026-11-28T05:19:02.772Z",
-      "firstSeenAt": "2026-11-28T05:40:09.754Z"
     },
     {
       "id": "b5691b020eee",
