@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-05T08:00:35.822Z",
-  "alertCount": 264,
-  "verifiedCount": 230,
+  "generatedAt": "2026-12-05T09:39:36.940Z",
+  "alertCount": 262,
+  "verifiedCount": 228,
   "sourcesChecked": 608,
   "states": [
     "AZ",
@@ -36,38 +36,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "d5d4b2f3dc2a",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event - Orlando",
-      "startsAt": "2026-12-04T21:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us at ABC Fine Wine & Spirits in Orlando, FL for a free tasting of our award-winning whiskey. ABC Fine Wine & Spirits 12254 Narcoossee Rd Orlando, FL 32832",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-88/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
-    {
-      "id": "532b6163c242",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event - Boynton Beach",
-      "startsAt": "2026-12-04T21:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us in Boynton Beach, FL at ABC Fine Wine & Spirits for a free tasting of our flagship spirits, including maple wood finished bourbon, apple wood finished Tennessee whiskey, and cherry wood finished rye whiskey (made with a 100% rye grain bill). ABC Fine Wine & Spirits Boynton Beach 8601 Boynton Beach Blvd Boynton Beach, FL",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-boynton-beach/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
     {
       "id": "0703bd8646a1",
       "status": "verified",
