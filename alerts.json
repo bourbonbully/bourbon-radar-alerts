@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-05T19:41:08.003Z",
+  "generatedAt": "2026-12-05T21:30:28.261Z",
   "alertCount": 272,
   "verifiedCount": 239,
   "sourcesChecked": 604,
@@ -659,6 +659,23 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "e554fa754670",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Elijah Craig Toasted Liquor Barn Single Barrel Barrel Proof 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $99.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Elijah Craig Toasted Liquor Barn Single Barrel Barrel Proof 750ML",
+      "price": "$99.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/ElijahCraigToastedLiquorBarnSingleBarrelBarrelProof750ML.webp?v=1778260320",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/elijah-craig-toasted-liquor-barn-single-barrel-barrel-proof-750ml",
+      "publishedAt": "2026-12-05T21:30:28.261Z",
+      "firstSeenAt": "2026-12-05T21:30:28.261Z"
     },
     {
       "id": "74a67ba52ba1",
@@ -2644,23 +2661,6 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/M_HTerroirJerusalemMountains700ML-Ex1_cc01bf93-2a64-4a17-a1a1-5f5727ae1239.webp?v=1792280261",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/m-h-terroir-jerusalem-mountains-700ml",
-      "publishedAt": "2026-12-02T20:49:42.472Z",
-      "firstSeenAt": "2026-12-02T20:49:42.472Z"
-    },
-    {
-      "id": "5972546a7b4e",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Headframe Neversweat Distiller's Select Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $49.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Headframe Neversweat Distiller's Select Bourbon 750ML",
-      "price": "$49.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/HeadframeNeversweatDistiller_sSelectBourbon750ML.webp?v=1769908178",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/headframe-neversweat-distillers-select-bourbon-750ml",
       "publishedAt": "2026-12-02T20:49:42.472Z",
       "firstSeenAt": "2026-12-02T20:49:42.472Z"
     },
