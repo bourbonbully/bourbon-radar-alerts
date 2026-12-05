@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-05T05:43:01.307Z",
-  "alertCount": 265,
-  "verifiedCount": 231,
+  "generatedAt": "2026-12-05T08:00:35.822Z",
+  "alertCount": 264,
+  "verifiedCount": 230,
   "sourcesChecked": 608,
   "states": [
     "AZ",
@@ -36,22 +36,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "6a38b3217698",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event - Lake Mary",
-      "startsAt": "2026-12-04T18:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us in Lake Mary at ABC Fine Wine & Spirits for a free tasting of Company Distilling’s flagship spirits. ABC Fine Wine & Spirits 980 Rinehart Rd Lake Mary, FL",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-48/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
     {
       "id": "d5d4b2f3dc2a",
       "status": "verified",
