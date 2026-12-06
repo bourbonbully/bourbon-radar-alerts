@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-06T19:38:41.795Z",
-  "alertCount": 276,
-  "verifiedCount": 242,
-  "sourcesChecked": 606,
+  "generatedAt": "2026-12-06T21:32:09.606Z",
+  "alertCount": 277,
+  "verifiedCount": 243,
+  "sourcesChecked": 604,
   "states": [
     "AZ",
     "CA",
@@ -630,6 +630,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "ca37d5419a5e",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Lagavulin Distiller's Edition Islay Single Malt Scotch Whisky – new arrival at Aman's Liquor",
+      "venue": "Aman's Liquor",
+      "city": "Delavan",
+      "state": "WI",
+      "lat": 42.6302,
+      "lng": -88.6306,
+      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $129.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Lagavulin Distiller's Edition Islay Single Malt Scotch Whisky",
+      "price": "$129.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b12d8340e27018ebec98449/large.png",
+      "sourceName": "Aman's Liquor online shop",
+      "sourceUrl": "https://amansbeer.com/shop/product/lagavulin-distillers-edition-islay-single-malt-scotch-whisky/6377d0f49fc12458cfdc361d?option-id=29c9c3b29da5da25c57ae9510bb77a60e88ff075fd6742dec52d84a9ff1a1285",
+      "publishedAt": "2026-12-06T21:32:09.606Z",
+      "firstSeenAt": "2026-12-06T21:32:09.606Z"
     },
     {
       "id": "8ccb78b192a5",
