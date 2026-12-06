@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-06T03:42:11.378Z",
-  "alertCount": 272,
-  "verifiedCount": 239,
+  "generatedAt": "2026-12-06T05:41:31.002Z",
+  "alertCount": 271,
+  "verifiedCount": 238,
   "sourcesChecked": 604,
   "states": [
     "AZ",
@@ -35,23 +35,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "2c5c7dc17f54",
-      "status": "verified",
-      "type": "Distillery Event",
-      "title": "Ugly Sweater Day & Boozy Hot Chocolate Bar",
-      "startsAt": "2026-12-05T17:00:00.000Z",
-      "venue": "Ledgerock Distillery",
-      "address": "N5287 Grandview Road",
-      "city": "Fond du Lac",
-      "state": "WI",
-      "lat": 43.7722,
-      "lng": -88.4403,
-      "details": "Sat–Sun Dec 5–6 from 11 AM at the distillery (makers of Farm Boy Bourbon).",
-      "sourceName": "Ledgerock Distillery",
-      "sourceUrl": "https://www.ledgerockdistillery.com/",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
-    },
     {
       "id": "e1a9455b5a3a",
       "status": "verified",
