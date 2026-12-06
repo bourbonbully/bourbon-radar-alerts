@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-06T07:59:36.244Z",
-  "alertCount": 270,
-  "verifiedCount": 237,
+  "generatedAt": "2026-12-06T09:38:34.368Z",
+  "alertCount": 269,
+  "verifiedCount": 236,
   "sourcesChecked": 604,
   "states": [
     "AZ",
@@ -35,22 +35,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "7c0fa01c3e0e",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting at The Well Feat. Crown Royal 12 & 18 Yr Whisky",
-      "startsAt": "2026-12-05T21:00:00.000Z",
-      "venue": "Gomer's of Kansas Fine Wine and Spirits",
-      "city": "Lenexa",
-      "state": "KS",
-      "lat": 38.9653,
-      "lng": -94.8039,
-      "details": "Join us in store at The Well for free samples of Crown Royal 12 & 18 year old whisky. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
-      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
-      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-crown-royal-12-18-yr-whisky/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
     {
       "id": "aeeca10d0835",
       "status": "verified",
