@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-06T01:59:10.627Z",
+  "generatedAt": "2026-12-06T03:42:11.378Z",
   "alertCount": 272,
   "verifiedCount": 239,
   "sourcesChecked": 604,
@@ -659,6 +659,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "d656a2ff355c",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Allocated: Willett Pot Still Reserve Cask Strength Bourbon – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $59.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Willett Pot Still Reserve Cask Strength Bourbon",
+      "price": "$59.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/willett-pot-still-reserve-cask-strength-bourbon/6a6d26b4da900d3f0bdcfa8a?option-id=c2f59f706ed08e9b7fb65a7abf7c5b53394a5b4a60d69ba6bffadf6f45917a96",
+      "publishedAt": "2026-12-06T03:42:11.378Z",
+      "firstSeenAt": "2026-12-06T03:42:11.378Z"
     },
     {
       "id": "c73a63c67bbb",
@@ -1730,26 +1750,6 @@
       "sourceUrl": "https://thiefshop.com/products/jts-brown-bourbon-1-75-liter-1",
       "publishedAt": "2026-12-04T12:14:31.998Z",
       "firstSeenAt": "2026-12-04T12:14:31.998Z"
-    },
-    {
-      "id": "babaf10fefa8",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Buzzbox Whiskey Lemonade – new arrival at Armanetti",
-      "venue": "Armanetti",
-      "city": "Woodstock",
-      "state": "IL",
-      "lat": 42.3095,
-      "lng": -88.4353,
-      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $1.49. Stock changes fast – check the store before you go.",
-      "bottleName": "Buzzbox Whiskey Lemonade",
-      "price": "$1.49",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Armanetti online shop",
-      "sourceUrl": "https://armanettiwoodstock.com/shop/product/buzzbox-whiskey-lemonade/62d293c8cc615003d2363163?option-id=2496275ae4f1178a7d627702c6601c5cbc7ff68fbbc8de95dbd9999dc74b632a",
-      "publishedAt": "2026-12-04T11:45:02.351Z",
-      "firstSeenAt": "2026-12-04T11:45:02.351Z"
     },
     {
       "id": "049dfdaaba6f",
