@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-06T15:29:51.052Z",
+  "generatedAt": "2026-12-06T17:30:16.336Z",
   "alertCount": 276,
   "verifiedCount": 242,
-  "sourcesChecked": 603,
+  "sourcesChecked": 605,
   "states": [
     "AZ",
     "CA",
@@ -37,24 +37,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "926648939c65",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-06T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 11 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-06/",
-      "firstSeenAt": "2026-12-06T11:56:03.044Z"
-    },
     {
       "id": "aeeca10d0835",
       "status": "verified",
@@ -126,24 +108,6 @@
       "firstSeenAt": "2026-11-24T16:19:51.825Z"
     },
     {
-      "id": "a889e99e02bc",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
-      "startsAt": "2026-12-10T23:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
       "id": "fe7a32e549d7",
       "status": "verified",
       "type": "Tasting",
@@ -161,6 +125,24 @@
       "sourceName": "Zipps Liquors (Minneapolis)",
       "sourceUrl": "https://zippsliquors.com/event/bulleit-bourbon-tasting-2/",
       "firstSeenAt": "2026-11-30T23:43:15.674Z"
+    },
+    {
+      "id": "a889e99e02bc",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "20e274a6c5f0",
@@ -648,6 +630,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "8ccb78b192a5",
+      "status": "unconfirmed",
+      "type": "Allocated Drop",
+      "title": "Weller – reported (IL)",
+      "state": "IL",
+      "details": "Sam Weller: How a trip to a suburban Chicago department store conjures a bygone era www.chicagotribune.com/2026/12/04/o... Personal memories conjured....",
+      "bottleName": "Weller",
+      "availability": "Posted on Bluesky Dec 6, 9:56 AM – not confirmed in stock",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:digcbxjcaim6rnhq7zxtxhyg/bafkreiey2dciwzez2x73ligidzvbln3eei6tf5dl5re4ldt3t6ic6ckdhq",
+      "sourceName": "@nopolzone.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/nopolzone.bsky.social/post/3n3z6n6dv2k2f",
+      "publishedAt": "2026-12-06T15:56:17.065Z",
+      "firstSeenAt": "2026-12-06T17:30:16.336Z"
     },
     {
       "id": "dc2ac789e080",
