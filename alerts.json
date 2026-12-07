@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-07T14:08:51.985Z",
-  "alertCount": 269,
+  "generatedAt": "2026-12-07T15:49:55.186Z",
+  "alertCount": 268,
   "verifiedCount": 235,
   "sourcesChecked": 605,
   "states": [
@@ -1545,20 +1545,6 @@
       "sourceUrl": "https://liquorguys.com/shop/product/orphan-barrel-castles-curse-aged-14-years-single-malt-scotch-whisky/64a6e1a8f3ddb4313990eadf?option-id=0b90f003da42b3b616955d14ba31a328937141e59573d1e6fbf6fec8d87a29a4",
       "publishedAt": "2026-12-04T17:44:14.121Z",
       "firstSeenAt": "2026-12-04T17:44:14.121Z"
-    },
-    {
-      "id": "20932e41dfc3",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller – reported (RI)",
-      "state": "RI",
-      "details": "Congratulations to Erika Kruse Weller on her appointment as Magistrate of the Rhode Island Traffic Tribunal.",
-      "bottleName": "Weller",
-      "availability": "Posted on Bluesky Dec 4, 9:19 AM – not confirmed in stock",
-      "sourceName": "@risenate.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/risenate.bsky.social/post/3n3u3ogbg7s25",
-      "publishedAt": "2026-12-04T15:19:59.011Z",
-      "firstSeenAt": "2026-12-04T15:45:07.342Z"
     },
     {
       "id": "006667a6f5a0",
