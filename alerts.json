@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-07T03:48:11.539Z",
-  "alertCount": 277,
-  "verifiedCount": 243,
+  "generatedAt": "2026-12-07T05:54:19.124Z",
+  "alertCount": 278,
+  "verifiedCount": 244,
   "sourcesChecked": 606,
   "states": [
     "AZ",
@@ -632,6 +632,38 @@
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
     },
     {
+      "id": "deb3ff5f7deb",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Idaho State Liquor rare product lottery: new update posted",
+      "state": "ID",
+      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • Pappy Van Winkle & Buffalo Trace Antique Collection Lottery • 750 ML | 86.00 Proof Product Code: 7090 Price: $124 99 Rare Character Limited Release Bourbon • Barrel Releases • Lottery Terms and Conditions",
+      "sourceName": "Idaho State Liquor rare product lottery",
+      "sourceUrl": "https://idaholiquor.com/special-releases",
+      "publishedAt": "2026-12-07T05:54:19.124Z",
+      "firstSeenAt": "2026-11-26T23:38:23.491Z"
+    },
+    {
+      "id": "cd40d3c4bd07",
+      "status": "verified",
+      "type": "Barrel Pick",
+      "title": "Store pick: Jack Daniels Rye Store Pick – new arrival at A1 Liquors",
+      "venue": "A1 Liquors",
+      "city": "Effingham",
+      "state": "IL",
+      "lat": 39.1207,
+      "lng": -88.5509,
+      "details": "New arrival – confirmed in stock on the store's website on A1 Liquors's online shop for $65.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Jack Daniels Rye Store Pick",
+      "price": "$65.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/68948bfced6c255e5ecf6207/large.png",
+      "sourceName": "A1 Liquors online shop",
+      "sourceUrl": "https://a1liquors.net/shop/product/jack-daniels-rye-store-pick/647fedf5608ea127cc77cc9c?option-id=e59305f165bee3d33ec547d8caebd1e7b70c2cddccd419ecaef277d4318fffcc",
+      "publishedAt": "2026-12-07T05:54:19.124Z",
+      "firstSeenAt": "2026-12-07T05:54:19.124Z"
+    },
+    {
       "id": "ca37d5419a5e",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -679,18 +711,6 @@
       "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n3z3f3c43c2c",
       "publishedAt": "2026-12-06T14:58:04.198Z",
       "firstSeenAt": "2026-12-06T15:29:51.052Z"
-    },
-    {
-      "id": "deb3ff5f7deb",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Idaho State Liquor rare product lottery: new update posted",
-      "state": "ID",
-      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • Pappy Van Winkle & Buffalo Trace Antique Collection Lottery • 750 ML | 86.00 Proof Product Code: 7090 Price: $124 99 Rare Character Limited Release Bourbon • Barrel Releases • Lottery Terms and Conditions",
-      "sourceName": "Idaho State Liquor rare product lottery",
-      "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-12-06T11:56:03.044Z",
-      "firstSeenAt": "2026-11-26T23:38:23.491Z"
     },
     {
       "id": "679ea006a601",
