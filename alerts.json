@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-07T09:58:59.792Z",
-  "alertCount": 278,
+  "generatedAt": "2026-12-07T11:43:01.769Z",
+  "alertCount": 279,
   "verifiedCount": 244,
   "sourcesChecked": 606,
   "states": [
@@ -630,6 +630,18 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "c0f0b84e316a",
+      "status": "unconfirmed",
+      "type": "Tasting",
+      "title": "IT’S PROBABLY A FACT!",
+      "state": "TX",
+      "details": "IT’S PROBABLY A FACT! A Texas distillery has created a signature whiskey in honor of Senator Ted Cruz. A traditional American whiskey, with tasting notes of wet paper and Taco Bell sauce packets, Old Fuckface is expected to be available nationwide by August 2027.",
+      "sourceName": "@scottcarpenter.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/scottcarpenter.bsky.social/post/3n434fx4mm22k",
+      "publishedAt": "2026-12-07T10:21:46.600Z",
+      "firstSeenAt": "2026-12-07T11:43:01.769Z"
     },
     {
       "id": "deb3ff5f7deb",
