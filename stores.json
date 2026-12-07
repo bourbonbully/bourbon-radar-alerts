@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:43:01.769Z",
+  "generatedAt": "2026-12-07T12:10:11.756Z",
   "count": 1755,
   "places": [
     {
@@ -214,7 +214,7 @@
         "CA"
       ],
       "website": "https://ancientpeaks.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/ancientpeaks",
       "instagram": "https://www.instagram.com/ancientpeaks/"
@@ -857,7 +857,7 @@
         "CA"
       ],
       "website": "https://villasanjuliette.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/villasanjuliette",
       "instagram": "https://www.instagram.com/villasanjuliette/"
@@ -1507,7 +1507,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -1770,7 +1770,7 @@
       ],
       "city": "Oak Lawn",
       "website": "https://kenwoodliquors.biz/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/kenwoodliquors",
       "instagram": "https://www.instagram.com/kenwoodliquors/"
@@ -3603,7 +3603,7 @@
       ],
       "city": "Saddle Brook",
       "website": "https://winecountyliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/saddlebrookwinecountry"
     },
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
