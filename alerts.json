@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-07T20:16:44.323Z",
+  "generatedAt": "2026-12-07T21:42:17.690Z",
   "alertCount": 267,
   "verifiedCount": 235,
   "sourcesChecked": 604,
@@ -109,24 +109,6 @@
       "firstSeenAt": "2026-11-24T16:19:51.825Z"
     },
     {
-      "id": "a889e99e02bc",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
-      "startsAt": "2026-12-10T23:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
       "id": "fe7a32e549d7",
       "status": "verified",
       "type": "Tasting",
@@ -144,6 +126,24 @@
       "sourceName": "Zipps Liquors (Minneapolis)",
       "sourceUrl": "https://zippsliquors.com/event/bulleit-bourbon-tasting-2/",
       "firstSeenAt": "2026-11-30T23:43:15.674Z"
+    },
+    {
+      "id": "a889e99e02bc",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "20e274a6c5f0",
