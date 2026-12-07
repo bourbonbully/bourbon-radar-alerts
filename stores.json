@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:28:06.600Z",
+  "generatedAt": "2026-12-07T02:04:32.090Z",
   "count": 1755,
   "places": [
     {
@@ -1644,7 +1644,7 @@
       ],
       "city": "Harvard",
       "website": "https://cardinalwineandspirits.net/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1748,7 +1748,7 @@
       ],
       "city": "Arlington Heights",
       "website": "https://hintzliquor.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
