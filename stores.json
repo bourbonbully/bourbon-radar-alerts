@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:44:42.320Z",
+  "generatedAt": "2026-12-08T12:14:00.309Z",
   "count": 1755,
   "places": [
     {
@@ -214,7 +214,7 @@
         "CA"
       ],
       "website": "https://ancientpeaks.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/ancientpeaks",
       "instagram": "https://www.instagram.com/ancientpeaks/"
@@ -574,7 +574,7 @@
       ],
       "city": "San Diego",
       "website": "https://mmwineliquor.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/miramarwineandliquor",
       "instagram": "https://www.instagram.com/miramarwineandliquor/"
@@ -857,7 +857,7 @@
         "CA"
       ],
       "website": "https://villasanjuliette.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/villasanjuliette",
       "instagram": "https://www.instagram.com/villasanjuliette/"
@@ -1770,7 +1770,7 @@
       ],
       "city": "Oak Lawn",
       "website": "https://kenwoodliquors.biz/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/kenwoodliquors",
       "instagram": "https://www.instagram.com/kenwoodliquors/"
@@ -2570,7 +2570,7 @@
         "MD"
       ],
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
