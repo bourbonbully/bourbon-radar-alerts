@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-08T15:44:42.172Z",
+  "generatedAt": "2026-12-08T17:41:33.806Z",
   "alertCount": 240,
   "verifiedCount": 207,
-  "sourcesChecked": 607,
+  "sourcesChecked": 608,
   "states": [
     "AZ",
     "CA",
@@ -38,24 +38,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "e40a393e48df",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-08T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 11 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-08/",
-      "firstSeenAt": "2026-12-08T12:14:00.309Z"
-    },
     {
       "id": "aeeca10d0835",
       "status": "verified",
@@ -685,6 +667,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "1ebb27e172ae",
+      "status": "unconfirmed",
+      "type": "Tasting",
+      "title": "The Great Christmas Tasting Calendar 2026 rolls on today!",
+      "state": "KY",
+      "details": "The Great Christmas Tasting Calendar 2026 rolls on today! Day #8 Beer: 4.0 G.P.A—$5 btl Grapefruit Pale Ale brewed with grapefruit juice and freeze-dried peel, 4.0% ABV, 16.9oz. Whiskey: Elijah Craig 11yrs. Barrel Proof Kentucky Straight Bourbon Whiskey - C924—$15.75 pour, 64.5%.",
+      "bottleName": "Elijah Craig",
+      "price": "$5.00",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreiaijhsa5ofwiyepvsjymidc5ndp2noghkes27hcoqqj4ntxulpeqa",
+      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n467kfhfx22n",
+      "publishedAt": "2026-12-08T15:55:56.290Z",
+      "firstSeenAt": "2026-12-08T17:41:33.806Z"
     },
     {
       "id": "92e5a24d4e04",
