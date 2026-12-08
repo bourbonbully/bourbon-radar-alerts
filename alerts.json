@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-08T21:38:28.480Z",
-  "alertCount": 242,
-  "verifiedCount": 209,
-  "sourcesChecked": 608,
+  "generatedAt": "2026-12-08T23:43:51.548Z",
+  "alertCount": 243,
+  "verifiedCount": 210,
+  "sourcesChecked": 609,
   "states": [
     "AZ",
     "CA",
@@ -667,6 +667,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "2fcf36ec4d40",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Allocated: Weller Full Proof 114 Proof Wheated Bourbon – new arrival at Liquor Guys",
+      "venue": "Liquor Guys",
+      "city": "Wauwatosa",
+      "state": "WI",
+      "lat": 43.0632,
+      "lng": -88.0356,
+      "details": "New arrival – confirmed in stock on the store's website on Liquor Guys's online shop for $72.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Weller Full Proof 114 Proof Wheated Bourbon",
+      "price": "$72.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/65d02e9168e0212bf158cb1d/large.png",
+      "sourceName": "Liquor Guys online shop",
+      "sourceUrl": "https://liquorguys.com/shop/product/weller-full-proof-114-proof-wheated-bourbon/5d6ee338e548d71ac6cb7b48?option-id=05a19f8358222f07d2bdbce737498b0b6888a9f251260dec090fbb689f6a4fc3",
+      "publishedAt": "2026-12-08T23:43:51.548Z",
+      "firstSeenAt": "2026-12-08T23:43:51.548Z"
     },
     {
       "id": "194a3e79c8bb",
