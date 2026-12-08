@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-08T13:59:45.981Z",
-  "alertCount": 241,
+  "generatedAt": "2026-12-08T15:44:42.172Z",
+  "alertCount": 240,
   "verifiedCount": 207,
-  "sourcesChecked": 608,
+  "sourcesChecked": 607,
   "states": [
     "AZ",
     "CA",
@@ -4038,19 +4038,6 @@
       "sourceUrl": "https://shoprandalls.com/blog",
       "publishedAt": "2026-12-02T00:21:36.024Z",
       "firstSeenAt": "2026-12-02T00:21:36.024Z"
-    },
-    {
-      "id": "f89366cd3c07",
-      "status": "unconfirmed",
-      "type": "Barrel Pick",
-      "title": "EXCLUSIVE BARREL PICK ALERT!!",
-      "state": "WI",
-      "details": "EXCLUSIVE BARREL PICK ALERT!! Our friends at Horse Creek Store have something very special (and never before released): Border Bourbon finished in Walnut Syrup! 🥃 Available now, exclusively at Horse Creek Store in Star Prairie, Wisconsin.",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xbugarvt3d37u664ki4njke5/bafkreih4jpvscwzlakueupcdp3vl6n2hlyazcarpn7bmizfaahdwuljno4",
-      "sourceName": "@45thparallelspirit.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/45thparallelspirit.bsky.social/post/3n3miq46vc22u",
-      "publishedAt": "2026-12-01T14:52:16.267Z",
-      "firstSeenAt": "2026-12-01T14:53:22.731Z"
     },
     {
       "id": "b9e70053ad54",
