@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-09T08:51:23.429Z",
-  "alertCount": 242,
-  "verifiedCount": 209,
-  "sourcesChecked": 608,
+  "generatedAt": "2026-12-09T12:17:34.180Z",
+  "alertCount": 241,
+  "verifiedCount": 208,
+  "sourcesChecked": 609,
   "states": [
     "AZ",
     "CA",
@@ -38,24 +38,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "c74b8d653912",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Montana Whiskey Company Tasting — Tarboro Road",
-      "startsAt": "2026-12-08T21:00:00.000Z",
-      "venue": "Youngsville ABC Store – Tarboro Road",
-      "address": "101 Tarboro Road",
-      "city": "Youngsville",
-      "state": "NC",
-      "zip": "27596",
-      "lat": 35.9997,
-      "lng": -78.435,
-      "details": "In-store tasting at Tarboro Road.",
-      "sourceName": "ABC (NC)",
-      "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-402ddd3736346c30d6b547e2/",
-      "firstSeenAt": "2026-12-08T12:14:00.309Z"
-    },
     {
       "id": "be1e6b5b6c43",
       "status": "verified",
