@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-08T23:43:51.548Z",
-  "alertCount": 243,
-  "verifiedCount": 210,
+  "generatedAt": "2026-12-09T02:07:40.643Z",
+  "alertCount": 244,
+  "verifiedCount": 211,
   "sourcesChecked": 609,
   "states": [
     "AZ",
@@ -667,6 +667,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "7420cf997e64",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Two Stacks Single Malt Double Barrel Irish Whiskey – new arrival at Aman's Liquor",
+      "venue": "Aman's Liquor",
+      "city": "Delavan",
+      "state": "WI",
+      "lat": 42.6302,
+      "lng": -88.6306,
+      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $38.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Two Stacks Single Malt Double Barrel Irish Whiskey",
+      "price": "$38.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/666b1a2c12dd102947f9efcc/large.png",
+      "sourceName": "Aman's Liquor online shop",
+      "sourceUrl": "https://amansbeer.com/shop/product/two-stacks-single-malt-double-barrel-irish-whiskey/64639e0af35228653cc80f32?option-id=aab68edbf259c14026197f81ebae07e6104cef9858885c4e77376c4867eb6b53",
+      "publishedAt": "2026-12-09T02:07:40.643Z",
+      "firstSeenAt": "2026-12-09T02:07:40.643Z"
     },
     {
       "id": "2fcf36ec4d40",
