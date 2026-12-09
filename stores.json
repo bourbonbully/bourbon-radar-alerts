@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:55:34.693Z",
+  "generatedAt": "2026-12-09T21:51:13.660Z",
   "count": 1755,
   "places": [
     {
@@ -2570,7 +2570,7 @@
         "MD"
       ],
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -2977,7 +2977,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
