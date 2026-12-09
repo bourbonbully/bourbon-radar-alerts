@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-09T04:04:03.846Z",
-  "alertCount": 244,
-  "verifiedCount": 211,
+  "generatedAt": "2026-12-09T06:24:10.892Z",
+  "alertCount": 243,
+  "verifiedCount": 210,
   "sourcesChecked": 609,
   "states": [
     "AZ",
@@ -38,25 +38,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "aeeca10d0835",
-      "status": "verified",
-      "type": "Barrel Pick",
-      "title": "You Pick Em Barrel Selection with Copper & Kings",
-      "startsAt": "2026-12-08T18:00:00.000Z",
-      "venue": "Copper & Kings American Brandy Company",
-      "address": "East Washington Street",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "priceNote": "$45",
-      "details": "It’s a Frazier Field Trip! The Frazier Bourbon faithful are hitting the road! Join us Tuesday, December 8, for our first-ever Frazier Bourbon field trip to the stunning Copper & Kings Distillery. Get ready for a spirited you-pick ’em barrel selection featuring Bourbon finished in Brandy barrels and Brandy finished in Bourbon barrels. Sample each expression with thoughtfully curated pairings from Cultured Cheese…",
-      "sourceName": "Kentucky Bourbon Trail",
-      "sourceUrl": "https://kybourbontrail.com/event/8972/",
-      "firstSeenAt": "2026-11-24T16:19:51.825Z"
-    },
     {
       "id": "c74b8d653912",
       "status": "verified",
