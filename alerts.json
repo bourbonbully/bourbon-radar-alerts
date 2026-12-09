@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-09T18:04:59.664Z",
-  "alertCount": 254,
+  "generatedAt": "2026-12-09T19:55:34.693Z",
+  "alertCount": 253,
   "verifiedCount": 221,
-  "sourcesChecked": 605,
+  "sourcesChecked": 604,
   "states": [
     "AZ",
     "CA",
@@ -91,6 +91,24 @@
       "firstSeenAt": "2026-11-24T16:19:51.825Z"
     },
     {
+      "id": "a889e99e02bc",
+      "status": "verified",
+      "type": "Tasting",
+      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "venue": "Barrels on Bridge",
+      "address": "N70W5336 Bridge Road",
+      "city": "Cedarburg",
+      "state": "WI",
+      "zip": "53012",
+      "lat": 43.3147,
+      "lng": -88.0346,
+      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
+      "sourceName": "Barrels on Bridge",
+      "sourceUrl": "https://www.barrelsonbridge.com/events",
+      "firstSeenAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
       "id": "fe7a32e549d7",
       "status": "verified",
       "type": "Tasting",
@@ -108,24 +126,6 @@
       "sourceName": "Zipps Liquors (Minneapolis)",
       "sourceUrl": "https://zippsliquors.com/event/bulleit-bourbon-tasting-2/",
       "firstSeenAt": "2026-11-30T23:43:15.674Z"
-    },
-    {
-      "id": "a889e99e02bc",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Single Barrel Deep Dive with Redline Whiskey Co.",
-      "startsAt": "2026-12-10T23:00:00.000Z",
-      "venue": "Barrels on Bridge",
-      "address": "N70W5336 Bridge Road",
-      "city": "Cedarburg",
-      "state": "WI",
-      "zip": "53012",
-      "lat": 43.3147,
-      "lng": -88.0346,
-      "details": "Thu Dec 10, 5–7 PM. Free sampling of Redline Whiskey Co. (Nashville) single barrel expressions and blends. Free, 21+, no RSVP.",
-      "sourceName": "Barrels on Bridge",
-      "sourceUrl": "https://www.barrelsonbridge.com/events",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
     },
     {
       "id": "20e274a6c5f0",
@@ -3185,6 +3185,23 @@
       "firstSeenAt": "2026-12-04T09:53:21.490Z"
     },
     {
+      "id": "5f004b4b9b44",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Ten Runner Small Batch Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $47.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Ten Runner Small Batch Bourbon 750ML",
+      "price": "$47.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/TenRunnerSmallBatchBourbon750ML.webp?v=1794584070",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/ten-runner-small-batch-bourbon-750ml",
+      "publishedAt": "2026-12-04T00:33:43.724Z",
+      "firstSeenAt": "2026-12-04T00:33:43.724Z"
+    },
+    {
       "id": "701ce17b0cc5",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -3245,7 +3262,7 @@
       "firstSeenAt": "2026-12-03T15:07:58.137Z"
     },
     {
-      "id": "91ac935a4d6d",
+      "id": "7f545f9d1d01",
       "status": "unconfirmed",
       "type": "Tasting",
       "title": "The Great Christmas Tasting Calendar 2026 continues!",
@@ -3986,6 +4003,23 @@
       "firstSeenAt": "2026-12-03T00:40:57.648Z"
     },
     {
+      "id": "d7f3c2db363c",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "M&H Terroir Jerusalem Mountains 700ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $119.99. Stock changes fast – check the store before you go.",
+      "bottleName": "M&H Terroir Jerusalem Mountains 700ML",
+      "price": "$119.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/M_HTerroirJerusalemMountains700ML-Ex1_cc01bf93-2a64-4a17-a1a1-5f5727ae1239.webp?v=1792280261",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/m-h-terroir-jerusalem-mountains-700ml",
+      "publishedAt": "2026-12-02T20:49:42.472Z",
+      "firstSeenAt": "2026-12-02T20:49:42.472Z"
+    },
+    {
       "id": "b30002c9e023",
       "status": "unconfirmed",
       "type": "Distillery Release",
@@ -3996,55 +4030,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b194daa11e9465f9e3a40a969a93d7c&url=https%3a%2f%2fredstormsports.com%2fnews%2f2026%2f12%2f3%2fgeneral-st-johns-partners-with-nyc-native-russ-smith-for-rare-bourbon-release&c=3011178767228844025&mkt=en-us",
       "publishedAt": "2026-12-02T19:12:00.000Z",
       "firstSeenAt": "2026-12-09T12:45:59.124Z"
-    },
-    {
-      "id": "7a4c666eba23",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Bardstown Bourbon Co. Lochs of Jura Collaboration Bourbon 750ML – new arrival at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $154.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Bardstown Bourbon Co. Lochs of Jura Collaboration Bourbon 750ML",
-      "price": "$154.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/BardstownBourbonCo.LochsofJuraCollaborationBourbon750ML.webp?v=1796346456",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/bardstown-bourbon-co-lochs-of-jura-collaboration-bourbon-750ml",
-      "publishedAt": "2026-12-02T18:39:23.893Z",
-      "firstSeenAt": "2026-12-02T18:39:23.893Z"
-    },
-    {
-      "id": "5d9a36d28d24",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Woodford Reserve Double Oaked Rye 750ML – new arrival at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $62.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Woodford Reserve Double Oaked Rye 750ML",
-      "price": "$62.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/WoodfordReserveDoubleOakedRye750ML.webp?v=1796346035",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/woodford-reserve-double-oaked-rye-750ml",
-      "publishedAt": "2026-12-02T18:39:23.893Z",
-      "firstSeenAt": "2026-12-02T18:39:23.893Z"
-    },
-    {
-      "id": "7f545f9d1d01",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "The Great Christmas Tasting Calendar 2026 continues!",
-      "state": "CO",
-      "details": "The Great Christmas Tasting Calendar 2026 continues! Day #2 Beer: Colorado Barrel Collective #9 Ruby Baggins—$10.75 btl Ruby Baggins Port Barrel Aged Red Imperial IPA, 8.8% ABV, 16.9oz. Whiskey: Michter’s Single Barrel 10yrs. Kentucky Straight Rye, 2018—$21 pour, 46.4%.",
-      "bottleName": "Michter's",
-      "price": "$10.75",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreibhkhidrkukeotm4foxvluh2pqblzhiem4em5l7iwayjkmscd7pse",
-      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n3pdz3y3nc26",
-      "publishedAt": "2026-12-02T18:05:48.555Z",
-      "firstSeenAt": "2026-12-02T18:39:23.893Z"
     },
     {
       "id": "9e56604c5a59",
