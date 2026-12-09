@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-09T14:36:22.967Z",
+  "generatedAt": "2026-12-09T16:23:46.852Z",
   "alertCount": 255,
   "verifiedCount": 221,
   "sourcesChecked": 605,
@@ -649,6 +649,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "83006efb9c10",
+      "status": "unconfirmed",
+      "type": "Tasting",
+      "title": "The Great Christmas Tasting Calendar 2026 keeps on keepin on!",
+      "state": "CO",
+      "details": "The Great Christmas Tasting Calendar 2026 keeps on keepin on! Day #9 Beer: Ghoul Fuel 2020—$6.50 btl Harvest Ale brewed with fresh Colorado heirloom pumpkins, roasted pumpkin seeds, and spices, 6.5% ABV, 16.9oz. Whiskey: Knob Creek 21yrs. Kentucky Straight Bourbon Whiskey, 2025—$26 pour, 50%.",
+      "bottleName": "Knob Creek",
+      "price": "$6.50",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreidh3lv4p5dgzqkmc3le4x6zs2uuyjy63lwv2sdux5llzq6q5mbxci",
+      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n4aqpeitjk26",
+      "publishedAt": "2026-12-09T16:08:16.145Z",
+      "firstSeenAt": "2026-12-09T16:23:46.852Z"
     },
     {
       "id": "04459db9aad9",
@@ -1853,21 +1868,6 @@
       "sourceUrl": "https://amansbeer.com/shop/product/lagavulin-distillers-edition-islay-single-malt-scotch-whisky/6377d0f49fc12458cfdc361d?option-id=29c9c3b29da5da25c57ae9510bb77a60e88ff075fd6742dec52d84a9ff1a1285",
       "publishedAt": "2026-12-06T21:32:09.606Z",
       "firstSeenAt": "2026-12-06T21:32:09.606Z"
-    },
-    {
-      "id": "8ccb78b192a5",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller – reported (IL)",
-      "state": "IL",
-      "details": "Sam Weller: How a trip to a suburban Chicago department store conjures a bygone era www.chicagotribune.com/2026/12/04/o... Personal memories conjured....",
-      "bottleName": "Weller",
-      "availability": "Posted on Bluesky Dec 6, 9:56 AM – not confirmed in stock",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:digcbxjcaim6rnhq7zxtxhyg/bafkreiey2dciwzez2x73ligidzvbln3eei6tf5dl5re4ldt3t6ic6ckdhq",
-      "sourceName": "@nopolzone.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/nopolzone.bsky.social/post/3n3z6n6dv2k2f",
-      "publishedAt": "2026-12-06T15:56:17.065Z",
-      "firstSeenAt": "2026-12-06T17:30:16.336Z"
     },
     {
       "id": "dc2ac789e080",
@@ -3163,6 +3163,26 @@
       "firstSeenAt": "2026-12-04T12:14:31.998Z"
     },
     {
+      "id": "babaf10fefa8",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Buzzbox Whiskey Lemonade – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $1.49. Stock changes fast – check the store before you go.",
+      "bottleName": "Buzzbox Whiskey Lemonade",
+      "price": "$1.49",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/buzzbox-whiskey-lemonade/62d293c8cc615003d2363163?option-id=2496275ae4f1178a7d627702c6601c5cbc7ff68fbbc8de95dbd9999dc74b632a",
+      "publishedAt": "2026-12-04T11:45:02.351Z",
+      "firstSeenAt": "2026-12-04T11:45:02.351Z"
+    },
+    {
       "id": "049dfdaaba6f",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -4059,26 +4079,6 @@
       "sourceUrl": "https://brotherjustus.com/events/distillery-tour-jan22",
       "publishedAt": "2026-12-02T16:43:03.000Z",
       "firstSeenAt": "2026-12-03T13:26:08.385Z"
-    },
-    {
-      "id": "afcf6a778e44",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Fireball Blazin Apple Cinnamon Whisky – new arrival at Armanetti",
-      "venue": "Armanetti",
-      "city": "Woodstock",
-      "state": "IL",
-      "lat": 42.3095,
-      "lng": -88.4353,
-      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $6.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Fireball Blazin Apple Cinnamon Whisky",
-      "price": "$6.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Armanetti online shop",
-      "sourceUrl": "https://armanettiwoodstock.com/shop/product/fireball-blazin-apple-cinnamon-whisky/6b0e1369210b0d542dc3386d?option-id=d713abda25a7180305d77f7733a3350d79a088cb01cfc98fad5002c3e092f9a5",
-      "publishedAt": "2026-12-02T15:02:38.931Z",
-      "firstSeenAt": "2026-12-02T15:02:38.931Z"
     },
     {
       "id": "37dbedf1cb4f",
