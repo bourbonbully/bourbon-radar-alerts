@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:17:34.180Z",
+  "generatedAt": "2026-12-09T12:45:59.124Z",
   "count": 1755,
   "places": [
     {
@@ -1507,7 +1507,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -2570,7 +2570,7 @@
         "MD"
       ],
       "website": "https://www.montgomerycountymd.gov/ABS/HAL/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -4932,7 +4932,7 @@
       ],
       "city": "Syracuse",
       "website": "https://westcottsyr.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -5987,7 +5987,7 @@
       ],
       "city": "Woodinville",
       "website": "https://armstrongwinery.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/armstrongfamilywinery",
       "instagram": "https://www.instagram.com/armstrongwinery/"
