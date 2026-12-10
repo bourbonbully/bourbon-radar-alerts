@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-10T16:24:18.340Z",
+  "generatedAt": "2026-12-10T18:15:09.328Z",
   "alertCount": 268,
   "verifiedCount": 234,
   "sourcesChecked": 594,
@@ -34,6 +34,7 @@
     "RI",
     "TN",
     "TX",
+    "UT",
     "VA",
     "VT",
     "WA",
@@ -41,24 +42,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "e49cb30cc15e",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-10T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 13 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-10/",
-      "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
     {
       "id": "0ae76c7744d7",
       "status": "verified",
@@ -669,6 +652,18 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "c0346be2ac90",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Utah DABS rare & high-demand drawing: new update posted",
+      "state": "UT",
+      "details": "The Rare High Demand Products program is experiencing technical difficulties and not accessible at this time. The DABS is working on a solution. This alert will be removed when the solution is in place.",
+      "sourceName": "Utah DABS rare & high-demand drawing",
+      "sourceUrl": "https://abs.utah.gov/shop-products/allocatedandrare",
+      "publishedAt": "2026-12-10T18:15:09.328Z",
+      "firstSeenAt": "2026-12-10T18:15:09.328Z"
     },
     {
       "id": "f68e9425829d",
