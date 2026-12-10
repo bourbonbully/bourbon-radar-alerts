@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-10T22:00:04.790Z",
+  "generatedAt": "2026-12-10T23:55:07.585Z",
   "alertCount": 269,
-  "verifiedCount": 235,
-  "sourcesChecked": 591,
+  "verifiedCount": 236,
+  "sourcesChecked": 593,
   "states": [
     "AZ",
     "CA",
@@ -15,7 +15,6 @@
     "GA",
     "HI",
     "IA",
-    "ID",
     "IL",
     "KS",
     "KY",
@@ -652,6 +651,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "64f0fbcb1073",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Allocated: Jack Daniel's Coy Hill Rye – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $399.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Jack Daniel's Coy Hill Rye",
+      "price": "$399.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b16dfcd32f6ba4b6a3b03d8/large.png",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/jack-daniels-coy-hill-rye/6aecd3e9ce2f73ae6c7554d9?option-id=15da1c5415576b0d4dd3aba79173786cfb59c3d8e86fe73a5c037b746f4b3d96",
+      "publishedAt": "2026-12-10T23:55:07.585Z",
+      "firstSeenAt": "2026-12-10T23:55:07.585Z"
     },
     {
       "id": "c6991131c0e4",
@@ -1557,18 +1576,6 @@
       "sourceUrl": "https://shop.simon.com/products/retro-wide-leg-jeans-in-whisky-night",
       "publishedAt": "2026-12-10T12:42:33.033Z",
       "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
-    {
-      "id": "deb3ff5f7deb",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Idaho State Liquor rare product lottery: new update posted",
-      "state": "ID",
-      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • Pappy Van Winkle & Buffalo Trace Antique Collection Lottery • Barrel Releases • Lottery Terms and Conditions • 2025 Lottery Recap",
-      "sourceName": "Idaho State Liquor rare product lottery",
-      "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-12-10T12:20:50.438Z",
-      "firstSeenAt": "2026-11-26T23:38:23.491Z"
     },
     {
       "id": "fdcd5ac9af74",
