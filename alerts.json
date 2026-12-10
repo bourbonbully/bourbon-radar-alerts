@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-10T20:13:41.130Z",
-  "alertCount": 268,
-  "verifiedCount": 234,
-  "sourcesChecked": 593,
+  "generatedAt": "2026-12-10T22:00:04.790Z",
+  "alertCount": 269,
+  "verifiedCount": 235,
+  "sourcesChecked": 591,
   "states": [
     "AZ",
     "CA",
@@ -652,6 +652,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "c6991131c0e4",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Allocated: Willett Single Barrel Rye 7yr – new arrival at Aman's Liquor",
+      "venue": "Aman's Liquor",
+      "city": "Delavan",
+      "state": "WI",
+      "lat": 42.6302,
+      "lng": -88.6306,
+      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $199.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Willett Single Barrel Rye 7yr",
+      "price": "$199.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "Aman's Liquor online shop",
+      "sourceUrl": "https://amansbeer.com/shop/product/willett-single-barrel-rye-7yr/6552ced17fa46a3439eaeebe?option-id=c6eda458f1a369e124e6b5ffd749e082bb4a7409fab769b5e4a594371dc84359",
+      "publishedAt": "2026-12-10T22:00:04.790Z",
+      "firstSeenAt": "2026-12-10T22:00:04.790Z"
     },
     {
       "id": "1acf0774d773",
