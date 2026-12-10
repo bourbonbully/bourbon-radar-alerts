@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-10T04:29:43.729Z",
-  "alertCount": 250,
-  "verifiedCount": 218,
+  "generatedAt": "2026-12-10T06:33:00.832Z",
+  "alertCount": 249,
+  "verifiedCount": 217,
   "sourcesChecked": 606,
   "states": [
     "AZ",
@@ -39,20 +39,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "be1e6b5b6c43",
-      "status": "verified",
-      "type": "Distillery Event",
-      "title": "Whiskey Wednesday",
-      "startsAt": "2026-12-09T18:00:00.000Z",
-      "venue": "Mississippi River Distilling",
-      "city": "LeClaire",
-      "state": "IA",
-      "details": "Repeats: 74 upcoming dates. Showing the next one. Join us every Wednesday at both locations for our Whiskey Wednesday ! Specials for Everyone : Save $2 on all whiskey cocktails! Whiskey Club Members : Enjoy Buy One Get One Free whiskey cocktails! If you’re not a Whiskey Club member yet, now’s the time to join! Don’t miss out—grab a friend and let’s make Wednesdays your favorite night of the week!",
-      "sourceName": "Mississippi River Distilling (LeClaire, IA)",
-      "sourceUrl": "https://www.mrdistilling.com/event/whiskey-wednesday/2026-12-09/",
-      "firstSeenAt": "2026-12-03T13:26:08.385Z"
-    },
     {
       "id": "b8ad50e759c1",
       "status": "unconfirmed",
