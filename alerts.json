@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-10T06:33:00.832Z",
+  "generatedAt": "2026-12-10T08:59:16.187Z",
   "alertCount": 249,
   "verifiedCount": 217,
   "sourcesChecked": 606,
@@ -617,6 +617,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "fdcd5ac9af74",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Rittenhouse Rye Whiskey – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $25.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Rittenhouse Rye Whiskey",
+      "price": "$25.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6ae3c9336e10a4604907ee76/large.png",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/rittenhouse-rye-whiskey/5521cef565613100031e0200?option-id=4bb79503b7b85da9db9d22757b8caf44da21dbb1a8a382f112b13693bbc2ef4c",
+      "publishedAt": "2026-12-10T02:38:10.929Z",
+      "firstSeenAt": "2026-12-10T02:38:10.929Z"
     },
     {
       "id": "9840a2fea2be",
@@ -3912,26 +3932,6 @@
       "sourceUrl": "https://thiefshop.com/products/boulevard-rye-on-rye-12oz-bottle",
       "publishedAt": "2026-12-03T13:26:08.385Z",
       "firstSeenAt": "2026-12-03T13:26:08.385Z"
-    },
-    {
-      "id": "00b36e427582",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Allocated: Jack Daniel's 10-Years-Old Tennessee Whiskey Batch 1 – new arrival at Armanetti",
-      "venue": "Armanetti",
-      "city": "Woodstock",
-      "state": "IL",
-      "lat": 42.3095,
-      "lng": -88.4353,
-      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $179.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Jack Daniel's 10-Years-Old Tennessee Whiskey Batch 1",
-      "price": "$179.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b10bed2f02341b462e81f4f/large.png",
-      "sourceName": "Armanetti online shop",
-      "sourceUrl": "https://armanettiwoodstock.com/shop/product/jack-daniels-10-years-old-tennessee-whiskey-batch-1/61097f8a24cdc04ad9b6f186?option-id=0015a5281d2a4a78d311b928ed44c699e6e4e1d10971d703b6a863bac65e0830",
-      "publishedAt": "2026-12-03T07:09:58.875Z",
-      "firstSeenAt": "2026-12-03T07:09:58.875Z"
     },
     {
       "id": "6275d4c8920b",
