@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-11T06:23:12.015Z",
-  "alertCount": 267,
-  "verifiedCount": 234,
-  "sourcesChecked": 594,
+  "generatedAt": "2026-12-11T08:43:56.268Z",
+  "alertCount": 266,
+  "verifiedCount": 233,
+  "sourcesChecked": 593,
   "states": [
     "AZ",
     "CA",
@@ -41,25 +41,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "0ae76c7744d7",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Bourbon Sessions with Jeremy Buchanan of Hartfield & Co.",
-      "startsAt": "2026-12-10T18:30:00.000Z",
-      "venue": "The Ripy Mansion",
-      "address": "South Main Street",
-      "city": "Lawrenceburg",
-      "state": "KY",
-      "zip": "40342",
-      "lat": 38.0055,
-      "lng": -84.9673,
-      "priceNote": "$50",
-      "details": "Please join The Ripy House for a special holiday double event as Bourbon Sessions with Hartfield & Company! Come learn the story and history behind the brand as guests create their own premium take home Bourbon balls made with Hartfield & Company Bourbon. Candymaker Rick Showalter will help you dip his prepared fillings in chocolate. Also, enjoy discussion and a flight with Jeremy Buchanan. Light bites will be…",
-      "sourceName": "Kentucky Bourbon Trail",
-      "sourceUrl": "https://kybourbontrail.com/event/bourbon-sessions-with-jeremy-buchanan-of-hartfield-co/",
-      "firstSeenAt": "2026-11-24T16:19:51.825Z"
-    },
     {
       "id": "a889e99e02bc",
       "status": "verified",
