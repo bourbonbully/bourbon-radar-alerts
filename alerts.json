@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-11T18:11:11.860Z",
-  "alertCount": 252,
-  "verifiedCount": 218,
+  "generatedAt": "2026-12-11T20:09:27.999Z",
+  "alertCount": 251,
+  "verifiedCount": 217,
   "sourcesChecked": 607,
   "states": [
     "AZ",
@@ -4229,26 +4229,6 @@
       "sourceUrl": "https://shop.chwinery.com/products/corkcicle-whiskey-wedge",
       "publishedAt": "2026-12-04T21:37:46.604Z",
       "firstSeenAt": "2026-12-04T21:37:46.604Z"
-    },
-    {
-      "id": "3a47302cc32c",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Jack Daniel's Gentleman Jack Tennessee Whiskey – new arrival at Aman's Liquor",
-      "venue": "Aman's Liquor",
-      "city": "Delavan",
-      "state": "WI",
-      "lat": 42.6302,
-      "lng": -88.6306,
-      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $21.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Jack Daniel's Gentleman Jack Tennessee Whiskey",
-      "price": "$21.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b12dfcbfcc82aac9f5e8743/large.png",
-      "sourceName": "Aman's Liquor online shop",
-      "sourceUrl": "https://amansbeer.com/shop/product/jack-daniels-gentleman-jack-tennessee-whiskey/567031367562755050070200?option-id=c712dbb748bd3b4ca7c06cc4eb7d4ddd20d1815d85c7c2390a4ec8f1ed59cc91",
-      "publishedAt": "2026-12-04T19:54:05.675Z",
-      "firstSeenAt": "2026-12-04T19:54:05.675Z"
     },
     {
       "id": "6275d4c8920b",
