@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:08:38.138Z",
+  "generatedAt": "2026-12-11T12:35:18.288Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -178,7 +178,7 @@
       ],
       "city": "Sonoma",
       "website": "https://adoberoadwines.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/adoberoadwines",
       "instagram": "https://www.instagram.com/adoberoadwines/"
@@ -262,7 +262,7 @@
       ],
       "city": "San Diego",
       "website": "https://bineandvine.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/binevinebottleshop",
       "instagram": "https://www.instagram.com/bineandvine/"
@@ -725,7 +725,7 @@
       ],
       "city": "Carmel",
       "website": "https://morganwinery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/morganwinery",
       "instagram": "https://www.instagram.com/morganwinery/"
@@ -1080,7 +1080,7 @@
         "CO"
       ],
       "website": "https://invintionswinery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/invintionswine",
       "instagram": "https://www.instagram.com/invintionswinery/"
@@ -1195,7 +1195,7 @@
         "CO"
       ],
       "website": "https://wyattswetgoods.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/wyattswetgoods",
       "instagram": "https://www.instagram.com/wyattswetgoods/"
@@ -1208,7 +1208,7 @@
       ],
       "city": "Colchester",
       "website": "https://arkdistillery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events",
       "instagram": "https://www.instagram.com/arkdistillery/"
     },
@@ -1539,7 +1539,7 @@
       ],
       "city": "Osceola",
       "website": "https://reveltondistillery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/reveltondc",
       "instagram": "https://www.instagram.com/reveltondc/"
@@ -1598,7 +1598,7 @@
       ],
       "city": "Grayslake",
       "website": "https://thebeerbazaar.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/thebeerbazaar",
       "instagram": "https://www.instagram.com/thebeerbazaar/"
@@ -2691,7 +2691,7 @@
         "ME"
       ],
       "website": "https://bowstreetbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/bowbeverage",
       "instagram": "https://www.instagram.com/bowstreetbeverage/"
@@ -2728,7 +2728,7 @@
         "MI"
       ],
       "website": "https://blackstarfarms.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/blackstarfarms",
       "instagram": "https://www.instagram.com/blackstarfarms/"
@@ -2988,7 +2988,7 @@
       ],
       "city": "Ridgedale",
       "website": "https://topoftherock.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/bigcedarlodge",
       "instagram": "https://www.instagram.com/bigcedarlodge/"
@@ -3094,7 +3094,7 @@
       ],
       "city": "Brevard",
       "website": "https://broadstreetwines.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/broadstreetwines",
       "instagram": "https://www.instagram.com/broadstreetwines/"
@@ -3603,7 +3603,7 @@
       ],
       "city": "Saddle Brook",
       "website": "https://winecountyliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/saddlebrookwinecountry"
     },
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -4932,7 +4932,7 @@
       ],
       "city": "Syracuse",
       "website": "https://westcottsyr.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -5044,7 +5044,7 @@
       ],
       "city": "Richfield",
       "website": "https://corkscrewjohnnys.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/weddingalcoholdelivery",
       "instagram": "https://www.instagram.com/corkscrewjohnnys/"
