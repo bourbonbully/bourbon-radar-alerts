@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:50:16.210Z",
+  "generatedAt": "2026-12-12T12:16:24.606Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
