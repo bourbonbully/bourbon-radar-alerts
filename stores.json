@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:17:19.452Z",
+  "generatedAt": "2026-12-12T06:13:53.471Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -5749,7 +5749,7 @@
         "UT"
       ],
       "website": "https://abs.utah.gov/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -5759,7 +5759,7 @@
         "UT"
       ],
       "website": "https://abs.utah.gov/shop-products/allocatedandrare",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
