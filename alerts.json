@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-11T23:48:02.146Z",
-  "alertCount": 250,
-  "verifiedCount": 216,
-  "sourcesChecked": 608,
+  "generatedAt": "2026-12-12T02:36:47.688Z",
+  "alertCount": 249,
+  "verifiedCount": 215,
+  "sourcesChecked": 607,
   "states": [
     "AZ",
     "CA",
@@ -4189,26 +4189,6 @@
       "sourceUrl": "https://waterfordwine.com/products/johnnie-walker-blue-chinese-new-year-edition-2027-year-of-the-goat",
       "publishedAt": "2026-12-05T11:39:40.905Z",
       "firstSeenAt": "2026-12-05T11:39:40.905Z"
-    },
-    {
-      "id": "082e5f3f34a6",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Fireball Cinnamon Whisky 50 Ml – new arrival at Hintz Liquor & Wine",
-      "venue": "Hintz Liquor & Wine",
-      "city": "Arlington Heights",
-      "state": "IL",
-      "lat": 42.0974,
-      "lng": -87.9817,
-      "details": "New arrival – confirmed in stock on the store's website on Hintz Liquor & Wine's online shop for $10.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Fireball Cinnamon Whisky 50 Ml",
-      "price": "$10.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Hintz Liquor & Wine online shop",
-      "sourceUrl": "https://hintzliquor.com/shop/product/fireball-cinnamon-whisky-50-ml/6b1353b4248baf5351d76fc5?option-id=ef554f6e5fca3a502144506ee33cb17f73abc597ac7209e828b1e2789b50d044",
-      "publishedAt": "2026-12-05T02:17:51.776Z",
-      "firstSeenAt": "2026-12-05T02:17:51.776Z"
     },
     {
       "id": "6275d4c8920b",
