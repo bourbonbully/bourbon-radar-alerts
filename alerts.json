@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-12T15:43:50.163Z",
-  "alertCount": 273,
+  "generatedAt": "2026-12-12T17:45:42.370Z",
+  "alertCount": 270,
   "verifiedCount": 233,
-  "sourcesChecked": 608,
+  "sourcesChecked": 609,
   "states": [
     "AZ",
     "CA",
@@ -40,24 +40,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "22d82e674431",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-12T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 12 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-12/",
-      "firstSeenAt": "2026-12-12T12:16:24.606Z"
-    },
     {
       "id": "90ea6ad0e5cc",
       "status": "verified",
@@ -4704,36 +4686,6 @@
       "sourceUrl": "https://theliquorbarn.com/blogs/articles/best-single-barrel-bourbon",
       "publishedAt": "2026-12-01T14:00:02.000Z",
       "firstSeenAt": "2026-12-01T14:53:22.731Z"
-    },
-    {
-      "id": "1d481303f2f3",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Durham County ABC allocated drops (NC): new update posted",
-      "city": "Durham",
-      "state": "NC",
-      "lat": 35.9779,
-      "lng": -78.8981,
-      "details": "Drop announcements, store updates, and community news. • Introducing: DCABC DROP 500 • DCABC DROP 500: Now at Store #5",
-      "sourceName": "Durham County ABC allocated drops (NC)",
-      "sourceUrl": "https://www.durhamabc.com/news",
-      "publishedAt": "2026-11-28T17:28:34.555Z",
-      "firstSeenAt": "2026-11-28T17:28:34.555Z"
-    },
-    {
-      "id": "ffd629d6b873",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Durham County ABC annual bourbon lottery (NC): new update posted",
-      "city": "Durham",
-      "state": "NC",
-      "lat": 35.9779,
-      "lng": -78.8981,
-      "details": "The Bourbon Lottery — Durham County ABC • | openssl dgst -sha384 -binary | openssl base64 -A • curl -sL | openssl dgst -sha384 -binary | openssl base64 -A --> • The Bourbon Lottery • 2026 Annual Bourbon Lottery • A fair shot at allocated bottles. Enter once during the open window; if you’re",
-      "sourceName": "Durham County ABC annual bourbon lottery (NC)",
-      "sourceUrl": "https://durhamabc.com/lottery",
-      "publishedAt": "2026-11-28T17:28:34.555Z",
-      "firstSeenAt": "2026-11-28T17:28:34.555Z"
     },
     {
       "id": "b5691b020eee",
