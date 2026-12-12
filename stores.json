@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:16:24.606Z",
+  "generatedAt": "2026-12-12T14:08:50.512Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1820,7 +1820,7 @@
         "IL"
       ],
       "website": "https://malloysfinest.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1853,7 +1853,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1924,7 +1924,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -6282,7 +6282,7 @@
       ],
       "city": "Delavan",
       "website": "https://amansbeer.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/amansbeer",
       "instagram": "https://www.instagram.com/amansbeer/"
