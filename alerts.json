@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-12T10:02:04.474Z",
-  "alertCount": 244,
-  "verifiedCount": 210,
-  "sourcesChecked": 607,
+  "generatedAt": "2026-12-12T11:50:16.210Z",
+  "alertCount": 243,
+  "verifiedCount": 209,
+  "sourcesChecked": 608,
   "states": [
     "AZ",
     "CA",
@@ -4090,22 +4090,6 @@
       "sourceUrl": "https://fosterswineandspirits.com/shop/uncategorized/shenks-bourbon-2025-release-750ml/",
       "publishedAt": "2026-12-05T11:59:16.614Z",
       "firstSeenAt": "2026-12-05T11:59:16.614Z"
-    },
-    {
-      "id": "4886c87ee65d",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Johnnie Walker Blue Chinese New Year Edition (2027 - Year of the Goat) – new arrival at Waterford Wine and Spirits",
-      "venue": "Waterford Wine and Spirits",
-      "state": "WI",
-      "details": "New arrival – confirmed in stock on the store's website on Waterford Wine and Spirits's online shop for $214.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Johnnie Walker Blue Chinese New Year Edition (2027 - Year of the Goat)",
-      "price": "$214.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "sourceName": "Waterford Wine and Spirits online shop",
-      "sourceUrl": "https://waterfordwine.com/products/johnnie-walker-blue-chinese-new-year-edition-2027-year-of-the-goat",
-      "publishedAt": "2026-12-05T11:39:40.905Z",
-      "firstSeenAt": "2026-12-05T11:39:40.905Z"
     },
     {
       "id": "6275d4c8920b",
