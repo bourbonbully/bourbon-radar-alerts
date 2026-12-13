@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:55:34.070Z",
+  "generatedAt": "2026-12-13T12:11:37.759Z",
   "count": 1755,
   "places": [
     {
@@ -857,7 +857,7 @@
         "CA"
       ],
       "website": "https://villasanjuliette.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/villasanjuliette",
       "instagram": "https://www.instagram.com/villasanjuliette/"
@@ -2171,7 +2171,7 @@
       ],
       "city": "Mandeville",
       "website": "https://acquistapace.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/acquistapaces.supermarket"
     },
@@ -3603,7 +3603,7 @@
       ],
       "city": "Saddle Brook",
       "website": "https://winecountyliquors.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/saddlebrookwinecountry"
     },
@@ -4932,7 +4932,7 @@
       ],
       "city": "Syracuse",
       "website": "https://westcottsyr.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
