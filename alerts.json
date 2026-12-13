@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-12T23:45:20.852Z",
-  "alertCount": 270,
-  "verifiedCount": 233,
-  "sourcesChecked": 609,
+  "generatedAt": "2026-12-13T02:28:22.705Z",
+  "alertCount": 268,
+  "verifiedCount": 231,
+  "sourcesChecked": 608,
   "states": [
     "AZ",
     "CA",
@@ -41,22 +41,6 @@
   ],
   "alerts": [
     {
-      "id": "90ea6ad0e5cc",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "CHELAN: Live Music – Taste of Whisky",
-      "startsAt": "2026-12-12T13:00:00.000Z",
-      "venue": "Tsillan Cellars",
-      "city": "Chelan",
-      "state": "WA",
-      "lat": 47.8443,
-      "lng": -120.0136,
-      "details": "Join us for live music on Fridays or Saturdays throughout Fall and Winter at Tsillan Cellars. Enjoy a selection of award-winning wines and available bites. Weather depending this Fall, performances will be on the Island, then transitioning into the Tasting Room. We hope to see you!",
-      "sourceName": "Tsillan Cellars (Chelan, WA)",
-      "sourceUrl": "https://tsillancellars.com/event/chelan-live-music-taste-of-whisky-2/",
-      "firstSeenAt": "2026-12-02T13:17:57.376Z"
-    },
-    {
       "id": "840c19572226",
       "status": "verified",
       "type": "Distillery Event",
@@ -72,25 +56,6 @@
       "sourceName": "Ledgerock Distillery",
       "sourceUrl": "https://www.ledgerockdistillery.com/",
       "firstSeenAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "id": "3000ba26de61",
-      "status": "verified",
-      "type": "Raffle",
-      "title": "Grand Tasting & Lottery: Whiskey",
-      "startsAt": "2026-12-12T19:00:00.000Z",
-      "venue": "Zipps Liquors",
-      "address": "2618 E Franklin Ave",
-      "city": "Minneapolis",
-      "state": "MN",
-      "zip": "55406",
-      "lat": 44.9387,
-      "lng": -93.221,
-      "priceNote": "Free",
-      "details": "Whiskey lovers, this is your chance! 🥃🎟️ During our Grand Whiskey Tasting, we’ll be holding multiple drawings for the opportunity to purchase allocated whiskey bottles! 🎟️ HOW TO GET YOUR DRAWING TICKETS Starting Monday, November 2nd through 2:15 PM on Saturday, December 12th, customers can earn drawing tickets by purchasing: 🥃 Zipp’s Barrel Picks 🏷️ Select Red Tag Liquor Closeout Items There is NO LIMIT on…",
-      "sourceName": "Zipps Liquors (Minneapolis)",
-      "sourceUrl": "https://zippsliquors.com/event/grand-tasting-lottery-whiskey/",
-      "firstSeenAt": "2026-11-24T17:58:53.938Z"
     },
     {
       "id": "67d8a0494c8e",
