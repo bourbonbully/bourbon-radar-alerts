@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:32:00.549Z",
+  "generatedAt": "2026-12-13T06:52:37.475Z",
   "count": 1755,
   "places": [
     {
@@ -1585,7 +1585,7 @@
       ],
       "city": "Woodstock",
       "website": "https://armanettiwoodstock.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/armanetti-wines-and-spirits-woodstock-il-129274240466625",
       "instagram": "https://www.instagram.com/armanetti.woodstock/"
@@ -1737,7 +1737,7 @@
       ],
       "city": "Chicago",
       "website": "https://garfieldsbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1853,7 +1853,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1924,7 +1924,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -2977,7 +2977,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -3141,7 +3141,7 @@
         "NC"
       ],
       "website": "https://www.meckabc.com",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -5749,7 +5749,7 @@
         "UT"
       ],
       "website": "https://abs.utah.gov/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -5759,7 +5759,7 @@
         "UT"
       ],
       "website": "https://abs.utah.gov/shop-products/allocatedandrare",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
