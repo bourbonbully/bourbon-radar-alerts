@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-13T20:00:37.146Z",
-  "alertCount": 278,
-  "verifiedCount": 240,
+  "generatedAt": "2026-12-13T21:47:11.263Z",
+  "alertCount": 277,
+  "verifiedCount": 239,
   "sourcesChecked": 605,
   "states": [
     "AZ",
@@ -4759,26 +4759,6 @@
       "sourceUrl": "https://hagerstownliquors.com/%f0%9f%8e%84%f0%9f%8e%81-free-bottle-engraving-a-christmas-gift-with-a-personal-touch-%f0%9f%8e%81%f0%9f%8e%84/",
       "publishedAt": "2026-12-07T02:10:19.000Z",
       "firstSeenAt": "2026-12-07T12:10:11.756Z"
-    },
-    {
-      "id": "ca37d5419a5e",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Lagavulin Distiller's Edition Islay Single Malt Scotch Whisky – new arrival at Aman's Liquor",
-      "venue": "Aman's Liquor",
-      "city": "Delavan",
-      "state": "WI",
-      "lat": 42.6302,
-      "lng": -88.6306,
-      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $129.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Lagavulin Distiller's Edition Islay Single Malt Scotch Whisky",
-      "price": "$129.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b12d8340e27018ebec98449/large.png",
-      "sourceName": "Aman's Liquor online shop",
-      "sourceUrl": "https://amansbeer.com/shop/product/lagavulin-distillers-edition-islay-single-malt-scotch-whisky/6377d0f49fc12458cfdc361d?option-id=29c9c3b29da5da25c57ae9510bb77a60e88ff075fd6742dec52d84a9ff1a1285",
-      "publishedAt": "2026-12-06T21:32:09.606Z",
-      "firstSeenAt": "2026-12-06T21:32:09.606Z"
     },
     {
       "id": "6275d4c8920b",
