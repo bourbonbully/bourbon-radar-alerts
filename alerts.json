@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-13T15:48:08.240Z",
-  "alertCount": 279,
+  "generatedAt": "2026-12-13T17:44:54.086Z",
+  "alertCount": 278,
   "verifiedCount": 240,
-  "sourcesChecked": 605,
+  "sourcesChecked": 604,
   "states": [
     "AZ",
     "CA",
@@ -40,24 +40,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "039bad6f899c",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-13T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 13 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-13/",
-      "firstSeenAt": "2026-12-13T12:11:37.759Z"
-    },
     {
       "id": "4f02e0415956",
       "status": "verified",
