@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-14T04:32:13.222Z",
+  "generatedAt": "2026-12-14T06:49:44.410Z",
   "alertCount": 276,
   "verifiedCount": 238,
   "sourcesChecked": 603,
@@ -4489,6 +4489,26 @@
       "firstSeenAt": "2026-12-08T21:38:28.480Z"
     },
     {
+      "id": "c7f7c567bb4f",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Mgp 10 Years Old Bourbon Chapter 1 Out Of The Shadows – new arrival at A1 Liquors",
+      "venue": "A1 Liquors",
+      "city": "Effingham",
+      "state": "IL",
+      "lat": 39.1207,
+      "lng": -88.5509,
+      "details": "New arrival – confirmed in stock on the store's website on A1 Liquors's online shop for $99.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Mgp 10 Years Old Bourbon Chapter 1 Out Of The Shadows",
+      "price": "$99.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "A1 Liquors online shop",
+      "sourceUrl": "https://a1liquors.net/shop/product/mgp-10-years-old-bourbon-chapter-1-out-of-the-shadows/6a9573a110c62d2b423f1953?option-id=e3e6a9776d1d61df0fb5671adc3d4e440b633a9a4a871938c4e26b05560d1519",
+      "publishedAt": "2026-12-08T21:38:28.480Z",
+      "firstSeenAt": "2026-12-08T21:38:28.480Z"
+    },
+    {
       "id": "1ebb27e172ae",
       "status": "unconfirmed",
       "type": "Tasting",
@@ -4704,26 +4724,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8b9b5d904a21b85b4d9fff2d15d8&url=https%3a%2f%2fwww.bevnet.com%2fpr%2f2026%2f12%2f07%2fbreuckelen-distilling-releases-limitededition-7year-oated-bourbon&c=850983978541615518&mkt=en-us",
       "publishedAt": "2026-12-07T06:18:00.000Z",
       "firstSeenAt": "2026-12-09T12:45:59.124Z"
-    },
-    {
-      "id": "cd40d3c4bd07",
-      "status": "verified",
-      "type": "Barrel Pick",
-      "title": "Store pick: Jack Daniels Rye Store Pick – new arrival at A1 Liquors",
-      "venue": "A1 Liquors",
-      "city": "Effingham",
-      "state": "IL",
-      "lat": 39.1207,
-      "lng": -88.5509,
-      "details": "New arrival – confirmed in stock on the store's website on A1 Liquors's online shop for $65.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Jack Daniels Rye Store Pick",
-      "price": "$65.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/68948bfced6c255e5ecf6207/large.png",
-      "sourceName": "A1 Liquors online shop",
-      "sourceUrl": "https://a1liquors.net/shop/product/jack-daniels-rye-store-pick/647fedf5608ea127cc77cc9c?option-id=e59305f165bee3d33ec547d8caebd1e7b70c2cddccd419ecaef277d4318fffcc",
-      "publishedAt": "2026-12-07T05:54:19.124Z",
-      "firstSeenAt": "2026-12-07T05:54:19.124Z"
     },
     {
       "id": "5300a74b64a1",
