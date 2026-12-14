@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-14T06:49:44.410Z",
-  "alertCount": 276,
+  "generatedAt": "2026-12-14T10:41:55.877Z",
+  "alertCount": 275,
   "verifiedCount": 238,
-  "sourcesChecked": 603,
+  "sourcesChecked": 604,
   "states": [
     "AZ",
     "CA",
@@ -4700,18 +4700,6 @@
       "sourceUrl": "https://fosterswineandspirits.com/shop/uncategorized/bubbas-hot-honey-whiskey/",
       "publishedAt": "2026-12-07T12:10:11.756Z",
       "firstSeenAt": "2026-12-07T12:10:11.756Z"
-    },
-    {
-      "id": "c0f0b84e316a",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "IT’S PROBABLY A FACT!",
-      "state": "TX",
-      "details": "IT’S PROBABLY A FACT! A Texas distillery has created a signature whiskey in honor of Senator Ted Cruz. A traditional American whiskey, with tasting notes of wet paper and Taco Bell sauce packets, Old Fuckface is expected to be available nationwide by August 2027.",
-      "sourceName": "@scottcarpenter.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/scottcarpenter.bsky.social/post/3n434fx4mm22k",
-      "publishedAt": "2026-12-07T10:21:46.600Z",
-      "firstSeenAt": "2026-12-07T11:43:01.769Z"
     },
     {
       "id": "a6f4ea89bbc2",
