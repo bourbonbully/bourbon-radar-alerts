@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:23:46.918Z",
+  "generatedAt": "2026-12-14T12:52:17.726Z",
   "count": 1755,
   "places": [
     {
@@ -1507,7 +1507,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -1701,7 +1701,7 @@
       ],
       "city": "Palatine",
       "website": "https://d-vinewine.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/dvinewineandgifts"
     },
@@ -2171,7 +2171,7 @@
       ],
       "city": "Mandeville",
       "website": "https://acquistapace.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/acquistapaces.supermarket"
     },
@@ -4932,7 +4932,7 @@
       ],
       "city": "Syracuse",
       "website": "https://westcottsyr.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -5664,7 +5664,7 @@
       ],
       "city": "Midland",
       "website": "https://pinkies.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/pinkiesliquor",
       "instagram": "https://www.instagram.com/pinkiesliquor/"
