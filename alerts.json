@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-15T14:36:28.666Z",
-  "alertCount": 267,
+  "generatedAt": "2026-12-15T16:19:54.105Z",
+  "alertCount": 266,
   "verifiedCount": 230,
-  "sourcesChecked": 607,
+  "sourcesChecked": 606,
   "states": [
     "AZ",
     "CA",
@@ -1434,6 +1434,23 @@
       "firstSeenAt": "2026-12-12T15:43:50.163Z"
     },
     {
+      "id": "9992e35a89dc",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Pipeworks Bourbon Barrel Aged Abduction 16OZ – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $9.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Pipeworks Bourbon Barrel Aged Abduction 16OZ",
+      "price": "$9.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PipeworksBourbonBarrelAgedAbduction16OZ-lb_857a5fbf-be2f-460f-a906-1e7c83053f8f.webp?v=1792541546",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/pipeworks-bourbon-barrel-aged-abduction-16oz",
+      "publishedAt": "2026-12-12T15:43:50.163Z",
+      "firstSeenAt": "2026-12-12T15:43:50.163Z"
+    },
+    {
       "id": "b591a35c7dc1",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -2327,23 +2344,6 @@
       "sourceUrl": "https://www.bourbonguy.com/blog/2026/12/11/penelope-architects-of-golf-hole-5",
       "publishedAt": "2026-12-11T23:57:17.000Z",
       "firstSeenAt": "2026-12-12T12:16:24.606Z"
-    },
-    {
-      "id": "8dc644e7d0de",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Winglore Single Barrel #7 Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $94.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Winglore Single Barrel #7 Bourbon 750ML",
-      "price": "$94.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Winglore_Single_Barrel_7_Bourbon_750ML_-_lb_1.png?v=1792283624",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/winglore-single-barrel-7-bourbon-750ml",
-      "publishedAt": "2026-12-11T20:09:27.999Z",
-      "firstSeenAt": "2026-12-11T20:09:27.999Z"
     },
     {
       "id": "e7a36e02ef17",
@@ -4589,21 +4589,6 @@
       "sourceUrl": "https://a1liquors.net/shop/product/mgp-10-years-old-bourbon-chapter-1-out-of-the-shadows/6a9573a110c62d2b423f1953?option-id=e3e6a9776d1d61df0fb5671adc3d4e440b633a9a4a871938c4e26b05560d1519",
       "publishedAt": "2026-12-08T21:38:28.480Z",
       "firstSeenAt": "2026-12-08T21:38:28.480Z"
-    },
-    {
-      "id": "1ebb27e172ae",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "The Great Christmas Tasting Calendar 2026 rolls on today!",
-      "state": "KY",
-      "details": "The Great Christmas Tasting Calendar 2026 rolls on today! Day #8 Beer: 4.0 G.P.A—$5 btl Grapefruit Pale Ale brewed with grapefruit juice and freeze-dried peel, 4.0% ABV, 16.9oz. Whiskey: Elijah Craig 11yrs. Barrel Proof Kentucky Straight Bourbon Whiskey - C924—$15.75 pour, 64.5%.",
-      "bottleName": "Elijah Craig",
-      "price": "$5.00",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreiaijhsa5ofwiyepvsjymidc5ndp2noghkes27hcoqqj4ntxulpeqa",
-      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n467kfhfx22n",
-      "publishedAt": "2026-12-08T15:55:56.290Z",
-      "firstSeenAt": "2026-12-08T17:41:33.806Z"
     },
     {
       "id": "a6f4ea89bbc2",
