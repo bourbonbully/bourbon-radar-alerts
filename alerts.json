@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-15T04:17:53.732Z",
-  "alertCount": 270,
+  "generatedAt": "2026-12-15T06:26:30.370Z",
+  "alertCount": 271,
   "verifiedCount": 235,
   "sourcesChecked": 604,
   "states": [
@@ -516,6 +516,20 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "8ccb78b192a5",
+      "status": "unconfirmed",
+      "type": "Allocated Drop",
+      "title": "Weller – reported (IL)",
+      "state": "IL",
+      "details": "Susan Weller is one of the biggest Chicago Fire villains (who is not an arsonist.)",
+      "bottleName": "Weller",
+      "availability": "Posted on Bluesky Dec 14, 10:27 PM – not confirmed in stock",
+      "sourceName": "@davidkaib.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/davidkaib.bsky.social/post/3n4omeddwr22x",
+      "publishedAt": "2026-12-15T04:27:47.213Z",
+      "firstSeenAt": "2026-12-15T06:26:30.370Z"
     },
     {
       "id": "c0346be2ac90",
