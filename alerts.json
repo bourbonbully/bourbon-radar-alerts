@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-15T23:57:08.027Z",
-  "alertCount": 262,
+  "generatedAt": "2026-12-16T01:49:11.790Z",
+  "alertCount": 261,
   "verifiedCount": 227,
   "sourcesChecked": 607,
   "states": [
@@ -4575,22 +4575,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b213545a2d04b93ae5da8b7d52ed571&url=https%3a%2f%2fwww.bevnet.com%2fpr%2f2026%2f12%2f03%2fshortbarrel-releases-the-bees-knees-vi-double-barrel-its-oldest-ever-honeyfinished-bourbon-blend&c=6323013717897414162&mkt=en-us",
       "publishedAt": "2026-12-02T03:36:00.000Z",
       "firstSeenAt": "2026-12-04T12:14:31.998Z"
-    },
-    {
-      "id": "a998af186675",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Randall's Wines & Spirits allocated whiskey raffles (Fairview Heights, IL): new update posted",
-      "venue": "Randall's Wines & Spirits",
-      "city": "Fairview Heights",
-      "state": "IL",
-      "lat": 38.5954,
-      "lng": -90.0051,
-      "details": "December 2026 Allocated Whiskey Raffle",
-      "sourceName": "Randall's Wines & Spirits allocated whiskey raffles (Fairview Heights, IL)",
-      "sourceUrl": "https://shoprandalls.com/blog",
-      "publishedAt": "2026-12-02T00:21:36.024Z",
-      "firstSeenAt": "2026-12-02T00:21:36.024Z"
     },
     {
       "id": "b9e70053ad54",
