@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:29:39.185Z",
+  "generatedAt": "2026-12-16T11:53:26.861Z",
   "count": 1755,
   "places": [
     {
@@ -44,7 +44,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/18023061",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -2691,7 +2691,7 @@
         "ME"
       ],
       "website": "https://bowstreetbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/bowbeverage",
       "instagram": "https://www.instagram.com/bowstreetbeverage/"
@@ -3189,7 +3189,7 @@
       ],
       "city": "Pittsboro",
       "website": "https://vinowineshopnc.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/vinowineshop",
       "instagram": "https://www.instagram.com/vinowineshop/"
@@ -3225,7 +3225,7 @@
       ],
       "city": "Newmarket",
       "website": "https://deciduousbrewing.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/deciduousbeer",
       "instagram": "https://www.instagram.com/deciduousbeer/"
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
