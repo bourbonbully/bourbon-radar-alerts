@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-16T01:49:11.790Z",
+  "generatedAt": "2026-12-16T03:26:16.633Z",
   "alertCount": 261,
-  "verifiedCount": 227,
+  "verifiedCount": 226,
   "sourcesChecked": 607,
   "states": [
     "AZ",
@@ -515,6 +515,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "413a113b42d7",
+      "status": "unconfirmed",
+      "type": "Allocated Drop",
+      "title": "Weller 12 – reported (KY)",
+      "state": "KY",
+      "details": "The Greatest World Whisky Advent Calendar Volume II: W.L. Weller 12 Year Old 45% vol. Kentucky Straight Bourbon Whiskey Ooh this one is nice. Hints of vanilla and caramel. Lovely finish. Would be a fantastic sipper but I could see it in a cocktail. 9 of 10",
+      "bottleName": "Weller 12",
+      "availability": "Posted on Bluesky Dec 15, 9:24 PM – not confirmed in stock",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrvaiyyxezejnjtt5hlkfatf/bafkreicafm47ps3ak4vmmr4wl6bteakby2heh3nrlkl2zqhgqpvtr4laqe",
+      "sourceName": "@fierian.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/fierian.bsky.social/post/3n4qzc45m322d",
+      "publishedAt": "2026-12-16T03:24:30.670Z",
+      "firstSeenAt": "2026-12-16T03:26:16.633Z"
     },
     {
       "id": "0ca6d6f297cf",
@@ -4487,26 +4502,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b213546fe1942b18997de8cd1795c05&url=https%3a%2f%2fwww.bevnet.com%2fpr%2f2026%2f12%2f09%2flouisiana-senator-bourbon-honors-louisianas-first-woman-us-senator&c=10390126451527085927&mkt=en-us",
       "publishedAt": "2026-12-09T07:30:00.000Z",
       "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
-    {
-      "id": "7420cf997e64",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Two Stacks Single Malt Double Barrel Irish Whiskey – new arrival at Aman's Liquor",
-      "venue": "Aman's Liquor",
-      "city": "Delavan",
-      "state": "WI",
-      "lat": 42.6302,
-      "lng": -88.6306,
-      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $38.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Two Stacks Single Malt Double Barrel Irish Whiskey",
-      "price": "$38.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/666b1a2c12dd102947f9efcc/large.png",
-      "sourceName": "Aman's Liquor online shop",
-      "sourceUrl": "https://amansbeer.com/shop/product/two-stacks-single-malt-double-barrel-irish-whiskey/64639e0af35228653cc80f32?option-id=aab68edbf259c14026197f81ebae07e6104cef9858885c4e77376c4867eb6b53",
-      "publishedAt": "2026-12-09T02:07:40.643Z",
-      "firstSeenAt": "2026-12-09T02:07:40.643Z"
     },
     {
       "id": "a6f4ea89bbc2",
