@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-16T15:27:32.068Z",
-  "alertCount": 284,
+  "generatedAt": "2026-12-16T17:20:28.082Z",
+  "alertCount": 283,
   "verifiedCount": 242,
   "sourcesChecked": 601,
   "states": [
@@ -516,6 +516,23 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "5f004b4b9b44",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Ten Runner Small Batch Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $47.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Ten Runner Small Batch Bourbon 750ML",
+      "price": "$47.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/TenRunnerSmallBatchBourbon750ML.webp?v=1794584070",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/ten-runner-small-batch-bourbon-750ml",
+      "publishedAt": "2026-12-16T17:20:28.082Z",
+      "firstSeenAt": "2026-12-16T17:20:28.082Z"
     },
     {
       "id": "be44b2bde4dc",
@@ -2065,23 +2082,6 @@
       "availability": "Back in stock – confirmed in stock on the store's website",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/goose-island-bourbon-county-brand-proprietors-upside-down-cake-16-9oz",
-      "publishedAt": "2026-12-12T15:43:50.163Z",
-      "firstSeenAt": "2026-12-12T15:43:50.163Z"
-    },
-    {
-      "id": "9992e35a89dc",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Pipeworks Bourbon Barrel Aged Abduction 16OZ – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $9.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Pipeworks Bourbon Barrel Aged Abduction 16OZ",
-      "price": "$9.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PipeworksBourbonBarrelAgedAbduction16OZ-lb_857a5fbf-be2f-460f-a906-1e7c83053f8f.webp?v=1792541546",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/pipeworks-bourbon-barrel-aged-abduction-16oz",
       "publishedAt": "2026-12-12T15:43:50.163Z",
       "firstSeenAt": "2026-12-12T15:43:50.163Z"
     },
@@ -4519,21 +4519,6 @@
       "sourceUrl": "https://theliquorbarn.com/products/george-remus-repeal-reserve-bourbon-series-x-750ml",
       "publishedAt": "2026-12-09T21:51:13.660Z",
       "firstSeenAt": "2026-12-09T21:51:13.660Z"
-    },
-    {
-      "id": "83006efb9c10",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "The Great Christmas Tasting Calendar 2026 keeps on keepin on!",
-      "state": "CO",
-      "details": "The Great Christmas Tasting Calendar 2026 keeps on keepin on! Day #9 Beer: Ghoul Fuel 2020—$6.50 btl Harvest Ale brewed with fresh Colorado heirloom pumpkins, roasted pumpkin seeds, and spices, 6.5% ABV, 16.9oz. Whiskey: Knob Creek 21yrs. Kentucky Straight Bourbon Whiskey, 2025—$26 pour, 50%.",
-      "bottleName": "Knob Creek",
-      "price": "$6.50",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreidh3lv4p5dgzqkmc3le4x6zs2uuyjy63lwv2sdux5llzq6q5mbxci",
-      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n4aqpeitjk26",
-      "publishedAt": "2026-12-09T16:08:16.145Z",
-      "firstSeenAt": "2026-12-09T16:23:46.852Z"
     },
     {
       "id": "b50597bbd76b",
