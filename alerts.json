@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-16T13:40:17.664Z",
-  "alertCount": 285,
-  "verifiedCount": 243,
-  "sourcesChecked": 600,
+  "generatedAt": "2026-12-16T15:27:32.068Z",
+  "alertCount": 284,
+  "verifiedCount": 242,
+  "sourcesChecked": 601,
   "states": [
     "AZ",
     "CA",
@@ -1252,23 +1252,6 @@
       "sourceUrl": "https://garfieldsbeverage.com/shop/product/judson-and-moore-red-corn-bourbon-whiske/660f2996e471414214da46d7?option-id=42c5cdc4ac5db7dfa0094eceb7d200e77a8b5e6ea18aaa3735e68298dda403bc",
       "publishedAt": "2026-12-15T20:03:23.019Z",
       "firstSeenAt": "2026-12-15T20:03:23.019Z"
-    },
-    {
-      "id": "a662831f622a",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Signatory Benriach 11 Year Old 2015 (cask 103) - Cask Strength Collection – new arrival at Waterford Wine and Spirits",
-      "venue": "Waterford Wine and Spirits",
-      "state": "WI",
-      "details": "New arrival – confirmed in stock on the store's website on Waterford Wine and Spirits's online shop for $134.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Signatory Benriach 11 Year Old 2015 (cask 103) - Cask Strength Collection",
-      "price": "$134.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/2805/7022/files/dailuaine-16-year-old-2008-cask-6-cask-strength-collection-signatory-whisky.webp?v=1752515498",
-      "sourceName": "Waterford Wine and Spirits online shop",
-      "sourceUrl": "https://waterfordwine.com/products/signatory-benriach-11-year-old-2015-cask-103-cask-strength-collection",
-      "publishedAt": "2026-12-15T18:05:24.715Z",
-      "firstSeenAt": "2026-12-15T18:05:24.715Z"
     },
     {
       "id": "c9be2fb4f4b3",
