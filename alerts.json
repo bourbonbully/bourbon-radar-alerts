@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-17T15:26:33.177Z",
-  "alertCount": 277,
+  "generatedAt": "2026-12-17T17:20:07.245Z",
+  "alertCount": 276,
   "verifiedCount": 236,
-  "sourcesChecked": 594,
+  "sourcesChecked": 593,
   "states": [
     "AZ",
     "CA",
@@ -39,24 +39,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "631aced0507c",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-17T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 9 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-17/",
-      "firstSeenAt": "2026-12-17T11:46:57.423Z"
-    },
     {
       "id": "97b8b139100c",
       "status": "verified",
@@ -516,6 +498,18 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "deb3ff5f7deb",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Idaho State Liquor rare product lottery: new update posted",
+      "state": "ID",
+      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • Pappy Van Winkle & Buffalo Trace Antique Collection Lottery • Barrel Releases • Lottery Terms and Conditions • 2025 Lottery Recap",
+      "sourceName": "Idaho State Liquor rare product lottery",
+      "sourceUrl": "https://idaholiquor.com/special-releases",
+      "publishedAt": "2026-12-17T17:20:07.245Z",
+      "firstSeenAt": "2026-12-13T10:10:00.409Z"
     },
     {
       "id": "7b968d2483a1",
@@ -2568,18 +2562,6 @@
       "sourceUrl": "https://bottlesfinewine.com/products/hogsworth-bourbon",
       "publishedAt": "2026-12-13T12:11:37.759Z",
       "firstSeenAt": "2026-12-13T12:11:37.759Z"
-    },
-    {
-      "id": "deb3ff5f7deb",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Idaho State Liquor rare product lottery: new update posted",
-      "state": "ID",
-      "details": "Special Releases | Rare & Limited Liquor Idaho | ISLD • Special Releases • Pappy Van Winkle & Buffalo Trace Antique Collection Lottery • Barrel Releases • Lottery Terms and Conditions • 2025 Lottery Recap",
-      "sourceName": "Idaho State Liquor rare product lottery",
-      "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-12-13T10:10:00.409Z",
-      "firstSeenAt": "2026-12-13T10:10:00.409Z"
     },
     {
       "id": "8ab0463aff1b",
