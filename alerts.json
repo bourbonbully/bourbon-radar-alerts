@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-17T19:28:06.476Z",
+  "generatedAt": "2026-12-17T21:21:32.479Z",
   "alertCount": 279,
   "verifiedCount": 239,
   "sourcesChecked": 595,
@@ -1136,6 +1136,23 @@
       "sourceUrl": "https://garfieldsbeverage.com/shop/product/rare-character-11-year-single-barrel-bourbon-750ml/6b21b70a945c1eac4aa9e8a2?option-id=5eb98d89b5436026f40fa1c48d5ae01b950b814e05846d121ee5daaba14cf683",
       "publishedAt": "2026-12-16T19:25:02.203Z",
       "firstSeenAt": "2026-12-16T19:25:02.203Z"
+    },
+    {
+      "id": "5f004b4b9b44",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Ten Runner Small Batch Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $47.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Ten Runner Small Batch Bourbon 750ML",
+      "price": "$47.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/TenRunnerSmallBatchBourbon750ML.webp?v=1794584070",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/ten-runner-small-batch-bourbon-750ml",
+      "publishedAt": "2026-12-16T17:20:28.082Z",
+      "firstSeenAt": "2026-12-16T17:20:28.082Z"
     },
     {
       "id": "be44b2bde4dc",
@@ -4172,23 +4189,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23cbcc61f5407cb86194e38c63e1ef&url=https%3a%2f%2fwww.daytondailynews.com%2flocal%2fohio-liquor-bottle-lottery-ends-monday-includes-exceptionally-rare-pappy-van-winkle-bourbon%2farticle_a25c30e4-c4cc-5b27-be9f-82b936353625.html&c=7700270558631310958&mkt=en-us",
       "publishedAt": "2026-12-10T20:26:00.000Z",
       "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
-    {
-      "id": "1acf0774d773",
-      "status": "verified",
-      "type": "Barrel Pick",
-      "title": "Store pick: Penelope Estate Collection Private Select 10 Year Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Penelope Estate Collection Private Select 10 Year Bourbon 750ML",
-      "price": "$89.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PenelopeEstateCollectionPrivateSelect10YearBourbon750ML.webp?v=1758470360",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/penelope-estate-collection-private-select-10-year-bourbon-750ml",
-      "publishedAt": "2026-12-10T20:13:41.130Z",
-      "firstSeenAt": "2026-12-10T20:13:41.130Z"
     },
     {
       "id": "839b2c4ff37a",
