@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-17T01:40:19.745Z",
-  "alertCount": 286,
-  "verifiedCount": 245,
+  "generatedAt": "2026-12-17T03:24:18.365Z",
+  "alertCount": 285,
+  "verifiedCount": 244,
   "sourcesChecked": 602,
   "states": [
     "AZ",
@@ -555,23 +555,6 @@
       "firstSeenAt": "2026-12-17T01:40:19.745Z"
     },
     {
-      "id": "5d41fc3e757a",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Allocated: Weller Special Reserve 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $49.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Weller Special Reserve 750ML",
-      "price": "$49.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/WellerSpecialReserve750ML.webp?v=1775591677",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/weller-special-reserve-750ml-1",
-      "publishedAt": "2026-12-16T23:14:57.270Z",
-      "firstSeenAt": "2026-12-16T23:14:57.270Z"
-    },
-    {
       "id": "b1b1eb51d7f5",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -622,6 +605,23 @@
       "sourceUrl": "https://garfieldsbeverage.com/shop/product/rare-character-11-year-single-barrel-bourbon-750ml/6b21b70a945c1eac4aa9e8a2?option-id=5eb98d89b5436026f40fa1c48d5ae01b950b814e05846d121ee5daaba14cf683",
       "publishedAt": "2026-12-16T19:25:02.203Z",
       "firstSeenAt": "2026-12-16T19:25:02.203Z"
+    },
+    {
+      "id": "5f004b4b9b44",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Ten Runner Small Batch Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $47.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Ten Runner Small Batch Bourbon 750ML",
+      "price": "$47.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/TenRunnerSmallBatchBourbon750ML.webp?v=1794584070",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/ten-runner-small-batch-bourbon-750ml",
+      "publishedAt": "2026-12-16T17:20:28.082Z",
+      "firstSeenAt": "2026-12-16T17:20:28.082Z"
     },
     {
       "id": "be44b2bde4dc",
@@ -4538,26 +4538,6 @@
       "sourceUrl": "https://toastwineonmain.com/products/highland-park-single-malt-12-year-scotch-whisky",
       "publishedAt": "2026-12-10T12:42:33.033Z",
       "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
-    {
-      "id": "fdcd5ac9af74",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Rittenhouse Rye Whiskey – new arrival at Armanetti",
-      "venue": "Armanetti",
-      "city": "Woodstock",
-      "state": "IL",
-      "lat": 42.3095,
-      "lng": -88.4353,
-      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $25.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Rittenhouse Rye Whiskey",
-      "price": "$25.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6ae3c9336e10a4604907ee76/large.png",
-      "sourceName": "Armanetti online shop",
-      "sourceUrl": "https://armanettiwoodstock.com/shop/product/rittenhouse-rye-whiskey/5521cef565613100031e0200?option-id=4bb79503b7b85da9db9d22757b8caf44da21dbb1a8a382f112b13693bbc2ef4c",
-      "publishedAt": "2026-12-10T02:38:10.929Z",
-      "firstSeenAt": "2026-12-10T02:38:10.929Z"
     },
     {
       "id": "5c3dbf771ef6",
