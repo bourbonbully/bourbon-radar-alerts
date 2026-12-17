@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-17T07:44:45.481Z",
-  "alertCount": 284,
-  "verifiedCount": 243,
+  "generatedAt": "2026-12-17T09:30:35.010Z",
+  "alertCount": 283,
+  "verifiedCount": 242,
   "sourcesChecked": 602,
   "states": [
     "AZ",
@@ -39,24 +39,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "3da5f4b7e3be",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "The Nashville Distillery Tasting — Youngsville Crossing",
-      "startsAt": "2026-12-16T21:00:00.000Z",
-      "venue": "Youngsville ABC Store",
-      "address": "1170 US 1, Suite 150",
-      "city": "Youngsville",
-      "state": "NC",
-      "zip": "27596",
-      "lat": 35.9997,
-      "lng": -78.435,
-      "details": "In-store tasting at Youngsville Crossing.",
-      "sourceName": "ABC (NC)",
-      "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-1f372dcf8b56049a57075255/",
-      "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
     {
       "id": "97b8b139100c",
       "status": "verified",
