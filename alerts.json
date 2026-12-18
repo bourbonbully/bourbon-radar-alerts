@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-18T03:27:12.547Z",
-  "alertCount": 277,
+  "generatedAt": "2026-12-18T05:26:03.928Z",
+  "alertCount": 276,
   "verifiedCount": 237,
   "sourcesChecked": 595,
   "states": [
@@ -2078,20 +2078,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23cbd578204fea8403a33efe2d328e&url=https%3a%2f%2fthepopinsider.com%2fmakers-mark-new-york-knicks-launch%2f&c=9670027256486131204&mkt=en-us",
       "publishedAt": "2026-12-15T07:39:00.000Z",
       "firstSeenAt": "2026-12-17T11:46:57.423Z"
-    },
-    {
-      "id": "8ccb78b192a5",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller – reported (IL)",
-      "state": "IL",
-      "details": "Susan Weller is one of the biggest Chicago Fire villains (who is not an arsonist.)",
-      "bottleName": "Weller",
-      "availability": "Posted on Bluesky Dec 14, 10:27 PM – not confirmed in stock",
-      "sourceName": "@davidkaib.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/davidkaib.bsky.social/post/3n4omeddwr22x",
-      "publishedAt": "2026-12-15T04:27:47.213Z",
-      "firstSeenAt": "2026-12-15T06:26:30.370Z"
     },
     {
       "id": "4a719c24e7b8",
