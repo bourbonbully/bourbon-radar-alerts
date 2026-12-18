@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-18T15:25:06.655Z",
-  "alertCount": 283,
+  "generatedAt": "2026-12-18T17:19:59.380Z",
+  "alertCount": 282,
   "verifiedCount": 247,
   "sourcesChecked": 606,
   "states": [
@@ -38,24 +38,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "b2b2419d04f9",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-18T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 8 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-18/",
-      "firstSeenAt": "2026-12-18T11:48:33.069Z"
-    },
     {
       "id": "603d7aa2fd55",
       "status": "verified",
@@ -587,6 +569,40 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "46213424bf79",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Headframe Copper Kings Collection Bourbon 750ML – new arrival at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $49.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Headframe Copper Kings Collection Bourbon 750ML",
+      "price": "$49.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/HeadframeCopperKingsCollectionBourbon750ML.webp?v=1797607708",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/headframe-copper-kings-collection-bourbon-750ml",
+      "publishedAt": "2026-12-18T17:19:59.380Z",
+      "firstSeenAt": "2026-12-18T17:19:59.380Z"
+    },
+    {
+      "id": "ea8284dbb02e",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Old Carter Small Batch Rye 750ML – new arrival at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "New arrival – confirmed in stock on the store's website on Liquor Barn's online shop for $239.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Old Carter Small Batch Rye 750ML",
+      "price": "$239.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/OldCarterSmallBatchRye750ML.webp?v=1797607509",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/old-carter-small-batch-rye-750ml",
+      "publishedAt": "2026-12-18T17:19:59.380Z",
+      "firstSeenAt": "2026-12-18T17:19:59.380Z"
     },
     {
       "id": "9aa920de2c50",
@@ -1220,23 +1236,6 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/WellerSpecialReserve750ML.webp?v=1775591677",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/weller-special-reserve-750ml-1",
-      "publishedAt": "2026-12-17T19:28:06.476Z",
-      "firstSeenAt": "2026-12-17T19:28:06.476Z"
-    },
-    {
-      "id": "f68e9425829d",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Buffalo Trace Starter Set – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $149.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Buffalo Trace Starter Set",
-      "price": "$149.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/buffalo-trace-starter-set-3-bundle.jpg?v=1792430192",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/buffalo-trace-starter-set",
       "publishedAt": "2026-12-17T19:28:06.476Z",
       "firstSeenAt": "2026-12-17T19:28:06.476Z"
     },
@@ -1925,23 +1924,6 @@
       "sourceUrl": "https://garfieldsbeverage.com/shop/product/rare-character-11-year-single-barrel-bourbon-750ml/6b21b70a945c1eac4aa9e8a2?option-id=5eb98d89b5436026f40fa1c48d5ae01b950b814e05846d121ee5daaba14cf683",
       "publishedAt": "2026-12-16T19:25:02.203Z",
       "firstSeenAt": "2026-12-16T19:25:02.203Z"
-    },
-    {
-      "id": "5f004b4b9b44",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Ten Runner Small Batch Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $47.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Ten Runner Small Batch Bourbon 750ML",
-      "price": "$47.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/TenRunnerSmallBatchBourbon750ML.webp?v=1794584070",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/ten-runner-small-batch-bourbon-750ml",
-      "publishedAt": "2026-12-16T17:20:28.082Z",
-      "firstSeenAt": "2026-12-16T17:20:28.082Z"
     },
     {
       "id": "be44b2bde4dc",
