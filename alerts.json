@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-18T07:47:41.912Z",
-  "alertCount": 276,
-  "verifiedCount": 237,
+  "generatedAt": "2026-12-18T09:29:06.289Z",
+  "alertCount": 275,
+  "verifiedCount": 236,
   "sourcesChecked": 595,
   "states": [
     "AZ",
@@ -39,24 +39,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "97b8b139100c",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "The Nashville Distillery Tasting — Tarboro Road",
-      "startsAt": "2026-12-17T21:00:00.000Z",
-      "venue": "Youngsville ABC Store – Tarboro Road",
-      "address": "101 Tarboro Road",
-      "city": "Youngsville",
-      "state": "NC",
-      "zip": "27596",
-      "lat": 35.9997,
-      "lng": -78.435,
-      "details": "In-store tasting at Tarboro Road.",
-      "sourceName": "ABC (NC)",
-      "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-aa7a323cec1a679cdfeffe60/",
-      "firstSeenAt": "2026-12-10T12:42:33.033Z"
-    },
     {
       "id": "ea5271a1d729",
       "status": "verified",
