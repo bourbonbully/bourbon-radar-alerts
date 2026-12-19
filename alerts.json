@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-19T03:22:10.427Z",
-  "alertCount": 283,
-  "verifiedCount": 247,
+  "generatedAt": "2026-12-19T05:17:48.422Z",
+  "alertCount": 281,
+  "verifiedCount": 246,
   "sourcesChecked": 606,
   "states": [
     "AZ",
@@ -38,22 +38,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "603d7aa2fd55",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event",
-      "startsAt": "2026-12-18T16:00:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Repeats: 2 upcoming dates. Showing the next one. Join us in Knoxville, TN at Admiral Wine & Spirits from 4-7pm to sample Company Distilling whiskey. Admiral Wine & Spirits 2081 Willow Loop Way Knoxville, TN 37922",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-37/",
-      "firstSeenAt": "2026-12-05T11:59:16.614Z"
-    },
     {
       "id": "530543eea4ac",
       "status": "verified",
@@ -2586,21 +2570,6 @@
       "sourceUrl": "https://bottlesfinewine.com/products/henry-mckenna-10yr-750ml",
       "publishedAt": "2026-12-16T11:53:26.861Z",
       "firstSeenAt": "2026-12-16T11:53:26.861Z"
-    },
-    {
-      "id": "413a113b42d7",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller 12 – reported (KY)",
-      "state": "KY",
-      "details": "The Greatest World Whisky Advent Calendar Volume II: W.L. Weller 12 Year Old 45% vol. Kentucky Straight Bourbon Whiskey Ooh this one is nice. Hints of vanilla and caramel. Lovely finish. Would be a fantastic sipper but I could see it in a cocktail. 9 of 10",
-      "bottleName": "Weller 12",
-      "availability": "Posted on Bluesky Dec 15, 9:24 PM – not confirmed in stock",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrvaiyyxezejnjtt5hlkfatf/bafkreicafm47ps3ak4vmmr4wl6bteakby2heh3nrlkl2zqhgqpvtr4laqe",
-      "sourceName": "@fierian.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/fierian.bsky.social/post/3n4qzc45m322d",
-      "publishedAt": "2026-12-16T03:24:30.670Z",
-      "firstSeenAt": "2026-12-16T03:26:16.633Z"
     },
     {
       "id": "0ca6d6f297cf",
