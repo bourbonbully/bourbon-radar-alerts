@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:26:16.176Z",
+  "generatedAt": "2026-12-19T15:14:25.522Z",
   "count": 1755,
   "places": [
     {
@@ -1517,7 +1517,7 @@
         "IA"
       ],
       "website": "https://shop.iowaabd.com/special-pick-ha-lottery",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1830,7 +1830,7 @@
         "IL"
       ],
       "website": "https://polonialiquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/polonialiquors/"
     },
@@ -1853,7 +1853,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1924,7 +1924,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -6396,7 +6396,7 @@
       ],
       "city": "Wauwatosa",
       "website": "https://liquorguys.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/tosaspirits",
       "instagram": "https://www.instagram.com/liquorguys/"
