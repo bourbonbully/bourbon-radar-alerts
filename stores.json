@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:14:25.522Z",
+  "generatedAt": "2026-12-19T17:14:15.874Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1517,7 +1517,7 @@
         "IA"
       ],
       "website": "https://shop.iowaabd.com/special-pick-ha-lottery",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
