@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-19T01:41:09.143Z",
-  "alertCount": 282,
+  "generatedAt": "2026-12-19T03:22:10.427Z",
+  "alertCount": 283,
   "verifiedCount": 247,
   "sourcesChecked": 606,
   "states": [
@@ -419,6 +419,20 @@
       "sourceName": "Cedar Ridge Distillery (Swisher, IA)",
       "sourceUrl": "https://cedarridgedistillery.com/event/new-years-eve-pairing-dinner/",
       "firstSeenAt": "2026-12-16T11:53:26.861Z"
+    },
+    {
+      "id": "db86cf1ee03a",
+      "status": "unconfirmed",
+      "type": "Festival",
+      "title": "Tennessee Fly Fishing & Whiskey Festival: Lebanon, Jan.",
+      "startsAt": "2027-01-15T18:00:00.000Z",
+      "state": "TN",
+      "details": "Tennessee Fly Fishing & Whiskey Festival: Lebanon, Jan. 15-16 https://www.flakefood.com/935578/tennessee-fly-fishing-whiskey-festival-lebanon-jan-15-16/ Fly rods, whiskey glasses and a whole lot of conservation talk are converging on Lebanon, Tennessee this January, as the Tennessee Fly Fishing ...",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:o7k4nmf5w5gczdvtbpbvhas4/bafkreidam3kz7hfzlgulraztxyzpbnemnkh3qb4fpocqo6wops5ynmcldu",
+      "sourceName": "@flakefood.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/flakefood.bsky.social/post/3n4yi7h3tsu2v",
+      "publishedAt": "2026-12-19T02:40:03+00:00",
+      "firstSeenAt": "2026-12-19T03:22:10.427Z"
     },
     {
       "id": "38f5c4ceee0e",
