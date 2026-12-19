@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-19T07:33:57.283Z",
-  "alertCount": 282,
-  "verifiedCount": 247,
+  "generatedAt": "2026-12-19T09:19:01.542Z",
+  "alertCount": 281,
+  "verifiedCount": 246,
   "sourcesChecked": 606,
   "states": [
     "AZ",
@@ -38,22 +38,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "530543eea4ac",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting at The Well Feat. Gunnar’s Bourbon",
-      "startsAt": "2026-12-18T21:00:00.000Z",
-      "venue": "Gomer's of Kansas Fine Wine and Spirits",
-      "city": "Lenexa",
-      "state": "KS",
-      "lat": 38.9653,
-      "lng": -94.8039,
-      "details": "Join us in store at The Well for free samples of Gunnar’s Bourbon. -No sign up required. Drop in any time during the event window. Open to all 21 years and older.",
-      "sourceName": "Gomer's of Kansas Fine Wine and Spirits (Lenexa, KS)",
-      "sourceUrl": "https://gomersofkansas.com/event/tasting-at-the-well-feat-gunnars-bourbon-9/",
-      "firstSeenAt": "2026-12-01T13:17:20.883Z"
-    },
     {
       "id": "ac83bbcd8f65",
       "status": "verified",
