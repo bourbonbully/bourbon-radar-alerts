@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:40:13.237Z",
+  "generatedAt": "2026-12-19T13:26:16.176Z",
   "count": 1755,
   "places": [
     {
@@ -1830,7 +1830,7 @@
         "IL"
       ],
       "website": "https://polonialiquors.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/polonialiquors/"
     },
@@ -1853,7 +1853,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1924,7 +1924,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -6396,7 +6396,7 @@
       ],
       "city": "Wauwatosa",
       "website": "https://liquorguys.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/tosaspirits",
       "instagram": "https://www.instagram.com/liquorguys/"
