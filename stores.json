@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:13:27.089Z",
+  "generatedAt": "2026-12-19T11:40:13.237Z",
   "count": 1755,
   "places": [
     {
@@ -2801,7 +2801,7 @@
       ],
       "city": "Dundee",
       "website": "https://stjulian.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/stjulianwinery",
       "instagram": "https://www.instagram.com/stjulianwinery/"
@@ -4932,7 +4932,7 @@
       ],
       "city": "Syracuse",
       "website": "https://westcottsyr.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -5902,7 +5902,7 @@
       ],
       "city": "Winooski",
       "website": "https://beveragewarehousevt.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/beveragewarehousevt",
       "instagram": "https://www.instagram.com/beveragewarehousevt/"
