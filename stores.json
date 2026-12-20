@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:28:44.365Z",
+  "generatedAt": "2026-12-20T23:22:07.354Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1830,7 +1830,7 @@
         "IL"
       ],
       "website": "https://polonialiquors.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/polonialiquors/"
     },
@@ -1853,7 +1853,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1924,7 +1924,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -6282,7 +6282,7 @@
       ],
       "city": "Delavan",
       "website": "https://amansbeer.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/amansbeer",
       "instagram": "https://www.instagram.com/amansbeer/"
