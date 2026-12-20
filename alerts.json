@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-20T15:23:36.146Z",
-  "alertCount": 232,
+  "generatedAt": "2026-12-20T17:36:30.497Z",
+  "alertCount": 231,
   "verifiedCount": 196,
-  "sourcesChecked": 575,
+  "sourcesChecked": 574,
   "states": [
     "AZ",
     "CA",
@@ -36,24 +36,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "695855885d13",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-20T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 6 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-20/",
-      "firstSeenAt": "2026-12-20T11:40:05.211Z"
-    },
     {
       "id": "6f76a29b82af",
       "status": "verified",
@@ -2439,6 +2421,20 @@
       "firstSeenAt": "2026-12-16T19:25:02.203Z"
     },
     {
+      "id": "21f06f2a6b1f",
+      "status": "unconfirmed",
+      "type": "Tasting",
+      "title": "The Great Christmas Tasting Calendar 2026 continues on!",
+      "state": "KY",
+      "details": "The Great Christmas Tasting Calendar 2026 continues on! Day #16 Beer: Kentucky Turkey Hounds 2025—$12.50 Barleywine matured in used American oak 20 year old Wild Turkey Barrels for one year. 10.8%, 16.9oz. Whiskey: Gold Spot 135th Anniversary Single Pot Still Irish Whiskey, 2022—$21 pour, 51.4%.",
+      "price": "$12.50",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreig465epenia53kqel5xvo2e434oojt5dftahpva52wvdsv5azqs5i",
+      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n4sbkrujx22m",
+      "publishedAt": "2026-12-16T15:25:11.549Z",
+      "firstSeenAt": "2026-12-13T15:48:08.240Z"
+    },
+    {
       "id": "be44b2bde4dc",
       "status": "verified",
       "type": "Barrel Pick",
@@ -3527,21 +3523,6 @@
       "sourceUrl": "https://freerangebrooklyn.com/product/kings-county-barrel-strength-bourbon-batch-21-2026/",
       "publishedAt": "2026-12-14T12:52:17.726Z",
       "firstSeenAt": "2026-12-14T12:52:17.726Z"
-    },
-    {
-      "id": "21f06f2a6b1f",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "The Great Christmas Tasting Calendar 2026 continues on!",
-      "state": "KY",
-      "details": "The Great Christmas Tasting Calendar 2026 continues on! Day #13 Beer: 55th Anniversary Ale Pineapple 3 Way (2026 GABF GOLD MEDAL)- $10 btl. 6.6% ABV, 16.9oz. Whisky: Maker’s Mark Kentucky Straight Bourbon Whisky Cellar Aged, 2025—$26 pour, 56.45%.",
-      "bottleName": "Maker's Mark",
-      "price": "$10.00",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreiafvd7porp4dxh3afcnrf2fvo65o4ykztdczy2fl3qajvzasmojkq",
-      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n4kq5aiozs27",
-      "publishedAt": "2026-12-13T15:24:45.353Z",
-      "firstSeenAt": "2026-12-13T15:48:08.240Z"
     },
     {
       "id": "d408812482d3",
