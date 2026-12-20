@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-20T01:33:15.641Z",
-  "alertCount": 273,
-  "verifiedCount": 237,
+  "generatedAt": "2026-12-20T03:21:11.414Z",
+  "alertCount": 274,
+  "verifiedCount": 238,
   "sourcesChecked": 605,
   "states": [
     "AZ",
@@ -498,6 +498,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "5f38b1f4cda9",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Penelope Wheated Bourbon – new arrival at Hintz Liquor & Wine",
+      "venue": "Hintz Liquor & Wine",
+      "city": "Arlington Heights",
+      "state": "IL",
+      "lat": 42.0974,
+      "lng": -87.9817,
+      "details": "New arrival – confirmed in stock on the store's website on Hintz Liquor & Wine's online shop for $39.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Penelope Wheated Bourbon",
+      "price": "$39.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/68953f95e2dd0228f2ebc97c/large.png",
+      "sourceName": "Hintz Liquor & Wine online shop",
+      "sourceUrl": "https://hintzliquor.com/shop/product/penelope-wheated-bourbon/6759b20f4ca5b709b51f5fda?option-id=ef143d4df982117aa80bfda2ebf20598c90dc53251fd8bf870fd69aa92b7ee61",
+      "publishedAt": "2026-12-20T03:21:11.414Z",
+      "firstSeenAt": "2026-12-20T03:21:11.414Z"
     },
     {
       "id": "5ae1e28cf1e0",
