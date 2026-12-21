@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-21T05:43:29.846Z",
-  "alertCount": 232,
-  "verifiedCount": 197,
-  "sourcesChecked": 573,
+  "generatedAt": "2026-12-21T08:06:32.036Z",
+  "alertCount": 231,
+  "verifiedCount": 196,
+  "sourcesChecked": 575,
   "states": [
     "AZ",
     "CA",
@@ -36,24 +36,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "6f76a29b82af",
-      "status": "verified",
-      "type": "Festival",
-      "title": "Sun Prairie WhiskeyFest + EZ Liquor end-of-year allocation raffle",
-      "startsAt": "2026-12-20T18:00:00.000Z",
-      "venue": "Prairie Pines Golf Club",
-      "address": "3039 Happy Valley Road",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zip": "53590",
-      "lat": 43.1999,
-      "lng": -89.2071,
-      "details": "Sun Dec 20, 12–4 PM (VIP 1–4 PM). Bourbon and whiskey tastings, small bites, bottle and silent auctions, and an end-of-year allocation raffle from EZ Liquor of Sun Prairie. Benefits Sunshine Place and the Boys & Girls Club of Dane County. Tickets on Eventbrite (listed as almost full).",
-      "sourceName": "ImPourTant Decisions (Eventbrite)",
-      "sourceUrl": "https://www.eventbrite.com/e/sun-prairie-whiskeyfest-tickets-2003320930832",
-      "firstSeenAt": "2026-11-24T12:00:00.000Z"
-    },
     {
       "id": "334aa38b2a80",
       "status": "verified",
