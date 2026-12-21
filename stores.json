@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:38:17.155Z",
+  "generatedAt": "2026-12-21T05:43:29.846Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1585,7 +1585,7 @@
       ],
       "city": "Woodstock",
       "website": "https://armanettiwoodstock.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/armanetti-wines-and-spirits-woodstock-il-129274240466625",
       "instagram": "https://www.instagram.com/armanetti.woodstock/"
@@ -1853,7 +1853,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -2977,7 +2977,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
