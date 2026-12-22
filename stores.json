@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:20:03.743Z",
+  "generatedAt": "2026-12-22T23:19:37.170Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1573,7 +1573,7 @@
       ],
       "city": "Effingham",
       "website": "https://a1liquors.net/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/a1liquorshwy33"
     },
@@ -1748,7 +1748,7 @@
       ],
       "city": "Arlington Heights",
       "website": "https://hintzliquor.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {

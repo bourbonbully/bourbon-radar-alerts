@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-22T21:20:03.743Z",
-  "alertCount": 236,
-  "verifiedCount": 197,
-  "sourcesChecked": 604,
+  "generatedAt": "2026-12-22T23:19:37.170Z",
+  "alertCount": 235,
+  "verifiedCount": 196,
+  "sourcesChecked": 601,
   "states": [
     "AZ",
     "CA",
@@ -2988,6 +2988,23 @@
       "firstSeenAt": "2026-12-17T11:46:57.423Z"
     },
     {
+      "id": "fc604b580f39",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Driftless Glen Exclusive Series - Vanilla Finished Bourbon – new arrival at Waterford Wine and Spirits",
+      "venue": "Waterford Wine and Spirits",
+      "state": "WI",
+      "details": "New arrival – confirmed in stock on the store's website on Waterford Wine and Spirits's online shop for $74.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Driftless Glen Exclusive Series - Vanilla Finished Bourbon",
+      "price": "$74.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/2805/7022/files/driftless_glen.png?v=1797467207",
+      "sourceName": "Waterford Wine and Spirits online shop",
+      "sourceUrl": "https://waterfordwine.com/products/driftless-glen-exclusive-series",
+      "publishedAt": "2026-12-17T01:40:19.745Z",
+      "firstSeenAt": "2026-12-17T01:40:19.745Z"
+    },
+    {
       "id": "d5d73f15eb77",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -3004,23 +3021,6 @@
       "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/6b17032b9a808f49d458991b/large.png",
       "sourceName": "Hintz Liquor & Wine online shop",
       "sourceUrl": "https://hintzliquor.com/shop/product/yellow-tail-red-blend-whiskey-barrel-aged/61323ae2f1771a6b53f85b5e?option-id=2a3074c034638c3cbd334d557401e253f93fe3421a49a4e10d1542eea5525ba2",
-      "publishedAt": "2026-12-17T01:40:19.745Z",
-      "firstSeenAt": "2026-12-17T01:40:19.745Z"
-    },
-    {
-      "id": "fc604b580f39",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Driftless Glen Exclusive Series - Vanilla Finished Bourbon – new arrival at Waterford Wine and Spirits",
-      "venue": "Waterford Wine and Spirits",
-      "state": "WI",
-      "details": "New arrival – confirmed in stock on the store's website on Waterford Wine and Spirits's online shop for $74.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Driftless Glen Exclusive Series - Vanilla Finished Bourbon",
-      "price": "$74.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/2805/7022/files/driftless_glen.png?v=1797467207",
-      "sourceName": "Waterford Wine and Spirits online shop",
-      "sourceUrl": "https://waterfordwine.com/products/driftless-glen-exclusive-series",
       "publishedAt": "2026-12-17T01:40:19.745Z",
       "firstSeenAt": "2026-12-17T01:40:19.745Z"
     },
@@ -3695,25 +3695,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a64655e0f4caab7c514a8df11afa2&url=https%3a%2f%2fwww.denverpost.com%2f2026%2f12%2f16%2fcolorado-avalanche-rye-whiskey-woody-creek-distillers%2f&c=5655839858194761908&mkt=en-us",
       "publishedAt": "2026-12-16T03:06:00.000Z",
       "firstSeenAt": "2026-12-22T11:51:34.286Z"
-    },
-    {
-      "id": "0ca6d6f297cf",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Ruddell's Mill Kentucky Straight Bourbon – back in stock at Vinissimo Wine Shop",
-      "venue": "Vinissimo Wine Shop",
-      "city": "Evanston",
-      "state": "IL",
-      "lat": 42.0464,
-      "lng": -87.6944,
-      "details": "Back in stock – confirmed in stock on the store's website on Vinissimo Wine Shop's online shop for $70.00. Stock changes fast – check the store before you go.",
-      "bottleName": "Ruddell's Mill Kentucky Straight Bourbon",
-      "price": "$70.00",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "sourceName": "Vinissimo Wine Shop online shop",
-      "sourceUrl": "https://vinissimowine.com/products/ruddells-mill-kentucky-straight-bourbon",
-      "publishedAt": "2026-12-15T21:53:57.463Z",
-      "firstSeenAt": "2026-12-15T21:53:57.463Z"
     },
     {
       "id": "c9be2fb4f4b3",
