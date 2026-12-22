@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-22T19:34:30.298Z",
-  "alertCount": 237,
-  "verifiedCount": 198,
+  "generatedAt": "2026-12-22T21:20:03.743Z",
+  "alertCount": 236,
+  "verifiedCount": 197,
   "sourcesChecked": 604,
   "states": [
     "AZ",
@@ -3714,26 +3714,6 @@
       "sourceUrl": "https://vinissimowine.com/products/ruddells-mill-kentucky-straight-bourbon",
       "publishedAt": "2026-12-15T21:53:57.463Z",
       "firstSeenAt": "2026-12-15T21:53:57.463Z"
-    },
-    {
-      "id": "9c63d7919d3f",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Judson And Moore Red Corn Bourbon Whiske – new arrival at Garfield's Beverage Express",
-      "venue": "Garfield's Beverage Express",
-      "city": "Chicago",
-      "state": "IL",
-      "lat": 41.837,
-      "lng": -87.6849,
-      "details": "New arrival – confirmed in stock on the store's website on Garfield's Beverage Express's online shop for $59.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Judson And Moore Red Corn Bourbon Whiske",
-      "price": "$59.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/69176fb21f71093fef8a7a92/large.png",
-      "sourceName": "Garfield's Beverage Express online shop",
-      "sourceUrl": "https://garfieldsbeverage.com/shop/product/judson-and-moore-red-corn-bourbon-whiske/660f2996e471414214da46d7?option-id=42c5cdc4ac5db7dfa0094eceb7d200e77a8b5e6ea18aaa3735e68298dda403bc",
-      "publishedAt": "2026-12-15T20:03:23.019Z",
-      "firstSeenAt": "2026-12-15T20:03:23.019Z"
     },
     {
       "id": "c9be2fb4f4b3",
