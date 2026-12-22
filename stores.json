@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:25:31.631Z",
+  "generatedAt": "2026-12-22T11:51:34.286Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1507,7 +1507,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -2171,7 +2171,7 @@
       ],
       "city": "Mandeville",
       "website": "https://acquistapace.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/acquistapaces.supermarket"
     },
@@ -2510,7 +2510,7 @@
       ],
       "city": "Edgewood",
       "website": "https://emmortonexxonliquor.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -3071,7 +3071,7 @@
       ],
       "city": "Missoula",
       "website": "https://liquidplanet.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -3603,7 +3603,7 @@
       ],
       "city": "Saddle Brook",
       "website": "https://winecountyliquors.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/saddlebrookwinecountry"
     },
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
