@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-22T07:51:52.765Z",
-  "alertCount": 222,
-  "verifiedCount": 184,
+  "generatedAt": "2026-12-22T09:34:04.760Z",
+  "alertCount": 221,
+  "verifiedCount": 183,
   "sourcesChecked": 604,
   "states": [
     "AZ",
@@ -37,24 +37,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "334aa38b2a80",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "The Hackney Distillery Tasting — Youngsville Crossing",
-      "startsAt": "2026-12-21T21:00:00.000Z",
-      "venue": "Youngsville ABC Store",
-      "address": "1170 US 1, Suite 150",
-      "city": "Youngsville",
-      "state": "NC",
-      "zip": "27596",
-      "lat": 35.9997,
-      "lng": -78.435,
-      "details": "In-store tasting at Youngsville Crossing.",
-      "sourceName": "ABC (NC)",
-      "sourceUrl": "https://youngsvilleabc.com/event/yabc-tasting-60e436f788a9944943a5399a/",
-      "firstSeenAt": "2026-12-18T11:48:33.069Z"
-    },
     {
       "id": "446f53beb62a",
       "status": "verified",
