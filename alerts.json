@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-22T23:19:37.170Z",
+  "generatedAt": "2026-12-23T01:47:07.205Z",
   "alertCount": 235,
   "verifiedCount": 196,
-  "sourcesChecked": 601,
+  "sourcesChecked": 602,
   "states": [
     "AZ",
     "CA",
