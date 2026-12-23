@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-23T21:21:29.880Z",
-  "alertCount": 253,
-  "verifiedCount": 213,
+  "generatedAt": "2026-12-23T23:23:02.891Z",
+  "alertCount": 254,
+  "verifiedCount": 214,
   "sourcesChecked": 602,
   "states": [
     "AZ",
@@ -395,6 +395,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "80fdca8435df",
+      "status": "verified",
+      "type": "Barrel Pick",
+      "title": "Store pick: 1792 Full Proof Barrel Select – new arrival at A1 Liquors",
+      "venue": "A1 Liquors",
+      "city": "Effingham",
+      "state": "IL",
+      "lat": 39.1207,
+      "lng": -88.5509,
+      "details": "New arrival – confirmed in stock on the store's website on A1 Liquors's online shop for $57.99. Stock changes fast – check the store before you go.",
+      "bottleName": "1792 Full Proof Barrel Select",
+      "price": "$57.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/68d428f464a8dc2a35dd1198/large.png",
+      "sourceName": "A1 Liquors online shop",
+      "sourceUrl": "https://a1liquors.net/shop/product/1792-full-proof-barrel-select/65bba646642ef729c77fb80e?option-id=d52723a41ee2210b6912e3c65a93fffa772285f3c05c3c2dcbb56493d659607e",
+      "publishedAt": "2026-12-23T23:23:02.891Z",
+      "firstSeenAt": "2026-12-23T23:23:02.891Z"
     },
     {
       "id": "814acd7e359d",
@@ -1622,6 +1642,23 @@
       "firstSeenAt": "2026-12-22T11:51:34.286Z"
     },
     {
+      "id": "38e93d5cccf8",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Aberlour 14 Year 700ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Aberlour 14 Year 700ML",
+      "price": "$89.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Aberlour14Year700ML.webp?v=1795560917",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/aberlour-14-year-700ml",
+      "publishedAt": "2026-12-21T23:19:50.476Z",
+      "firstSeenAt": "2026-12-21T23:19:50.476Z"
+    },
+    {
       "id": "d1c98a937269",
       "status": "unconfirmed",
       "type": "Raffle",
@@ -1844,6 +1881,23 @@
       "sourceUrl": "https://hintzliquor.com/shop/product/penelope-wheated-bourbon/6759b20f4ca5b709b51f5fda?option-id=ef143d4df982117aa80bfda2ebf20598c90dc53251fd8bf870fd69aa92b7ee61",
       "publishedAt": "2026-12-20T03:21:11.414Z",
       "firstSeenAt": "2026-12-20T03:21:11.414Z"
+    },
+    {
+      "id": "5ae1e28cf1e0",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Winglore Attack Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Winglore Attack Bourbon 750ML",
+      "price": "$89.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Winglore_Attack_Bourbon_750ML-front_lb.1.webp?v=1796345626",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/winglore-attack-bourbon-750ml",
+      "publishedAt": "2026-12-19T17:14:15.874Z",
+      "firstSeenAt": "2026-12-19T17:14:15.874Z"
     },
     {
       "id": "c5a969cd334c",
@@ -3577,38 +3631,6 @@
       "sourceUrl": "https://waterfordwine.com/products/driftless-glen-exclusive-series",
       "publishedAt": "2026-12-17T01:40:19.745Z",
       "firstSeenAt": "2026-12-17T01:40:19.745Z"
-    },
-    {
-      "id": "b1b1eb51d7f5",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Milk & Honey Elements Heavily Peated Cask 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $85.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Milk & Honey Elements Heavily Peated Cask 750ML",
-      "price": "$85.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/milk-honey-elements-heavily-peated-cask-750ml",
-      "publishedAt": "2026-12-16T23:14:57.270Z",
-      "firstSeenAt": "2026-12-16T23:14:57.270Z"
-    },
-    {
-      "id": "019287076d9e",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Bull Young Premium Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $39.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Bull Young Premium Bourbon 750ML",
-      "price": "$39.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/bull-young-premium-bourbon-750ml",
-      "publishedAt": "2026-12-16T23:14:57.270Z",
-      "firstSeenAt": "2026-12-16T23:14:57.270Z"
     },
     {
       "id": "be44b2bde4dc",
