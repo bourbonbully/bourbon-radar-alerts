@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-23T13:44:36.147Z",
-  "alertCount": 254,
+  "generatedAt": "2026-12-23T15:30:47.800Z",
+  "alertCount": 253,
   "verifiedCount": 213,
   "sourcesChecked": 602,
   "states": [
@@ -3612,20 +3612,6 @@
       "sourceUrl": "https://garfieldsbeverage.com/shop/product/rare-character-11-year-single-barrel-bourbon-750ml/6b21b70a945c1eac4aa9e8a2?option-id=5eb98d89b5436026f40fa1c48d5ae01b950b814e05846d121ee5daaba14cf683",
       "publishedAt": "2026-12-16T19:25:02.203Z",
       "firstSeenAt": "2026-12-16T19:25:02.203Z"
-    },
-    {
-      "id": "21f06f2a6b1f",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "The Great Christmas Tasting Calendar 2026 continues on!",
-      "state": "KY",
-      "details": "The Great Christmas Tasting Calendar 2026 continues on! Day #16 Beer: Kentucky Turkey Hounds 2025—$12.50 Barleywine matured in used American oak 20 year old Wild Turkey Barrels for one year. 10.8%, 16.9oz. Whiskey: Gold Spot 135th Anniversary Single Pot Still Irish Whiskey, 2022—$21 pour, 51.4%.",
-      "price": "$12.50",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreig465epenia53kqel5xvo2e434oojt5dftahpva52wvdsv5azqs5i",
-      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n4sbkrujx22m",
-      "publishedAt": "2026-12-16T15:25:11.549Z",
-      "firstSeenAt": "2026-12-13T15:48:08.240Z"
     },
     {
       "id": "be44b2bde4dc",
