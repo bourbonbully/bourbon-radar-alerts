@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:26:48.177Z",
+  "generatedAt": "2026-12-23T11:50:08.351Z",
   "count": 1755,
   "places": [
     {
@@ -54,7 +54,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -502,7 +502,7 @@
         "CA"
       ],
       "website": "https://locatelliwinery.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/locatelliwinery",
       "instagram": "https://www.instagram.com/locatelliwinery/"
@@ -5677,7 +5677,7 @@
       ],
       "city": "Richardson",
       "website": "https://sigels.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/twinliquorsfan",
       "instagram": "https://www.instagram.com/twinliquors/"
