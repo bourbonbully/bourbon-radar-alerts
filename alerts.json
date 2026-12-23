@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-23T17:29:54.111Z",
+  "generatedAt": "2026-12-23T19:32:20.328Z",
   "alertCount": 253,
   "verifiedCount": 213,
-  "sourcesChecked": 601,
+  "sourcesChecked": 602,
   "states": [
     "AZ",
     "CA",
@@ -395,6 +395,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "814acd7e359d",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Rebel Straight Rye Whiskey 100 Proof – new arrival at Armanetti",
+      "venue": "Armanetti",
+      "city": "Woodstock",
+      "state": "IL",
+      "lat": 42.3095,
+      "lng": -88.4353,
+      "details": "New arrival – confirmed in stock on the store's website on Armanetti's online shop for $23.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Rebel Straight Rye Whiskey 100 Proof",
+      "price": "$23.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/68b98b3dac7e12293976099a/large.png",
+      "sourceName": "Armanetti online shop",
+      "sourceUrl": "https://armanettiwoodstock.com/shop/product/rebel-straight-rye-whiskey-100-proof/64206e72f65ed62e51fe5d5d?option-id=389abb14d180f938878700a5aea364c18a3c5669f289cd7b73e470ffeae0987b",
+      "publishedAt": "2026-12-23T19:32:20.328Z",
+      "firstSeenAt": "2026-12-23T19:32:20.328Z"
     },
     {
       "id": "21f06f2a6b1f",
@@ -3589,26 +3609,6 @@
       "sourceUrl": "https://theliquorbarn.com/products/bull-young-premium-bourbon-750ml",
       "publishedAt": "2026-12-16T23:14:57.270Z",
       "firstSeenAt": "2026-12-16T23:14:57.270Z"
-    },
-    {
-      "id": "a194d4c06ffe",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Rare Character 11 Year Single Barrel Bourbon 750ml – new arrival at Garfield's Beverage Express",
-      "venue": "Garfield's Beverage Express",
-      "city": "Chicago",
-      "state": "IL",
-      "lat": 41.837,
-      "lng": -87.6849,
-      "details": "New arrival – confirmed in stock on the store's website on Garfield's Beverage Express's online shop for $99.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Rare Character 11 Year Single Barrel Bourbon 750ml",
-      "price": "$99.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Garfield's Beverage Express online shop",
-      "sourceUrl": "https://garfieldsbeverage.com/shop/product/rare-character-11-year-single-barrel-bourbon-750ml/6b21b70a945c1eac4aa9e8a2?option-id=5eb98d89b5436026f40fa1c48d5ae01b950b814e05846d121ee5daaba14cf683",
-      "publishedAt": "2026-12-16T19:25:02.203Z",
-      "firstSeenAt": "2026-12-16T19:25:02.203Z"
     },
     {
       "id": "be44b2bde4dc",
