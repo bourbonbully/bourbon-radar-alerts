@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-23T15:30:47.800Z",
+  "generatedAt": "2026-12-23T17:29:54.111Z",
   "alertCount": 253,
   "verifiedCount": 213,
-  "sourcesChecked": 602,
+  "sourcesChecked": 601,
   "states": [
     "AZ",
     "CA",
@@ -39,24 +39,6 @@
     "WI"
   ],
   "alerts": [
-    {
-      "id": "6f411ba9860c",
-      "status": "unconfirmed",
-      "type": "Tasting",
-      "title": "Up on The Rooftop at Copper & Kings",
-      "startsAt": "2026-12-23T05:00:00.000Z",
-      "venue": "Copper & Kings Distillery",
-      "address": "1121 East Washington St",
-      "city": "Louisville",
-      "state": "KY",
-      "zip": "40206",
-      "lat": 38.2567,
-      "lng": -85.7023,
-      "details": "Repeats: 3 upcoming dates. Showing the next one. holiday pop-up bar experience. Dust off your ugliest sweater and your best behavior (or don’t, we won’t tell Santa). Starting November 5th, The Rooftop trades its sunglasses for sleigh bells and gets a full-on vintage Christmas glow-up! Tinsel with a past, twinkling lights that remember the good old days, and the kind of retro holiday charm your grandmother’s living room only dreamed of. Sip on festive cocktails…",
-      "sourceName": "Things to Lou – Bourbon events",
-      "sourceUrl": "https://things-to-lou.com/events/up-on-the-rooftop-at-copper-kings-holiday-pop-up-bar-experience/2026-12-23/",
-      "firstSeenAt": "2026-12-23T11:50:08.351Z"
-    },
     {
       "id": "446f53beb62a",
       "status": "verified",
@@ -413,6 +395,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "21f06f2a6b1f",
+      "status": "unconfirmed",
+      "type": "Tasting",
+      "title": "The Great Christmas Tasting Calendar 2026 continues on!",
+      "state": "TN",
+      "details": "The Great Christmas Tasting Calendar 2026 continues on! Day #23 Beer: Royal Oil 2022—$25 btl, (LIMITED 1 PER CUSTOMER) For those that know, 13.5% ABV, 16.9oz. SECRET SANTA BOTTLE Santa found a single barrel bottle of Tennessee Whiskey in his Workshop. Come find out which one at 11am. #Since1971",
+      "price": "$25.00",
+      "purchaseLimit": "Limit 1 per customer",
+      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yqbmk2zm6j3yijena5tboqsx/bafkreicpf3yfr3znzzudqapwidk6lq3s73rbqpxfbgkm4skg7hm77baazi",
+      "sourceName": "@bullandbushbrewery.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/bullandbushbrewery.bsky.social/post/3n5dvt7vqr224",
+      "publishedAt": "2026-12-23T15:43:05.095Z",
+      "firstSeenAt": "2026-12-23T17:29:54.111Z"
     },
     {
       "id": "28d91c4166fe",
