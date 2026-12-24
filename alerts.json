@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-24T11:51:50.654Z",
-  "alertCount": 240,
-  "verifiedCount": 199,
-  "sourcesChecked": 600,
+  "generatedAt": "2026-12-24T15:57:28.568Z",
+  "alertCount": 241,
+  "verifiedCount": 200,
+  "sourcesChecked": 599,
   "states": [
     "AZ",
     "CA",
@@ -377,6 +377,26 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "94b1780e0813",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Walleye Run Hunters Batch 7 Years Old Malted Rye – new arrival at Aman's Liquor",
+      "venue": "Aman's Liquor",
+      "city": "Delavan",
+      "state": "WI",
+      "lat": 42.6302,
+      "lng": -88.6306,
+      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $79.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Walleye Run Hunters Batch 7 Years Old Malted Rye",
+      "price": "$79.99",
+      "availability": "New arrival – confirmed in stock on the store's website",
+      "imageUrl": "",
+      "sourceName": "Aman's Liquor online shop",
+      "sourceUrl": "https://amansbeer.com/shop/product/walleye-run-hunters-batch-7-years-old-malted-rye/6ada6fad982564521fa8e0b4?option-id=bc3cb14d6f7ef17ce9a53ba2a7f32c50cf77ec5062a5928b5c9045f122c2461e",
+      "publishedAt": "2026-12-24T15:57:28.568Z",
+      "firstSeenAt": "2026-12-24T15:57:28.568Z"
     },
     {
       "id": "0f7f83f9a3e6",
