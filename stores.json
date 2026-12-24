@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:48:13.941Z",
+  "generatedAt": "2026-12-24T11:51:50.654Z",
   "count": 1755,
   "places": [
     {
@@ -502,7 +502,7 @@
         "CA"
       ],
       "website": "https://locatelliwinery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/locatelliwinery",
       "instagram": "https://www.instagram.com/locatelliwinery/"
@@ -3071,7 +3071,7 @@
       ],
       "city": "Missoula",
       "website": "https://liquidplanet.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -4699,7 +4699,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
