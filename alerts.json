@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-24T21:38:06.418Z",
-  "alertCount": 240,
-  "verifiedCount": 200,
+  "generatedAt": "2026-12-25T02:47:42.745Z",
+  "alertCount": 239,
+  "verifiedCount": 199,
   "sourcesChecked": 600,
   "states": [
     "AZ",
@@ -3973,26 +3973,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d077b915e40e1ae84211e2eda15fd&url=https%3a%2f%2fhpj.com%2f2026%2f12%2f18%2fdistillery-releases-bourbon%2f&c=9711811849748255574&mkt=en-us",
       "publishedAt": "2026-12-18T06:30:00.000Z",
       "firstSeenAt": "2026-12-23T11:50:08.351Z"
-    },
-    {
-      "id": "21d88191b9e6",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Two Stacks Irish Whiskey Double – new arrival at Aman's Liquor",
-      "venue": "Aman's Liquor",
-      "city": "Delavan",
-      "state": "WI",
-      "lat": 42.6302,
-      "lng": -88.6306,
-      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $38.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Two Stacks Irish Whiskey Double",
-      "price": "$38.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Aman's Liquor online shop",
-      "sourceUrl": "https://amansbeer.com/shop/product/two-stacks-irish-whiskey-double/6b079f68226d7fa1c24338cf?option-id=47df39da57e5647c482ea0cbacea402ff320fb24dca510abc5ca0a90071b8480",
-      "publishedAt": "2026-12-17T23:14:56.251Z",
-      "firstSeenAt": "2026-12-17T23:14:56.251Z"
     },
     {
       "id": "ffdf13a8afda",
