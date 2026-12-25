@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-25T11:49:38.971Z",
+  "generatedAt": "2026-12-25T17:42:36.587Z",
   "count": 1755,
   "places": [
-    {
-      "name": "Amalga Distillery (Juneau, AK)",
-      "category": "distillery",
-      "states": [
-        "AK"
-      ],
-      "city": "Juneau",
-      "website": "https://amalgadistillery.com/",
-      "monitoring": "active",
-      "watches": "Releases, tastings and distillery events",
-      "instagram": "https://www.instagram.com/amalgadistillery/"
-    },
     {
       "name": "Wine House (Anchorage, AK)",
       "category": "store",
@@ -44,7 +32,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/18023061",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -54,7 +42,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -9685,6 +9673,18 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/captainsliquorcolemantexas"
+    },
+    {
+      "name": "Amalga Distillery",
+      "category": "distillery",
+      "states": [
+        "AK"
+      ],
+      "city": "Juneau",
+      "website": "https://www.amalgadistillery.com",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/amalgadistillery/"
     },
     {
       "name": "Alcove Wine, Beer & Provisions",
