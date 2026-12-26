@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:46:17.922Z",
+  "generatedAt": "2026-12-26T13:49:19.000Z",
   "count": 1755,
   "places": [
     {
@@ -42,7 +42,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1632,7 +1632,7 @@
       ],
       "city": "Harvard",
       "website": "https://cardinalwineandspirits.net/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1808,7 +1808,7 @@
         "IL"
       ],
       "website": "https://malloysfinest.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1841,7 +1841,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1912,7 +1912,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
