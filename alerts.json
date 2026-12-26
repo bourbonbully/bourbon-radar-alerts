@@ -1,7 +1,7 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-26T16:50:59.156Z",
+  "generatedAt": "2026-12-26T19:07:25.864Z",
   "alertCount": 204,
   "verifiedCount": 167,
   "sourcesChecked": 600,
@@ -1593,6 +1593,23 @@
       "sourceUrl": "https://a1liquors.net/shop/product/1792-full-proof-barrel-select/65bba646642ef729c77fb80e?option-id=d52723a41ee2210b6912e3c65a93fffa772285f3c05c3c2dcbb56493d659607e",
       "publishedAt": "2026-12-23T23:23:02.891Z",
       "firstSeenAt": "2026-12-23T23:23:02.891Z"
+    },
+    {
+      "id": "d7f3c2db363c",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "M&H Terroir Jerusalem Mountains 700ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $119.99. Stock changes fast – check the store before you go.",
+      "bottleName": "M&H Terroir Jerusalem Mountains 700ML",
+      "price": "$119.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/M_HTerroirJerusalemMountains700ML-Ex1_cc01bf93-2a64-4a17-a1a1-5f5727ae1239.webp?v=1792280261",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/m-h-terroir-jerusalem-mountains-700ml",
+      "publishedAt": "2026-12-23T19:32:20.328Z",
+      "firstSeenAt": "2026-12-23T19:32:20.328Z"
     },
     {
       "id": "814acd7e359d",
@@ -3332,23 +3349,6 @@
       "sourceUrl": "https://hintzliquor.com/shop/product/penelope-wheated-bourbon/6759b20f4ca5b709b51f5fda?option-id=ef143d4df982117aa80bfda2ebf20598c90dc53251fd8bf870fd69aa92b7ee61",
       "publishedAt": "2026-12-20T03:21:11.414Z",
       "firstSeenAt": "2026-12-20T03:21:11.414Z"
-    },
-    {
-      "id": "5ae1e28cf1e0",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Winglore Attack Bourbon 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Winglore Attack Bourbon 750ML",
-      "price": "$89.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Winglore_Attack_Bourbon_750ML-front_lb.1.webp?v=1796345626",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/winglore-attack-bourbon-750ml",
-      "publishedAt": "2026-12-19T17:14:15.874Z",
-      "firstSeenAt": "2026-12-19T17:14:15.874Z"
     },
     {
       "id": "870878d9a8ba",
