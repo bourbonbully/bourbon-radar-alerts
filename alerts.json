@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-26T00:40:09.129Z",
-  "alertCount": 242,
+  "generatedAt": "2026-12-26T06:46:17.922Z",
+  "alertCount": 240,
   "verifiedCount": 201,
-  "sourcesChecked": 603,
+  "sourcesChecked": 602,
   "states": [
     "AR",
     "AZ",
@@ -12,7 +12,6 @@
     "CO",
     "DE",
     "FL",
-    "GA",
     "HI",
     "IA",
     "ID",
@@ -195,20 +194,6 @@
       "sourceName": "Mississippi River Distilling (LeClaire, IA)",
       "sourceUrl": "https://www.mrdistilling.com/event/fireside-whiskey-thursdays-2/2026-12-31/",
       "firstSeenAt": "2026-12-25T17:42:36.587Z"
-    },
-    {
-      "id": "db86cf1ee03a",
-      "status": "unconfirmed",
-      "type": "Festival",
-      "title": "Tennessee Fly Fishing & Whiskey Festival: Lebanon, Jan.",
-      "startsAt": "2027-01-15T18:00:00.000Z",
-      "state": "TN",
-      "details": "Tennessee Fly Fishing & Whiskey Festival: Lebanon, Jan. 15-16 https://www.flakefood.com/935578/tennessee-fly-fishing-whiskey-festival-lebanon-jan-15-16/ Fly rods, whiskey glasses and a whole lot of conservation talk are converging on Lebanon, Tennessee this January, as the Tennessee Fly Fishing ...",
-      "imageUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:o7k4nmf5w5gczdvtbpbvhas4/bafkreidam3kz7hfzlgulraztxyzpbnemnkh3qb4fpocqo6wops5ynmcldu",
-      "sourceName": "@flakefood.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/flakefood.bsky.social/post/3n4yi7h3tsu2v",
-      "publishedAt": "2026-12-19T02:40:03+00:00",
-      "firstSeenAt": "2026-12-19T03:22:10.427Z"
     },
     {
       "id": "de2806339427",
@@ -2357,20 +2342,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eab2f430b40a48a02175b022c3236&url=https%3a%2f%2fwww.jhnewsandguide.com%2fnews%2fbusiness%2fbourbon-drinkers-can-saddle-up-with-santa-this-holiday-season%2farticle_43f605a2-024d-40d9-84b7-94218e71639b.html&c=5002191640560970055&mkt=en-us",
       "publishedAt": "2026-12-23T03:30:00.000Z",
       "firstSeenAt": "2026-12-24T11:51:50.654Z"
-    },
-    {
-      "id": "c2478a30b336",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller – reported (GA)",
-      "state": "GA",
-      "details": "Three people were hospitalized after a two-vehicle collision on December 20 at Georgia Avenue and Weller Road. See link in comments for more... via The MoCo Show",
-      "bottleName": "Weller",
-      "availability": "Posted on Bluesky Dec 22, 9:00 PM – not confirmed in stock",
-      "sourceName": "@moderatelymoco.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/moderatelymoco.bsky.social/post/3n5clactgxt2m",
-      "publishedAt": "2026-12-23T03:00:53.455434+00:00",
-      "firstSeenAt": "2026-12-23T03:32:36.705Z"
     },
     {
       "id": "81dbc9fa101c",
