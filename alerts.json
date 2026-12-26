@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-25T19:04:38.418Z",
+  "generatedAt": "2026-12-26T00:40:09.129Z",
   "alertCount": 242,
   "verifiedCount": 201,
-  "sourcesChecked": 602,
+  "sourcesChecked": 603,
   "states": [
     "AR",
     "AZ",
@@ -3188,6 +3188,23 @@
       "firstSeenAt": "2026-12-21T02:03:27.532Z"
     },
     {
+      "id": "9992e35a89dc",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Pipeworks Bourbon Barrel Aged Abduction 16OZ – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $9.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Pipeworks Bourbon Barrel Aged Abduction 16OZ",
+      "price": "$9.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PipeworksBourbonBarrelAgedAbduction16OZ-lb_857a5fbf-be2f-460f-a906-1e7c83053f8f.webp?v=1792541546",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/pipeworks-bourbon-barrel-aged-abduction-16oz",
+      "publishedAt": "2026-12-21T02:03:27.532Z",
+      "firstSeenAt": "2026-12-21T02:03:27.532Z"
+    },
+    {
       "id": "53f495e43313",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -4002,23 +4019,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eab2f7a494c649a7f40884d0c5b76&url=https%3a%2f%2fwww.forbes.com%2fsites%2fjoemicallef%2f2026%2f12%2f19%2fwoodinville-whiskey-washingtons-distinctive-bourbon-and-rye%2f&c=12540533895620924477&mkt=en-us",
       "publishedAt": "2026-12-19T04:00:00.000Z",
       "firstSeenAt": "2026-12-20T11:40:05.211Z"
-    },
-    {
-      "id": "13bd81f69fce",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Old Commonwealth Red Top Rye 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $69.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Old Commonwealth Red Top Rye 750ML",
-      "price": "$69.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/OldCommonwealthRedTopRye750ML.webp?v=1792695836",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/old-commonwealth-red-top-rye-750ml",
-      "publishedAt": "2026-12-18T19:28:53.143Z",
-      "firstSeenAt": "2026-12-18T19:28:53.143Z"
     },
     {
       "id": "3eb9b94d9a99",
