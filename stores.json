@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T13:49:19.000Z",
-  "count": 1755,
+  "generatedAt": "2026-12-26T16:50:59.156Z",
+  "count": 1754,
   "places": [
     {
       "name": "Wine House (Anchorage, AK)",
@@ -228,19 +228,6 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/autrycellars",
       "instagram": "https://www.instagram.com/autrycellarsslo/"
-    },
-    {
-      "name": "Benovia Winery (Santa Rosa, CA)",
-      "category": "store",
-      "states": [
-        "CA"
-      ],
-      "city": "Santa Rosa",
-      "website": "https://benoviawinery.com/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/benovia",
-      "instagram": "https://www.instagram.com/benoviawinery/"
     },
     {
       "name": "Bine & Vine Bottle Shop online shop (San Diego, CA)",
@@ -542,17 +529,6 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/mercurywine",
       "instagram": "https://www.instagram.com/mercurywine/"
-    },
-    {
-      "name": "Migration Winery (Napa, CA)",
-      "category": "store",
-      "states": [
-        "CA"
-      ],
-      "city": "Napa",
-      "website": "https://migrationwines.com/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Miramar Wine & Liquor online shop (San Diego, CA)",
@@ -1632,7 +1608,7 @@
       ],
       "city": "Harvard",
       "website": "https://cardinalwineandspirits.net/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1751,19 +1727,6 @@
       "watches": "Releases, tastings and distillery events"
     },
     {
-      "name": "Kenwood Liquors (Oak Lawn, IL)",
-      "category": "store",
-      "states": [
-        "IL"
-      ],
-      "city": "Oak Lawn",
-      "website": "https://kenwoodliquors.biz/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/kenwoodliquors",
-      "instagram": "https://www.instagram.com/kenwoodliquors/"
-    },
-    {
       "name": "KOVAL Distillery (Chicago)",
       "category": "distillery",
       "states": [
@@ -1808,7 +1771,7 @@
         "IL"
       ],
       "website": "https://malloysfinest.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1841,7 +1804,7 @@
       ],
       "city": "Fairview Heights",
       "website": "https://shoprandalls.com/blog",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -1912,7 +1875,7 @@
         "IN"
       ],
       "website": "https://www.bigredliquors.com",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -4687,7 +4650,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -7362,6 +7325,19 @@
       "instagram": "https://www.instagram.com/rollnupstores/"
     },
     {
+      "name": "Kenwood Liquors",
+      "category": "store",
+      "states": [
+        "IL"
+      ],
+      "city": "Oak Lawn",
+      "website": "https://kenwoodliquors.biz/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/kenwoodliquors",
+      "instagram": "https://www.instagram.com/kenwoodliquors/"
+    },
+    {
       "name": "Tres Rojas Winery",
       "category": "store",
       "states": [
@@ -9873,6 +9849,19 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/melvillewinery",
       "instagram": "https://www.instagram.com/melville_winery/"
+    },
+    {
+      "name": "Benovia Winery",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Santa Rosa",
+      "website": "http://www.benoviawinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/benovia",
+      "instagram": "https://www.instagram.com/benoviawinery/"
     },
     {
       "name": "Blackbeard's Crafts",
