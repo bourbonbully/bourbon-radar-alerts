@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:01:51.394Z",
+  "generatedAt": "2026-12-27T17:22:25.119Z",
   "count": 1754,
   "places": [
     {
@@ -42,7 +42,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -1471,7 +1471,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -1494,19 +1494,6 @@
       "website": "https://www.mrdistilling.com/",
       "monitoring": "active",
       "watches": "Releases, tastings and distillery events"
-    },
-    {
-      "name": "Revelton Distilling Company (Osceola, IA)",
-      "category": "distillery",
-      "states": [
-        "IA"
-      ],
-      "city": "Osceola",
-      "website": "https://reveltondistillery.com/",
-      "monitoring": "active",
-      "watches": "Releases, tastings and distillery events",
-      "facebook": "https://www.facebook.com/reveltondc",
-      "instagram": "https://www.instagram.com/reveltondc/"
     },
     {
       "name": "Templeton Distillery (Templeton, IA)",
@@ -4650,7 +4637,7 @@
         "NY"
       ],
       "website": "https://superstarbeverage.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -7750,6 +7737,19 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "instagram": "https://www.instagram.com/thewijnhouse/"
+    },
+    {
+      "name": "Revelton Distilling Company",
+      "category": "distillery",
+      "states": [
+        "IA"
+      ],
+      "city": "Osceola",
+      "website": "https://reveltondistillery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/reveltondc",
+      "instagram": "https://www.instagram.com/reveltondc/"
     },
     {
       "name": "Walloon Lake Winery",
