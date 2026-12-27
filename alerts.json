@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-27T06:39:02.501Z",
-  "alertCount": 204,
+  "generatedAt": "2026-12-27T14:01:51.394Z",
+  "alertCount": 203,
   "verifiedCount": 167,
-  "sourcesChecked": 599,
+  "sourcesChecked": 600,
   "states": [
     "AR",
     "AZ",
@@ -13,7 +13,6 @@
     "DE",
     "FL",
     "IA",
-    "ID",
     "IL",
     "IN",
     "KY",
@@ -3090,18 +3089,6 @@
       "sourceUrl": "https://www.wakeabc.com",
       "publishedAt": "2026-12-21T21:24:06.710Z",
       "firstSeenAt": "2026-12-21T21:24:06.710Z"
-    },
-    {
-      "id": "deb3ff5f7deb",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Idaho State Liquor rare product lottery: new update posted",
-      "state": "ID",
-      "details": "Lottery Results",
-      "sourceName": "Idaho State Liquor rare product lottery",
-      "sourceUrl": "https://idaholiquor.com/special-releases",
-      "publishedAt": "2026-12-21T15:30:28.337Z",
-      "firstSeenAt": "2026-12-13T10:10:00.409Z"
     },
     {
       "id": "6d7ccb07d292",
