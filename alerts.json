@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-28T00:19:34.747Z",
-  "alertCount": 210,
-  "verifiedCount": 172,
-  "sourcesChecked": 597,
+  "generatedAt": "2026-12-28T07:28:54.642Z",
+  "alertCount": 209,
+  "verifiedCount": 171,
+  "sourcesChecked": 599,
   "states": [
     "AR",
     "AZ",
@@ -36,25 +36,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "f3f5d511301a",
-      "status": "verified",
-      "type": "Distillery Event",
-      "title": "Cousins Maine Lobster at Iron Smoke Distillery",
-      "startsAt": "2026-12-27T19:00:00.000Z",
-      "venue": "Iron Smoke Distillery",
-      "address": "111 Parce Ave",
-      "city": "Fairport",
-      "state": "NY",
-      "zip": "14450",
-      "lat": 43.0923,
-      "lng": -77.4196,
-      "priceNote": "FREE",
-      "details": "@ Sunday-funday with Cousins Maine Lobster & Iron Smoke Distillery! You may place your order onsite at the truck (we accept cash or all major credit cards) or contactless via our Cousins Maine Lobster mobile app. MOBILE APP INFO For contactless & ahead ordering download our mobile app: Cousins Maine Lobster. Set Rochester, Syracuse, or Buffalo NY as location. The app begins accepting orders at 1:50pm & during…",
-      "sourceName": "Iron Smoke Distillery (NY)",
-      "sourceUrl": "https://ironsmokedistillery.com/event/cousins-maine-lobster-at-iron-smoke-distillery/",
-      "firstSeenAt": "2026-12-12T12:16:24.606Z"
-    },
     {
       "id": "62024d4ced41",
       "status": "verified",
