@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:28:43.131Z",
+  "generatedAt": "2026-12-28T21:29:03.813Z",
   "count": 1754,
   "places": [
     {
@@ -706,19 +706,6 @@
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
-      "name": "Thumbprint Cellar (Healdsburg, CA)",
-      "category": "store",
-      "states": [
-        "CA"
-      ],
-      "city": "Healdsburg",
-      "website": "https://thumbprintcellars.com/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/thumbprintcellars",
-      "instagram": "https://www.instagram.com/thumbprintcellars/"
-    },
-    {
       "name": "Tobin James Cellars (CA)",
       "category": "store",
       "states": [
@@ -821,7 +808,7 @@
         "CA"
       ],
       "website": "https://villasanjuliette.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/villasanjuliette",
       "instagram": "https://www.instagram.com/villasanjuliette/"
@@ -1471,7 +1458,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -5840,7 +5827,7 @@
       ],
       "city": "Winooski",
       "website": "https://beveragewarehousevt.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/beveragewarehousevt",
       "instagram": "https://www.instagram.com/beveragewarehousevt/"
@@ -12562,6 +12549,19 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/longoriawines",
       "instagram": "https://www.instagram.com/longoriawines/"
+    },
+    {
+      "name": "Thumbprint Cellar",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Healdsburg",
+      "website": "https://thumbprintcellars.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/thumbprintcellars",
+      "instagram": "https://www.instagram.com/thumbprintcellars/"
     },
     {
       "name": "Domaine SF",
