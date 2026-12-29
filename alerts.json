@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-29T03:16:11.425Z",
-  "alertCount": 223,
-  "verifiedCount": 183,
+  "generatedAt": "2026-12-29T13:08:55.647Z",
+  "alertCount": 222,
+  "verifiedCount": 182,
   "sourcesChecked": 601,
   "states": [
     "AR",
@@ -35,24 +35,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "62024d4ced41",
-      "status": "verified",
-      "type": "Raffle",
-      "title": "Bourbon Stocking Roulette – O’Fallon",
-      "startsAt": "2026-12-28T23:00:00.000Z",
-      "venue": "Dirt Cheap O’Fallon",
-      "address": "102 McDonald Ln",
-      "city": "O'Fallon",
-      "state": "MO",
-      "zip": "63366",
-      "lat": 38.8575,
-      "lng": -90.7253,
-      "details": "We’ve packed 12 numbered stockings with mystery bourbons and bonus goodies. If we draw your name, you’ll spin the wheel to find out which stocking is yours and which bottle you’ll have the chance to buy. The lineup includes favorites like Pappy Van Winkle, George T. Stagg, and more! Raffle entry opens at 5 PM at the O’Fallon Dirt Cheap location. Must be present to win the chance to purchase. 21+ only.",
-      "sourceName": "Dirt Cheap (Spanish Lake, MO)",
-      "sourceUrl": "https://www.dirtcheapfunfun.com/event/bourbon-stocking-roulette-ofallon/",
-      "firstSeenAt": "2026-12-18T11:48:33.069Z"
-    },
     {
       "id": "44cea322fb7c",
       "status": "verified",
