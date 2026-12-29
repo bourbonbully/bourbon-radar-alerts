@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-29T18:48:57.196Z",
+  "generatedAt": "2026-12-29T21:37:30.909Z",
   "alertCount": 228,
   "verifiedCount": 191,
-  "sourcesChecked": 591,
+  "sourcesChecked": 590,
   "states": [
     "AL",
     "AR",
@@ -353,6 +353,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "1d481303f2f3",
+      "status": "unconfirmed",
+      "type": "Allocated Drop",
+      "title": "Durham County ABC allocated drops (NC): new update posted",
+      "city": "Durham",
+      "state": "NC",
+      "lat": 35.9779,
+      "lng": -78.8981,
+      "details": "📢 DROP AVAILABLE NOW AT ALL DURHAM ABC STORES! • December 29, 2026 @ 2:00PM - Today’s drop is officially here! Stop by your nearest Durham ABC store to see what’s on the shelves. Selection and availability may vary by location. Available while supplies last. 🥃 Must be 21+ to purchase. Please enjoy responsibly.",
+      "sourceName": "Durham County ABC allocated drops (NC)",
+      "sourceUrl": "https://www.durhamabc.com/news",
+      "publishedAt": "2026-12-29T21:37:30.909Z",
+      "firstSeenAt": "2026-12-28T19:28:43.131Z"
     },
     {
       "id": "0f7f83f9a3e6",
@@ -1069,21 +1084,6 @@
       "sourceUrl": "https://theliquorbarn.com/products/doc-holliday-brown-sugar-banana-750ml",
       "publishedAt": "2026-12-29T03:16:11.425Z",
       "firstSeenAt": "2026-12-29T03:16:11.425Z"
-    },
-    {
-      "id": "1d481303f2f3",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Durham County ABC allocated drops (NC): new update posted",
-      "city": "Durham",
-      "state": "NC",
-      "lat": 35.9779,
-      "lng": -78.8981,
-      "details": "Drop announcements, store updates, and community news. • Introducing: DCABC DROP 500 • DCABC DROP 500: Now at Store #5",
-      "sourceName": "Durham County ABC allocated drops (NC)",
-      "sourceUrl": "https://www.durhamabc.com/news",
-      "publishedAt": "2026-12-28T21:29:03.813Z",
-      "firstSeenAt": "2026-12-28T19:28:43.131Z"
     },
     {
       "id": "ffd629d6b873",
@@ -2125,6 +2125,23 @@
       "availability": "Back in stock – confirmed in stock on the store's website",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/goose-island-bourbon-county-brand-proprietors-upside-down-cake-16-9oz",
+      "publishedAt": "2026-12-26T16:50:59.156Z",
+      "firstSeenAt": "2026-12-26T16:50:59.156Z"
+    },
+    {
+      "id": "9992e35a89dc",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Pipeworks Bourbon Barrel Aged Abduction 16OZ – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $9.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Pipeworks Bourbon Barrel Aged Abduction 16OZ",
+      "price": "$9.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PipeworksBourbonBarrelAgedAbduction16OZ-lb_857a5fbf-be2f-460f-a906-1e7c83053f8f.webp?v=1792541546",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/pipeworks-bourbon-barrel-aged-abduction-16oz",
       "publishedAt": "2026-12-26T16:50:59.156Z",
       "firstSeenAt": "2026-12-26T16:50:59.156Z"
     },
@@ -3813,23 +3830,6 @@
       "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3400bcfd7048f5a1bd83820a3bc5a9&url=https%3a%2f%2fwww.jhnewsandguide.com%2fnews%2fbusiness%2fbourbon-drinkers-can-saddle-up-with-santa-this-holiday-season%2farticle_43f605a2-024d-40d9-84b7-94218e71639b.html&c=5002191640560970055&mkt=en-us",
       "publishedAt": "2026-12-23T03:30:00.000Z",
       "firstSeenAt": "2026-12-24T11:51:50.654Z"
-    },
-    {
-      "id": "81dbc9fa101c",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Yellow Tail Red Blend Whiskey Barrel Aged – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $5.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Yellow Tail Red Blend Whiskey Barrel Aged",
-      "price": "$5.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/YellowTailRedBlendWhiskeyBarrelAged.webp?v=1797607685",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/yellow-tail-red-blend-whiskey-barrel-aged",
-      "publishedAt": "2026-12-22T19:34:30.298Z",
-      "firstSeenAt": "2026-12-22T19:34:30.298Z"
     },
     {
       "id": "d1c98a937269",
