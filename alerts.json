@@ -1,8 +1,8 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-28T21:29:03.813Z",
-  "alertCount": 222,
+  "generatedAt": "2026-12-29T03:16:11.425Z",
+  "alertCount": 223,
   "verifiedCount": 183,
   "sourcesChecked": 601,
   "states": [
@@ -247,6 +247,19 @@
       "firstSeenAt": "2026-12-12T12:16:24.606Z"
     },
     {
+      "id": "abf447cb6ec6",
+      "status": "unconfirmed",
+      "type": "Festival",
+      "title": "The first half of 2027’s race schedule is currently the following: 1/31 - Manhattan 10K 3/6 - Whiskey Row 5K 3/20 - Derb…",
+      "startsAt": "2027-01-31T18:00:00.000Z",
+      "state": "KY",
+      "details": "The first half of 2027’s race schedule is currently the following: 1/31 - Manhattan 10K 3/6 - Whiskey Row 5K 3/20 - Derby City 10K 4/3 - University of Louisville 10 Mile 4/23 - KDF 5K 4/24 - Kentucky Derby Festival miniMarathon 5/8 - Indy Mini Marathon￼ 5/15 - RBC Brooklyn Half",
+      "sourceName": "@andrewgreene.bsky.social on Bluesky",
+      "sourceUrl": "https://bsky.app/profile/andrewgreene.bsky.social/post/3n5rdpkypkk2b",
+      "publishedAt": "2026-12-28T23:56:11.499Z",
+      "firstSeenAt": "2026-12-29T03:16:11.425Z"
+    },
+    {
       "id": "37fadc2f2a6a",
       "status": "unconfirmed",
       "type": "Distillery Event",
@@ -359,6 +372,55 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "fc713f10078a",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Headframe Copper Kings Collection Bourbon 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $49.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Headframe Copper Kings Collection Bourbon 750ML",
+      "price": "$49.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/HeadframeCopperKingsCollectionBourbon750ML.webp?v=1797607708",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/headframe-copper-kings-collection-bourbon-750ml",
+      "publishedAt": "2026-12-29T03:16:11.425Z",
+      "firstSeenAt": "2026-12-29T03:16:11.425Z"
+    },
+    {
+      "id": "07365ea8466e",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Doc Holliday 11 Year Walking Stick 50ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $99.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Doc Holliday 11 Year Walking Stick 50ML",
+      "price": "$99.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/doc-holliday-11-year-walking-stick-50ml",
+      "publishedAt": "2026-12-29T03:16:11.425Z",
+      "firstSeenAt": "2026-12-29T03:16:11.425Z"
+    },
+    {
+      "id": "afde312ec08f",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Doc Holliday Brown Sugar Banana 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $34.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Doc Holliday Brown Sugar Banana 750ML",
+      "price": "$34.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/doc-holliday-brown-sugar-banana-750ml",
+      "publishedAt": "2026-12-29T03:16:11.425Z",
+      "firstSeenAt": "2026-12-29T03:16:11.425Z"
     },
     {
       "id": "1d481303f2f3",
@@ -1456,23 +1518,6 @@
       "firstSeenAt": "2026-12-26T16:50:59.156Z"
     },
     {
-      "id": "9992e35a89dc",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Pipeworks Bourbon Barrel Aged Abduction 16OZ – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $9.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Pipeworks Bourbon Barrel Aged Abduction 16OZ",
-      "price": "$9.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PipeworksBourbonBarrelAgedAbduction16OZ-lb_857a5fbf-be2f-460f-a906-1e7c83053f8f.webp?v=1792541546",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/pipeworks-bourbon-barrel-aged-abduction-16oz",
-      "publishedAt": "2026-12-26T16:50:59.156Z",
-      "firstSeenAt": "2026-12-26T16:50:59.156Z"
-    },
-    {
       "id": "55e98a9780dc",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -2434,23 +2479,6 @@
       "sourceUrl": "https://a1liquors.net/shop/product/1792-full-proof-barrel-select/65bba646642ef729c77fb80e?option-id=d52723a41ee2210b6912e3c65a93fffa772285f3c05c3c2dcbb56493d659607e",
       "publishedAt": "2026-12-23T23:23:02.891Z",
       "firstSeenAt": "2026-12-23T23:23:02.891Z"
-    },
-    {
-      "id": "d7f3c2db363c",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "M&H Terroir Jerusalem Mountains 700ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $119.99. Stock changes fast – check the store before you go.",
-      "bottleName": "M&H Terroir Jerusalem Mountains 700ML",
-      "price": "$119.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/M_HTerroirJerusalemMountains700ML-Ex1_cc01bf93-2a64-4a17-a1a1-5f5727ae1239.webp?v=1792280261",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/m-h-terroir-jerusalem-mountains-700ml",
-      "publishedAt": "2026-12-23T19:32:20.328Z",
-      "firstSeenAt": "2026-12-23T19:32:20.328Z"
     },
     {
       "id": "814acd7e359d",
@@ -3639,23 +3667,6 @@
       "sourceUrl": "https://shop.eastsidedistilling.com/products/eastside-marionberry",
       "publishedAt": "2026-12-22T11:51:34.286Z",
       "firstSeenAt": "2026-12-22T11:51:34.286Z"
-    },
-    {
-      "id": "38e93d5cccf8",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Aberlour 14 Year 700ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $89.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Aberlour 14 Year 700ML",
-      "price": "$89.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/Aberlour14Year700ML.webp?v=1795560917",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/aberlour-14-year-700ml",
-      "publishedAt": "2026-12-21T23:19:50.476Z",
-      "firstSeenAt": "2026-12-21T23:19:50.476Z"
     },
     {
       "id": "d1c98a937269",
