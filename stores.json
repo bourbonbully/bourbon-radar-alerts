@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:08:55.647Z",
+  "generatedAt": "2026-12-29T18:48:57.196Z",
   "count": 1754,
   "places": [
     {
@@ -237,7 +237,7 @@
       ],
       "city": "San Diego",
       "website": "https://bineandvine.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/binevinebottleshop",
       "instagram": "https://www.instagram.com/bineandvine/"
@@ -680,19 +680,6 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "instagram": "https://www.instagram.com/sportsarenaliquorsd/",
       "facebook": "https://www.facebook.com/61583212412850"
-    },
-    {
-      "name": "Taste Morgan (Carmel, CA)",
-      "category": "store",
-      "states": [
-        "CA"
-      ],
-      "city": "Carmel",
-      "website": "https://morganwinery.com/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/morganwinery",
-      "instagram": "https://www.instagram.com/morganwinery/"
     },
     {
       "name": "The Village Store online shop (San Diego, CA)",
@@ -2096,7 +2083,7 @@
       ],
       "city": "Mandeville",
       "website": "https://acquistapace.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/acquistapaces.supermarket"
     },
@@ -3114,7 +3101,7 @@
       ],
       "city": "Pittsboro",
       "website": "https://vinowineshopnc.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/vinowineshop",
       "instagram": "https://www.instagram.com/vinowineshop/"
@@ -3309,7 +3296,7 @@
       ],
       "city": "Morristown",
       "website": "https://dismalharmony.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/61551114519030",
       "instagram": "https://www.instagram.com/dismal.harmony/"
@@ -3762,7 +3749,7 @@
         "NY"
       ],
       "website": "https://buffalodistillingcompany.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/buffalodistillingco",
       "instagram": "https://www.instagram.com/buffalo_distilling/"
@@ -5827,7 +5814,7 @@
       ],
       "city": "Winooski",
       "website": "https://beveragewarehousevt.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/beveragewarehousevt",
       "instagram": "https://www.instagram.com/beveragewarehousevt/"
@@ -5950,7 +5937,7 @@
       ],
       "city": "Woodinville",
       "website": "https://delillecellars.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/delillecellars",
       "instagram": "https://www.instagram.com/delillecellars/"
@@ -12759,6 +12746,19 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/hi-time-wine-cellars-113101598768106",
       "instagram": "https://www.instagram.com/mrhitime/"
+    },
+    {
+      "name": "Taste Morgan",
+      "category": "store",
+      "states": [
+        "CA"
+      ],
+      "city": "Carmel",
+      "website": "https://morganwinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/morganwinery",
+      "instagram": "https://www.instagram.com/morganwinery/"
     },
     {
       "name": "North Berkeley Imports",
