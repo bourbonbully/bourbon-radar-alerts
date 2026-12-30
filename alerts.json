@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-30T03:03:10.875Z",
-  "alertCount": 228,
-  "verifiedCount": 191,
+  "generatedAt": "2026-12-30T12:20:57.123Z",
+  "alertCount": 225,
+  "verifiedCount": 189,
   "sourcesChecked": 591,
   "states": [
     "AL",
@@ -34,24 +34,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "44cea322fb7c",
-      "status": "verified",
-      "type": "Raffle",
-      "title": "Bourbon Stocking Roulette – Affton",
-      "startsAt": "2026-12-29T23:00:00.000Z",
-      "venue": "Dirt Cheap Affton",
-      "address": "8445 Gravois Rd",
-      "city": "Affton",
-      "state": "MO",
-      "zip": "63123",
-      "lat": 38.5474,
-      "lng": -90.3281,
-      "details": "We’ve packed 12 numbered stockings with mystery bourbons and bonus goodies. If we draw your name, you’ll spin the wheel to find out which stocking is yours and which bottle you’ll have the chance to buy. The lineup includes favorites like Pappy Van Winkle, George T. Stagg, and more! Raffle entry opens at 5 PM at the Affton Dirt Cheap location. Must be present to win the chance to purchase. 21+ only.",
-      "sourceName": "Dirt Cheap (Spanish Lake, MO)",
-      "sourceUrl": "https://www.dirtcheapfunfun.com/event/bourbon-stocking-roulette-affton/",
-      "firstSeenAt": "2026-12-18T11:48:33.069Z"
-    },
     {
       "id": "d6ec098cf63f",
       "status": "verified",
@@ -2061,20 +2043,6 @@
       "firstSeenAt": "2026-12-27T17:22:25.119Z"
     },
     {
-      "id": "8ccb78b192a5",
-      "status": "unconfirmed",
-      "type": "Allocated Drop",
-      "title": "Weller – reported (IL)",
-      "state": "IL",
-      "details": "I've never been much of a Tarantino fan but I have to give him credit for having Peter Weller deliver this line to Brad Pitt in his new Cliff Booth show: \"Son, I’m painting a P-51 mustang and watching the Rockford Files, can you take that in your room please?\" Pretty much sums up my childhood...",
-      "bottleName": "Weller",
-      "availability": "Posted on Bluesky Dec 26, 9:41 PM – not confirmed in stock",
-      "sourceName": "@grantkester.bsky.social on Bluesky",
-      "sourceUrl": "https://bsky.app/profile/grantkester.bsky.social/post/3n5mpepcs7k2j",
-      "publishedAt": "2026-12-27T03:41:33.134Z",
-      "firstSeenAt": "2026-12-24T06:48:13.941Z"
-    },
-    {
       "id": "0b07f9cca19d",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -3800,26 +3768,6 @@
       "sourceUrl": "https://toastwineonmain.com/products/copy-of-jameson-irish-whiskey-750ml-2",
       "publishedAt": "2026-12-23T11:50:08.351Z",
       "firstSeenAt": "2026-12-23T11:50:08.351Z"
-    },
-    {
-      "id": "f921fa95eb7f",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Macallan Scotch 12 Years Old – new arrival at Hintz Liquor & Wine",
-      "venue": "Hintz Liquor & Wine",
-      "city": "Arlington Heights",
-      "state": "IL",
-      "lat": 42.0974,
-      "lng": -87.9817,
-      "details": "New arrival – confirmed in stock on the store's website on Hintz Liquor & Wine's online shop for $45.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Macallan Scotch 12 Years Old",
-      "price": "$45.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Hintz Liquor & Wine online shop",
-      "sourceUrl": "https://hintzliquor.com/shop/product/macallan-scotch-12-years-old/5abd55c4db416b73c6ce6f1e?option-id=e33eaac74034ee9f7f62df6982516f6a832f94966119ea1b698e431e2c316cda",
-      "publishedAt": "2026-12-23T03:32:36.705Z",
-      "firstSeenAt": "2026-12-23T03:32:36.705Z"
     },
     {
       "id": "52ea0021e4a3",
