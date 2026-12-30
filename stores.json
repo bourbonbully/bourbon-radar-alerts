@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T12:20:57.123Z",
-  "count": 1754,
+  "generatedAt": "2026-12-30T21:41:50.021Z",
+  "count": 1755,
   "places": [
     {
       "name": "Wine House (Anchorage, AK)",
@@ -1125,18 +1125,6 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/boulderwinemerchant",
       "instagram": "https://www.instagram.com/boulderwinemerchant/"
-    },
-    {
-      "name": "Wyatt's Wet Goods (CO)",
-      "category": "store",
-      "states": [
-        "CO"
-      ],
-      "website": "https://wyattswetgoods.com/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/wyattswetgoods",
-      "instagram": "https://www.instagram.com/wyattswetgoods/"
     },
     {
       "name": "Ark Distillery (Colchester, CT)",
@@ -2938,6 +2926,17 @@
       "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/gomers103"
+    },
+    {
+      "name": "Gomer's Fine Wine & Spirits online shop (Kansas City, MO)",
+      "category": "store",
+      "states": [
+        "MO"
+      ],
+      "city": "Kansas City",
+      "website": "https://ry3whiskey.com/",
+      "monitoring": "active",
+      "watches": "Events, tastings, barrel picks and raffles"
     },
     {
       "name": "Lionheart Whiskey Co. (Hermann, MO)",
@@ -13948,6 +13947,18 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/divinowine",
       "instagram": "https://www.instagram.com/divinowinedenver/"
+    },
+    {
+      "name": "Wyatt's Wet Goods",
+      "category": "store",
+      "states": [
+        "CO"
+      ],
+      "website": "https://wyattswetgoods.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/wyattswetgoods",
+      "instagram": "https://www.instagram.com/wyattswetgoods/"
     },
     {
       "name": "Bonacquisti Wine Company",
