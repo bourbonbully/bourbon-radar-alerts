@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:53:28.050Z",
-  "count": 1755,
+  "generatedAt": "2026-12-31T18:15:24.898Z",
+  "count": 1754,
   "places": [
     {
       "name": "Wine House (Anchorage, AK)",
@@ -5122,29 +5122,6 @@
       "instagram": "https://www.instagram.com/newdealpdx/"
     },
     {
-      "name": "New Deal Distillery (Portland, OR)",
-      "category": "distillery",
-      "states": [
-        "OR"
-      ],
-      "city": "Portland",
-      "website": "https://newdealdistillery.com/",
-      "monitoring": "active",
-      "watches": "Releases, tastings and distillery events"
-    },
-    {
-      "name": "Ora et Labora (Portland, OR)",
-      "category": "store",
-      "states": [
-        "OR"
-      ],
-      "city": "Portland",
-      "website": "https://oraetlabora.wine/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "instagram": "https://www.instagram.com/oelwineshop/"
-    },
-    {
       "name": "Oregon OLCC Chance to Purchase",
       "category": "authority",
       "states": [
@@ -5804,19 +5781,6 @@
       "website": "https://virginiaspirits.org/",
       "monitoring": "off",
       "watches": "Releases, tastings and distillery events"
-    },
-    {
-      "name": "Beverage Warehouse (Winooski, VT)",
-      "category": "store",
-      "states": [
-        "VT"
-      ],
-      "city": "Winooski",
-      "website": "https://beveragewarehousevt.com/",
-      "monitoring": "blocked",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/beveragewarehousevt",
-      "instagram": "https://www.instagram.com/beveragewarehousevt/"
     },
     {
       "name": "Cold Hollow Cider Mill (Waterbury Center, VT)",
@@ -18964,6 +18928,18 @@
       "instagram": "https://www.instagram.com/pearlspecialty/"
     },
     {
+      "name": "Ora et Labora",
+      "category": "store",
+      "states": [
+        "OR"
+      ],
+      "city": "Portland",
+      "website": "https://oraetlabora.wine/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "instagram": "https://www.instagram.com/oelwineshop/"
+    },
+    {
       "name": "Sunshine Mill Winery",
       "category": "store",
       "states": [
@@ -20110,6 +20086,19 @@
       "monitoring": "off",
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "instagram": "https://www.instagram.com/lareprisewines/"
+    },
+    {
+      "name": "Beverage Warehouse",
+      "category": "store",
+      "states": [
+        "VT"
+      ],
+      "city": "Winooski",
+      "website": "https://beveragewarehousevt.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/beveragewarehousevt",
+      "instagram": "https://www.instagram.com/beveragewarehousevt/"
     },
     {
       "name": "Putnam's",

@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-31T09:53:28.050Z",
-  "alertCount": 222,
-  "verifiedCount": 187,
-  "sourcesChecked": 591,
+  "generatedAt": "2026-12-31T18:15:24.898Z",
+  "alertCount": 219,
+  "verifiedCount": 185,
+  "sourcesChecked": 589,
   "states": [
     "AL",
     "AR",
@@ -18,7 +18,6 @@
     "KY",
     "MD",
     "MN",
-    "MO",
     "NC",
     "NJ",
     "NY",
@@ -34,24 +33,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "88de07b5af96",
-      "status": "verified",
-      "type": "Raffle",
-      "title": "Bourbon Stocking Roulette – Washington",
-      "startsAt": "2026-12-30T23:00:00.000Z",
-      "venue": "Dirt Cheap Washington",
-      "address": "1505 Heritage Hills Pkwy",
-      "city": "Washington",
-      "state": "MO",
-      "zip": "63090",
-      "lat": 38.5355,
-      "lng": -91.0487,
-      "details": "We’ve packed 12 numbered stockings with mystery bourbons and bonus goodies. If we draw your name, you’ll spin the wheel to find out which stocking is yours and which bottle you’ll have the chance to buy. The lineup includes favorites like Pappy Van Winkle, George T. Stagg, and more! Raffle entry opens at 5 PM at the Washington Dirt Cheap location. Must be present to win the chance to purchase. 21+ only.",
-      "sourceName": "Dirt Cheap (Spanish Lake, MO)",
-      "sourceUrl": "https://www.dirtcheapfunfun.com/event/bourbon-stocking-roulette-washington/",
-      "firstSeenAt": "2026-12-18T11:48:33.069Z"
-    },
     {
       "id": "74aa761f11d4",
       "status": "verified",
@@ -1091,23 +1072,6 @@
       "firstSeenAt": "2026-12-29T03:16:11.425Z"
     },
     {
-      "id": "afde312ec08f",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Doc Holliday Brown Sugar Banana 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $34.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Doc Holliday Brown Sugar Banana 750ML",
-      "price": "$34.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/DocHollidayBrownSugarBanana750ML.webp?v=1798593969",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/doc-holliday-brown-sugar-banana-750ml",
-      "publishedAt": "2026-12-29T03:16:11.425Z",
-      "firstSeenAt": "2026-12-29T03:16:11.425Z"
-    },
-    {
       "id": "48ef9348c7ed",
       "status": "verified",
       "type": "Bottle Arrival",
@@ -2122,6 +2086,23 @@
       "firstSeenAt": "2026-12-26T16:50:59.156Z"
     },
     {
+      "id": "9992e35a89dc",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Pipeworks Bourbon Barrel Aged Abduction 16OZ – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $9.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Pipeworks Bourbon Barrel Aged Abduction 16OZ",
+      "price": "$9.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/PipeworksBourbonBarrelAgedAbduction16OZ-lb_857a5fbf-be2f-460f-a906-1e7c83053f8f.webp?v=1792541546",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/pipeworks-bourbon-barrel-aged-abduction-16oz",
+      "publishedAt": "2026-12-26T16:50:59.156Z",
+      "firstSeenAt": "2026-12-26T16:50:59.156Z"
+    },
+    {
       "id": "ed0a5005ed78",
       "status": "unconfirmed",
       "type": "Distillery Release",
@@ -2554,26 +2535,6 @@
       "sourceUrl": "https://armanettiwoodstock.com/shop/product/glenmore-100-proof-bourbon/6aa9ba6ea23abb8585a9e9ed?option-id=84708c20e2a98588ddc279ad4f545e8f064c2ae4a951a3af6be157e6d9f62861",
       "publishedAt": "2026-12-24T21:38:06.418Z",
       "firstSeenAt": "2026-12-24T21:38:06.418Z"
-    },
-    {
-      "id": "94b1780e0813",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Walleye Run Hunters Batch 7 Years Old Malted Rye – new arrival at Aman's Liquor",
-      "venue": "Aman's Liquor",
-      "city": "Delavan",
-      "state": "WI",
-      "lat": 42.6302,
-      "lng": -88.6306,
-      "details": "New arrival – confirmed in stock on the store's website on Aman's Liquor's online shop for $79.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Walleye Run Hunters Batch 7 Years Old Malted Rye",
-      "price": "$79.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "",
-      "sourceName": "Aman's Liquor online shop",
-      "sourceUrl": "https://amansbeer.com/shop/product/walleye-run-hunters-batch-7-years-old-malted-rye/6ada6fad982564521fa8e0b4?option-id=bc3cb14d6f7ef17ce9a53ba2a7f32c50cf77ec5062a5928b5c9045f122c2461e",
-      "publishedAt": "2026-12-24T15:57:28.568Z",
-      "firstSeenAt": "2026-12-24T15:57:28.568Z"
     },
     {
       "id": "a7e77445a6c7",
@@ -3950,19 +3911,6 @@
       "sourceUrl": "https://brotherjustus.com/events/distillery-tour-jan22",
       "publishedAt": "2026-12-02T16:43:03.000Z",
       "firstSeenAt": "2026-12-03T13:26:08.385Z"
-    },
-    {
-      "id": "b9e70053ad54",
-      "status": "unconfirmed",
-      "type": "Barrel Pick",
-      "title": "The Best Single Barrel Bourbon, Including Our Own Store Picks",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Our favorite single barrel bourbons, from everyday Four Roses and Evan Williams to one-of-a-kind barrels we picked ourselves. More",
-      "sourceName": "Liquor Barn (Chicago suburbs, IL)",
-      "sourceUrl": "https://theliquorbarn.com/blogs/articles/best-single-barrel-bourbon",
-      "publishedAt": "2026-12-01T14:00:02.000Z",
-      "firstSeenAt": "2026-12-01T14:53:22.731Z"
     }
   ]
 }
