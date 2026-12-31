@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-30T21:41:50.021Z",
-  "alertCount": 224,
-  "verifiedCount": 189,
+  "generatedAt": "2026-12-31T01:22:03.206Z",
+  "alertCount": 223,
+  "verifiedCount": 188,
   "sourcesChecked": 591,
   "states": [
     "AL",
@@ -3109,26 +3109,6 @@
       "sourceUrl": "https://thiefshop.com/products/pendleton-1910-12-year-rye-whiskey-750ml-1",
       "publishedAt": "2026-12-24T11:51:50.654Z",
       "firstSeenAt": "2026-12-24T11:51:50.654Z"
-    },
-    {
-      "id": "80fdca8435df",
-      "status": "verified",
-      "type": "Barrel Pick",
-      "title": "Store pick: 1792 Full Proof Barrel Select – new arrival at A1 Liquors",
-      "venue": "A1 Liquors",
-      "city": "Effingham",
-      "state": "IL",
-      "lat": 39.1207,
-      "lng": -88.5509,
-      "details": "New arrival – confirmed in stock on the store's website on A1 Liquors's online shop for $57.99. Stock changes fast – check the store before you go.",
-      "bottleName": "1792 Full Proof Barrel Select",
-      "price": "$57.99",
-      "availability": "New arrival – confirmed in stock on the store's website",
-      "imageUrl": "https://cityhive-production-cdn.cityhive.net/products/68d428f464a8dc2a35dd1198/large.png",
-      "sourceName": "A1 Liquors online shop",
-      "sourceUrl": "https://a1liquors.net/shop/product/1792-full-proof-barrel-select/65bba646642ef729c77fb80e?option-id=d52723a41ee2210b6912e3c65a93fffa772285f3c05c3c2dcbb56493d659607e",
-      "publishedAt": "2026-12-23T23:23:02.891Z",
-      "firstSeenAt": "2026-12-23T23:23:02.891Z"
     },
     {
       "id": "477f055b049b",
