@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:15:24.898Z",
+  "generatedAt": "2026-12-31T18:41:54.280Z",
   "count": 1754,
   "places": [
     {
@@ -42,7 +42,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -166,7 +166,7 @@
       ],
       "city": "Sonoma",
       "website": "https://adoberoadwines.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/adoberoadwines",
       "instagram": "https://www.instagram.com/adoberoadwines/"
@@ -1018,7 +1018,7 @@
         "CO"
       ],
       "website": "https://invintionswinery.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/invintionswine",
       "instagram": "https://www.instagram.com/invintionswinery/"
@@ -1134,7 +1134,7 @@
       ],
       "city": "Colchester",
       "website": "https://arkdistillery.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events",
       "instagram": "https://www.instagram.com/arkdistillery/"
     },
@@ -1433,7 +1433,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -1511,7 +1511,7 @@
       ],
       "city": "Grayslake",
       "website": "https://thebeerbazaar.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/thebeerbazaar",
       "instagram": "https://www.instagram.com/thebeerbazaar/"
@@ -2071,7 +2071,7 @@
       ],
       "city": "Mandeville",
       "website": "https://acquistapace.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/acquistapaces.supermarket"
     },
@@ -2877,7 +2877,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -3005,7 +3005,7 @@
       ],
       "city": "Brevard",
       "website": "https://broadstreetwines.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/broadstreetwines",
       "instagram": "https://www.instagram.com/broadstreetwines/"
@@ -3100,7 +3100,7 @@
       ],
       "city": "Pittsboro",
       "website": "https://vinowineshopnc.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/vinowineshop",
       "instagram": "https://www.instagram.com/vinowineshop/"
@@ -3295,7 +3295,7 @@
       ],
       "city": "Morristown",
       "website": "https://dismalharmony.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/61551114519030",
       "instagram": "https://www.instagram.com/dismal.harmony/"
@@ -3748,7 +3748,7 @@
         "NY"
       ],
       "website": "https://buffalodistillingcompany.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/buffalodistillingco",
       "instagram": "https://www.instagram.com/buffalo_distilling/"
@@ -4955,7 +4955,7 @@
       ],
       "city": "Richfield",
       "website": "https://corkscrewjohnnys.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/weddingalcoholdelivery",
       "instagram": "https://www.instagram.com/corkscrewjohnnys/"
@@ -5614,7 +5614,7 @@
       ],
       "city": "Little River",
       "website": "https://wilsonvalley.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/wilsonvalleymercantile",
       "instagram": "https://www.instagram.com/wilsonvalleymercantile/"
@@ -5900,7 +5900,7 @@
       ],
       "city": "Woodinville",
       "website": "https://delillecellars.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/delillecellars",
       "instagram": "https://www.instagram.com/delillecellars/"
