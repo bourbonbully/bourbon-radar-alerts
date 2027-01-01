@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:56:41.466Z",
-  "count": 1754,
+  "generatedAt": "2027-01-01T18:50:46.525Z",
+  "count": 1753,
   "places": [
     {
       "name": "Wine House (Anchorage, AK)",
@@ -32,7 +32,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/18023061",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -166,7 +166,7 @@
       ],
       "city": "Sonoma",
       "website": "https://adoberoadwines.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/adoberoadwines",
       "instagram": "https://www.instagram.com/adoberoadwines/"
@@ -1018,7 +1018,7 @@
         "CO"
       ],
       "website": "https://invintionswinery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/invintionswine",
       "instagram": "https://www.instagram.com/invintionswinery/"
@@ -1134,7 +1134,7 @@
       ],
       "city": "Colchester",
       "website": "https://arkdistillery.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events",
       "instagram": "https://www.instagram.com/arkdistillery/"
     },
@@ -1433,7 +1433,7 @@
       ],
       "city": "Swisher",
       "website": "https://www.crwine.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -1511,7 +1511,7 @@
       ],
       "city": "Grayslake",
       "website": "https://thebeerbazaar.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/thebeerbazaar",
       "instagram": "https://www.instagram.com/thebeerbazaar/"
@@ -3005,7 +3005,7 @@
       ],
       "city": "Brevard",
       "website": "https://broadstreetwines.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/broadstreetwines",
       "instagram": "https://www.instagram.com/broadstreetwines/"
@@ -4955,7 +4955,7 @@
       ],
       "city": "Richfield",
       "website": "https://corkscrewjohnnys.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/weddingalcoholdelivery",
       "instagram": "https://www.instagram.com/corkscrewjohnnys/"
@@ -5614,7 +5614,7 @@
       ],
       "city": "Little River",
       "website": "https://wilsonvalley.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Releases, tastings and distillery events",
       "facebook": "https://www.facebook.com/wilsonvalleymercantile",
       "instagram": "https://www.instagram.com/wilsonvalleymercantile/"
@@ -5853,19 +5853,6 @@
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/425cellars",
       "instagram": "https://www.instagram.com/425cellars/"
-    },
-    {
-      "name": "Armstrong Family Winery (Woodinville, WA)",
-      "category": "store",
-      "states": [
-        "WA"
-      ],
-      "city": "Woodinville",
-      "website": "https://armstrongwinery.com/",
-      "monitoring": "blocked",
-      "watches": "Events, tastings, barrel picks and raffles",
-      "facebook": "https://www.facebook.com/armstrongfamilywinery",
-      "instagram": "https://www.instagram.com/armstrongwinery/"
     },
     {
       "name": "Barnard Griffin (WA)",
@@ -6111,17 +6098,6 @@
       ],
       "city": "Tacoma",
       "website": "https://shop.simon.com/",
-      "monitoring": "active",
-      "watches": "Events, tastings, barrel picks and raffles"
-    },
-    {
-      "name": "Tsillan Cellars (Chelan, WA)",
-      "category": "store",
-      "states": [
-        "WA"
-      ],
-      "city": "Chelan",
-      "website": "https://tsillancellars.com/",
       "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
@@ -20819,6 +20795,19 @@
       "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
       "facebook": "https://www.facebook.com/41543289508",
       "instagram": "https://www.instagram.com/harbingerwinery/"
+    },
+    {
+      "name": "Armstrong Family Winery",
+      "category": "store",
+      "states": [
+        "WA"
+      ],
+      "city": "Woodinville",
+      "website": "https://armstrongwinery.com/",
+      "monitoring": "off",
+      "watches": "Social media posts: arrivals, drops, raffles, barrel picks and events",
+      "facebook": "https://www.facebook.com/armstrongfamilywinery",
+      "instagram": "https://www.instagram.com/armstrongwinery/"
     },
     {
       "name": "Page Cellars",
