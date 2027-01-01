@@ -1,9 +1,9 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2026-12-31T23:55:07.471Z",
-  "alertCount": 208,
-  "verifiedCount": 170,
+  "generatedAt": "2027-01-01T07:42:09.431Z",
+  "alertCount": 207,
+  "verifiedCount": 169,
   "sourcesChecked": 584,
   "states": [
     "AR",
@@ -33,22 +33,6 @@
     "WY"
   ],
   "alerts": [
-    {
-      "id": "74aa761f11d4",
-      "status": "verified",
-      "type": "Tasting",
-      "title": "Tasting Event",
-      "startsAt": "2026-12-31T16:30:00.000Z",
-      "venue": "Company Distilling",
-      "city": "Townsend",
-      "state": "TN",
-      "lat": 35.6763,
-      "lng": -83.753,
-      "details": "Join us in Birmingham, AL at ABC Store 177 to sample some of Company Distilling’s flagship whiskeys. Alabama ABC Store 177 7621 Crestwood Blvd Birmingham, AL",
-      "sourceName": "Company Distilling (Townsend, TN)",
-      "sourceUrl": "https://companydistilling.com/events/tasting-event-46/",
-      "firstSeenAt": "2026-12-19T11:40:13.237Z"
-    },
     {
       "id": "9ebcef40b157",
       "status": "verified",
