@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:53:16.950Z",
+  "generatedAt": "2027-01-02T17:23:58.346Z",
   "count": 1753,
   "places": [
     {
@@ -42,7 +42,7 @@
         "AL"
       ],
       "website": "https://alabcboard.gov/node/47507891",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Rare-bottle lotteries and allocated releases"
     },
     {
@@ -2877,7 +2877,7 @@
       ],
       "city": "Minneapolis",
       "website": "https://zippsliquors.com/",
-      "monitoring": "blocked",
+      "monitoring": "active",
       "watches": "Events, tastings, barrel picks and raffles"
     },
     {
@@ -4122,7 +4122,7 @@
       ],
       "city": "Fairport",
       "website": "https://ironsmokedistillery.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Releases, tastings and distillery events"
     },
     {
@@ -5331,7 +5331,7 @@
       ],
       "city": "Clarksville",
       "website": "https://billspackagestore.com/",
-      "monitoring": "active",
+      "monitoring": "blocked",
       "watches": "Events, tastings, barrel picks and raffles",
       "facebook": "https://www.facebook.com/billspackagestore",
       "instagram": "https://www.instagram.com/billspackagestore/"
