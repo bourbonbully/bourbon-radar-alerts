@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2027-01-01T18:50:46.525Z",
+  "generatedAt": "2027-01-02T00:16:01.822Z",
   "alertCount": 210,
   "verifiedCount": 174,
-  "sourcesChecked": 595,
+  "sourcesChecked": 594,
   "states": [
     "AR",
     "CA",
@@ -321,6 +321,23 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "5d41fc3e757a",
+      "status": "verified",
+      "type": "Bottle Arrival",
+      "title": "Allocated: Weller Special Reserve 750ML – back in stock at Liquor Barn",
+      "venue": "Liquor Barn",
+      "state": "IL",
+      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $49.99. Stock changes fast – check the store before you go.",
+      "bottleName": "Weller Special Reserve 750ML",
+      "price": "$49.99",
+      "availability": "Back in stock – confirmed in stock on the store's website",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/WellerSpecialReserve750ML.webp?v=1775591677",
+      "sourceName": "Liquor Barn online shop",
+      "sourceUrl": "https://theliquorbarn.com/products/weller-special-reserve-750ml-1",
+      "publishedAt": "2027-01-02T00:16:01.822Z",
+      "firstSeenAt": "2027-01-02T00:16:01.822Z"
     },
     {
       "id": "34bd7851e635",
@@ -998,23 +1015,6 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/GentlemansCutBourbon750ML.webp?v=1798570922",
       "sourceName": "Liquor Barn online shop",
       "sourceUrl": "https://theliquorbarn.com/products/gentlemans-cut-bourbon-750ml",
-      "publishedAt": "2026-12-31T23:55:07.471Z",
-      "firstSeenAt": "2026-12-31T23:55:07.471Z"
-    },
-    {
-      "id": "317ada5c7c17",
-      "status": "verified",
-      "type": "Bottle Arrival",
-      "title": "Old Commonwealth Old Hoffman 750ML – back in stock at Liquor Barn",
-      "venue": "Liquor Barn",
-      "state": "IL",
-      "details": "Back in stock – confirmed in stock on the store's website on Liquor Barn's online shop for $69.99. Stock changes fast – check the store before you go.",
-      "bottleName": "Old Commonwealth Old Hoffman 750ML",
-      "price": "$69.99",
-      "availability": "Back in stock – confirmed in stock on the store's website",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0680/1024/6313/files/OldCommonwealthOldHoffman750ML-lb.webp?v=1793914493",
-      "sourceName": "Liquor Barn online shop",
-      "sourceUrl": "https://theliquorbarn.com/products/old-commonwealth-old-hoffman-750ml",
       "publishedAt": "2026-12-31T23:55:07.471Z",
       "firstSeenAt": "2026-12-31T23:55:07.471Z"
     },
