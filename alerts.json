@@ -1,10 +1,10 @@
 {
   "feed": "Bourbon Radar alerts",
   "version": 1,
-  "generatedAt": "2027-01-02T07:15:11.630Z",
+  "generatedAt": "2027-01-02T15:53:16.950Z",
   "alertCount": 210,
   "verifiedCount": 174,
-  "sourcesChecked": 595,
+  "sourcesChecked": 594,
   "states": [
     "AR",
     "CA",
@@ -321,6 +321,21 @@
       "sourceName": "Distillery Trail events",
       "sourceUrl": "https://www.distillerytrail.com/events/bourbon-on-the-banks-festival-2027/",
       "firstSeenAt": "2026-11-24T16:33:14.739Z"
+    },
+    {
+      "id": "ffd629d6b873",
+      "status": "unconfirmed",
+      "type": "Raffle",
+      "title": "Durham County ABC annual bourbon lottery (NC): new update posted",
+      "city": "Durham",
+      "state": "NC",
+      "lat": 35.9779,
+      "lng": -78.8981,
+      "details": "The Bourbon Lottery — Durham County ABC • | openssl dgst -sha384 -binary | openssl base64 -A • curl -sL | openssl dgst -sha384 -binary | openssl base64 -A --> • The Bourbon Lottery • 2026 Annual Bourbon Lottery • A fair shot at allocated bottles. Enter once during the open window; if you’re",
+      "sourceName": "Durham County ABC annual bourbon lottery (NC)",
+      "sourceUrl": "https://durhamabc.com/lottery",
+      "publishedAt": "2027-01-02T15:53:16.950Z",
+      "firstSeenAt": "2026-12-28T19:28:43.131Z"
     },
     {
       "id": "5d41fc3e757a",
@@ -985,21 +1000,6 @@
       "sourceUrl": "https://armanettiwoodstock.com/shop/product/makers-mark-cask-strength-7-years-old/689f3004d97ac9270e363931?option-id=7c0960a52aff558f0de1a079353cc9868a73d0087d2edf845e1b37bc0ac09665",
       "publishedAt": "2027-01-01T16:56:41.466Z",
       "firstSeenAt": "2027-01-01T16:56:41.466Z"
-    },
-    {
-      "id": "ffd629d6b873",
-      "status": "unconfirmed",
-      "type": "Raffle",
-      "title": "Durham County ABC annual bourbon lottery (NC): new update posted",
-      "city": "Durham",
-      "state": "NC",
-      "lat": 35.9779,
-      "lng": -78.8981,
-      "details": "Thank you to everyone who entered. Winners are being selected and will be",
-      "sourceName": "Durham County ABC annual bourbon lottery (NC)",
-      "sourceUrl": "https://durhamabc.com/lottery",
-      "publishedAt": "2026-12-31T23:55:07.471Z",
-      "firstSeenAt": "2026-12-28T19:28:43.131Z"
     },
     {
       "id": "412ac068bff4",
